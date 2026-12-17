@@ -1,5 +1,6 @@
 import json
 import os
+import re
 
 from conftest import install_repo, run_cli
 from test_cli_profile import by_id, clones  # noqa: F401
@@ -36,7 +37,7 @@ def test_c3_and_c4_features():
     r = SEC.scan_files(FILES, list(FILES) + ["PRIVACY.md"])
     assert SEC.c3_flag(r)
     assert {s["id"] for s in r["c3"]["sdks"]} >= {"posthog"}
-    assert "api.mixpanel.com" in r["c3"]["telemetry_domains"]
+    assert any(d == "api.mixpanel.com" for d in r["c3"]["telemetry_domains"])
     assert r["c3"]["mismatch"]  # 文档未说明但代码有证据
     assert r["c4"]["has_privacy_statement"] and r["c4"]["privacy_files"] == ["PRIVACY.md"]
     assert "local_file" in r["c4"]["storage"] or "database" in r["c4"]["storage"]
@@ -160,7 +161,7 @@ def test_card_states_for_security():
 def test_report_security_internal_and_public():
     sec = SEC.scan_files(FILES, list(FILES), releases=[{"tag": "v", "assets": [{"name": "x.exe"}]}])
     md = "\n".join(RP.render_security({"security": sec, "audience": "internal"}))
-    assert "install.sh" in md and "api.mixpanel.com" in md
+    assert "install.sh" in md and re.search(r"(?<!\w)api\.mixpanel\.com(?!\w)", md)
     pub = "\n".join(RP.render_security({"security": SEC.public_view(sec), "audience": "public"}))
     assert "install.sh" not in pub and "api.mixpanel.com" not in pub and "（公开版省略）" in pub
     assert RP.render_security({}) == []
