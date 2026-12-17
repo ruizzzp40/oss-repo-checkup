@@ -1,11 +1,11 @@
 # Third-Party Notices / 第三方开源项目与数据源引用清单
 
 oss-repo-checkup is Copyright 2026 kuma (GitHub @ruizzzp40) and licensed under the Apache License 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
-This file lists the third-party software, external tools and public data sources that the project depends on, invokes or references, with their licenses and the conditions we follow. Licenses below were read from the installed package metadata of the pinned versions (`requirements.lock` / `requirements-dev.txt`) and from the upstream projects' own license statements. **None of these third-party components are vendored or redistributed in this repository**; Python packages are installed by the user from PyPI, system tools come from the user's operating system.
+This file lists the third-party software, external tools and public data sources that the project depends on, invokes or references, with their licenses and the conditions we follow. Licenses below were read from the installed package metadata of the pinned versions (`requirements-lock.txt` / `requirements-dev.txt`) and from the upstream projects' own license statements. **None of these third-party components are vendored or redistributed in this repository**; Python packages are installed by the user from PyPI, system tools come from the user's operating system.
 
 本文件列出本项目依赖、调用或引用的第三方软件、外部工具与公开数据源，以及对应许可证和我们遵守的使用条件。本仓库**不内置、不再分发**任何第三方组件：Python 依赖由使用者从 PyPI 安装，系统工具来自使用者的操作系统。
 
-## 1. Python runtime dependencies (direct + transitive, `requirements.lock`)
+## 1. Python runtime dependencies (direct + transitive, `requirements-lock.txt`)
 
 | Package | Version | License (SPDX, from package metadata) | Upstream |
 |---|---|---|---|
