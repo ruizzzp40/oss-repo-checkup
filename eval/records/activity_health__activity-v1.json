@@ -1,0 +1,121 @@
+{
+ "by_category": {
+  "abandoned_archived": {
+   "flag_rate": 1.0,
+   "flagged": 12,
+   "label": true,
+   "n": 12
+  },
+  "abandoned_notice": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "healthy": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 20
+  },
+  "stalled_notice": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 6
+  }
+ },
+ "code_commit": "60e1252",
+ "confusion": {
+  "fn": 0,
+  "fp": 0,
+  "tn": 20,
+  "tp": 13
+ },
+ "dataset": {
+  "hash": "sha256:f078cb5e3e2575222ecf9bf3e44f2532b9af2a8c22c98e5477aeace33ad8a60a",
+  "n": 39,
+  "name": "activity-v1",
+  "positives": 13,
+  "sources": [
+   "public-known"
+  ]
+ },
+ "description": "D 块：活动判定（最后人类提交距今>365 天 → 停更/弃坑）与健康评分排序；输入是 activity.inputs 聚合特征",
+ "detector": "activity_health",
+ "extra": {
+  "md_lines": [
+   "\n## git log 与 API 交叉核对\n",
+   "- 近 52 周提交数（git vs stats/participation）：39/39 个仓库在容差内（±max(3, 5%)）；差值绝对值中位 1；周序列相关系数中位 0.25",
+   "- 默认分支总提交数（git rev-list vs API 分页）：39/39 个仓库在容差内（±max(2, 1%)）；差值绝对值中位 0",
+   "- 不一致的主要来源：participation 是 GitHub 后台缓存值可能滞后；采集的两个时刻不同（克隆在先、API 在后，期间有新提交）；git 侧含合并提交与机器人提交（API 亦含）。",
+   "- 标注集构成：{'healthy': 20, 'stalled_notice': 6, 'abandoned_archived': 12, 'abandoned_notice': 1}"
+  ],
+  "total_commits": {
+   "median_abs_delta": 0,
+   "n": 39,
+   "within_tolerance": 39
+  },
+  "weekly_52": {
+   "median_abs_delta": 1,
+   "median_corr": 0.25,
+   "n": 39,
+   "within_tolerance": 39
+  }
+ },
+ "failures": [],
+ "generated_at": "2026-12-13",
+ "metrics": {
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "fpr": 0.0,
+  "fpr_ci95": [
+   0.0,
+   0.1611
+  ],
+  "precision": 1.0,
+  "recall": 1.0,
+  "recall_ci95": [
+   0.7719,
+   1.0
+  ]
+ },
+ "n_cases": 39,
+ "params": {
+  "abandoned_days": 730,
+  "authors90_full": 3,
+  "bus_full": 3,
+  "consistency_full_weeks": 26,
+  "min_weight_covered": 0.5,
+  "recency_full_days": 30,
+  "recency_zero_days": 730,
+  "release_full_days": 90,
+  "release_zero_days": 1095,
+  "resp_fast_days": 3,
+  "resp_min_n": 8,
+  "resp_slow_days": 60,
+  "slow_days": 120,
+  "stale_days": 365,
+  "w_breadth": 0.15,
+  "w_consistency": 0.2,
+  "w_recency": 0.3,
+  "w_release": 0.1,
+  "w_response": 0.25
+ },
+ "params_hash": "sha256:ec43d5efccf7f5f8",
+ "ranking": {
+  "auc_healthy_vs_abandoned": 1.0,
+  "median_score_by_ordinal": {
+   "0": 16.3,
+   "1": 65.7,
+   "2": 93.7
+  },
+  "n_not_scored": 0,
+  "n_scored": 39,
+  "spearman": 0.8256,
+  "spearman_ci95_bootstrap": [
+   0.6756,
+   0.8935
+  ]
+ }
+}

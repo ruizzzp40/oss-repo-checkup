@@ -1,0 +1,282 @@
+{
+ "by_category": {
+  "recognized-competitor": {
+   "flag_rate": 0.0545,
+   "flagged": 3,
+   "label": true,
+   "n": 55
+  }
+ },
+ "code_commit": "00f29c7",
+ "confusion": {
+  "fn": 52,
+  "fp": 0,
+  "tn": 0,
+  "tp": 3
+ },
+ "dataset": {
+  "hash": "sha256:6682fb9550b59e1d29afc5bf6f0d58583a99b91d883aba8642aa0dbdd93db9c3",
+  "n": 55,
+  "name": "competitors-v1",
+  "positives": 55,
+  "sources": [
+   "manual"
+  ]
+ },
+ "description": "A2 竞品召回@k：公认竞品是否出现在前 k 个（搜索候选 + README TF-IDF/主题/描述/语言排序）",
+ "detector": "competitor_recall",
+ "extra": {
+  "by_target": {
+   "apache/airflow": {
+    "hit": 0,
+    "in_pool": 0,
+    "n": 5
+   },
+   "burntsushi/ripgrep": {
+    "hit": 0,
+    "in_pool": 0,
+    "n": 3
+   },
+   "expressjs/express": {
+    "hit": 0,
+    "in_pool": 1,
+    "n": 5
+   },
+   "facebook/react": {
+    "hit": 0,
+    "in_pool": 0,
+    "n": 5
+   },
+   "ggml-org/llama.cpp": {
+    "hit": 0,
+    "in_pool": 0,
+    "n": 4
+   },
+   "hashicorp/terraform": {
+    "hit": 0,
+    "in_pool": 0,
+    "n": 5
+   },
+   "pallets/flask": {
+    "hit": 0,
+    "in_pool": 0,
+    "n": 8
+   },
+   "prometheus/prometheus": {
+    "hit": 1,
+    "in_pool": 2,
+    "n": 5
+   },
+   "psf/black": {
+    "hit": 1,
+    "in_pool": 1,
+    "n": 3
+   },
+   "psf/requests": {
+    "hit": 1,
+    "in_pool": 1,
+    "n": 4
+   },
+   "redis/redis": {
+    "hit": 0,
+    "in_pool": 1,
+    "n": 4
+   },
+   "yt-dlp/yt-dlp": {
+    "hit": 0,
+    "in_pool": 0,
+    "n": 4
+   }
+  },
+  "md_lines": [
+   "\n## 覆盖与分目标召回\n",
+   "- 公认竞品中出现在搜索候选池里的：6/55（候选池没覆盖到的，排序再好也找不到——这是官方搜索 API 的覆盖限制）",
+   "\n| 目标 | 清单竞品数 | 在候选池 | 召回@k |\n|---|---|---|---|",
+   "| apache/airflow | 5 | 0 | 0 |",
+   "| burntsushi/ripgrep | 3 | 0 | 0 |",
+   "| expressjs/express | 5 | 1 | 0 |",
+   "| facebook/react | 5 | 0 | 0 |",
+   "| ggml-org/llama.cpp | 4 | 0 | 0 |",
+   "| hashicorp/terraform | 5 | 0 | 0 |",
+   "| pallets/flask | 8 | 0 | 0 |",
+   "| prometheus/prometheus | 5 | 2 | 1 |",
+   "| psf/black | 3 | 1 | 1 |",
+   "| psf/requests | 4 | 1 | 1 |",
+   "| redis/redis | 4 | 1 | 0 |",
+   "| yt-dlp/yt-dlp | 4 | 0 | 0 |"
+  ],
+  "pool_coverage": [
+   6,
+   55
+  ]
+ },
+ "failures": [
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-01-1",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-01-2",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-01-3",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-01-4",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-01-5",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-01-6",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-01-7",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-01-8",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-02-1",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-02-2",
+   "label": true,
+   "score": 0.02
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-02-3",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-02-4",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-02-5",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-03-2",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-03-3",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-03-4",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-04-1",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-04-2",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-04-3",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr-04-4",
+   "label": true,
+   "score": 0.0
+  }
+ ],
+ "generated_at": "2026-12-13",
+ "metrics": {
+  "accuracy": 0.0545,
+  "f1": 0.1034,
+  "fpr": null,
+  "fpr_ci95": null,
+  "precision": 1.0,
+  "recall": 0.0545,
+  "recall_ci95": [
+   0.0187,
+   0.1485
+  ]
+ },
+ "n_cases": 55,
+ "params": {
+  "k": 10,
+  "keyword_queries": 1,
+  "keywords": 4,
+  "per_page": 30,
+  "readme_fetch": 25,
+  "topic_queries": 2,
+  "w_desc": 0.15,
+  "w_lang": 0.1,
+  "w_readme": 0.5,
+  "w_topic": 0.25
+ },
+ "params_hash": "sha256:0f0a9ac17d6aab39"
+}

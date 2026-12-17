@@ -1,0 +1,140 @@
+"""oss-repo-checkup P6 沙箱观测探针（Python）。
+
+只在 bwrap 隔离环境里通过 PYTHONPATH=/probe/py 加载（宿主机上不会加载）。隔离由内核命名空间保证；
+本探针只负责「记录」：用 sys.addaudithook 记录外连、DNS、执行命令、敏感路径读取、敏感环境变量读取，
+逐行 JSON 追加到 /work/_audit.jsonl（/work 是本次运行专用的 tmpfs，运行结束即消失）。
+心跳（p6-v2）：安装时写 _probe_start，进程正常退出时（atexit）写 _probe_end（带本进程已写事件数 n、写失败标记 err、触顶标记 capped）；
+fork 出的子进程重置计数并写自己的 _probe_start。宿主侧据此判断日志是否完整，不完整一律「无法判断」。
+环境变量（p6-v2）：探针只按宽泛的候选形态记录被读取的变量名，是否属于密钥类由宿主侧冻结规则（sandbox.is_secret_env）判定。
+目标代码可以绕过或篡改记录（例如 ctypes 直接系统调用）；绕过记录不等于绕过隔离。
+"""
+import os as _os
+import sys as _sys
+
+_LOG = "/work/_audit.jsonl"
+_MAX = 2000
+
+
+def _install():
+    if getattr(_sys, "_oss_repo_checkup_probe", False):
+        return
+    _sys._oss_repo_checkup_probe = True
+    import json
+    import re
+    try:
+        fd = _os.open(_LOG, _os.O_WRONLY | _os.O_APPEND | _os.O_CREAT, 0o600)
+    except OSError:
+        return
+    secret = re.compile(r"TOKEN|SECRET|PASSW|API_?KEY|ACCESS_?KEY|PRIVATE_?KEY|CREDENTIAL|^AWS_|^GITHUB_|^GH_|^NPM_|^PYPI|^TWINE_|^SSH_|COOKIE|DATABASE_URL|WEBHOOK", re.I)
+    sens = re.compile(r"^/etc/(?:passwd|shadow|gshadow|sudoers)$|/\.ssh(?:/|$)|/\.aws(?:/|$)|/\.env(?:$|\.)|/\.npmrc$|/\.pypirc$|/\.netrc$|"
+                      r"/\.git-credentials$|/\.docker/config\.json$|/\.kube/config$|/\.gnupg(?:/|$)|^/proc/[^/]+/(?:environ|mem)$|id_rsa|id_ed25519|"
+                      r"/\.config/gh(?:/|$)|/\.mozilla/|/google-chrome/|/\.bitcoin/|wallet\.dat")
+    st = {"n": 0, "busy": False, "enum": False, "err": False, "capped": False, "ended": False}
+
+    def _write(rec):
+        try:
+            data = (json.dumps(rec, default=str)[:4000] + "\n").encode("utf-8", "replace")
+            if _os.write(fd, data) != len(data):
+                st["err"] = True
+        except (OSError, ValueError):
+            st["err"] = True
+
+    def emit(kind, **kw):
+        if st["n"] >= _MAX:
+            st["capped"] = True
+            return
+        st["n"] += 1
+        rec = {"rt": "py", "k": kind, "pid": _os.getpid()}
+        rec.update(kw)
+        _write(rec)
+
+    def _end():
+        if st["ended"]:
+            return
+        st["ended"] = True
+        _write({"rt": "py", "k": "_probe_end", "pid": _os.getpid(), "n": st["n"], "err": st["err"], "capped": st["capped"]})
+
+    def _after_fork():
+        st.update(n=0, err=False, capped=False, ended=False, busy=False)
+        emit("_probe_start")
+
+    import atexit
+    atexit.register(_end)
+    try:
+        _os.register_at_fork(after_in_child=_after_fork)
+    except AttributeError:
+        pass
+    emit("_probe_start")
+
+    def s(x):
+        if isinstance(x, bytes):
+            x = x.decode("utf-8", "replace")
+        return str(x)[:500]
+
+    def argv_text(a):
+        if isinstance(a, (str, bytes)):
+            return s(a)
+        try:
+            return " ".join(s(i) for i in a)[:500]
+        except TypeError:
+            return s(a)
+
+    def hook(ev, args):
+        if st["busy"]:
+            return
+        st["busy"] = True
+        try:
+            if ev in ("socket.connect", "socket.sendto"):
+                addr = args[1] if ev == "socket.connect" else args[-1]
+                if isinstance(addr, tuple) and addr:
+                    proto = "udp" if (ev == "socket.sendto" or int(getattr(args[0], "type", 1)) == 2) else "tcp"
+                    emit("connect", host=s(addr[0]), port=addr[1] if len(addr) > 1 else None, proto=proto)
+                else:
+                    emit("connect", host=s(addr), port=None, proto="unix")
+            elif ev in ("socket.getaddrinfo", "socket.gethostbyname", "socket.gethostbyname_ex"):
+                emit("dns", host=s(args[0]))
+            elif ev == "os.system":
+                emit("exec", cmd=s(args[0]))
+            elif ev == "subprocess.Popen":
+                emit("exec", cmd=argv_text(args[1]))
+            elif ev in ("os.exec", "os.posix_spawn"):
+                emit("exec", cmd=argv_text(args[1]))
+            elif ev == "os.spawn":
+                emit("exec", cmd=argv_text(args[2]))
+            elif ev in ("open", "os.listdir", "os.scandir"):
+                p = args[0]
+                if isinstance(p, (str, bytes)):
+                    p = s(p)
+                    if sens.search(p):
+                        emit("fs", path=p, op=ev)
+            elif ev == "urllib.Request":
+                emit("http", url=s(args[0]))
+            elif ev == "ctypes.dlopen":
+                emit("native", lib=s(args[0]))
+        except Exception:  # noqa: BLE001  探针自身出错不得影响被观察的程序
+            pass
+        finally:
+            st["busy"] = False
+
+    _sys.addaudithook(hook)
+    base = type(_os.environ)
+
+    class _Env(base):
+        def __getitem__(self, key):
+            if not st["busy"] and isinstance(key, str) and secret.search(key):
+                emit("env", key=key[:100])
+            return base.__getitem__(self, key)
+
+        def __iter__(self):
+            if not st["enum"]:
+                st["enum"] = True
+                emit("env_enum")
+            return base.__iter__(self)
+
+    try:
+        _os.environ.__class__ = _Env
+    except TypeError:
+        pass
+
+
+_install()

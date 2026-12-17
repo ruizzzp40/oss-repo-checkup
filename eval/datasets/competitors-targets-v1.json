@@ -1,0 +1,234 @@
+{
+ "_note": "A2 评估集：目标项目与「公认竞品」清单，由作者凭公开常识在采集前写定并提交（采集后不改）。每个竞品可有多个可接受名称（改名/转移）。搜索 API 偏向高星，清单有选择偏差。",
+ "targets": [
+  {
+   "repo": "pallets/flask",
+   "expected": [
+    [
+     "django/django"
+    ],
+    [
+     "tiangolo/fastapi",
+     "fastapi/fastapi"
+    ],
+    [
+     "bottlepy/bottle"
+    ],
+    [
+     "falconry/falcon"
+    ],
+    [
+     "tornadoweb/tornado"
+    ],
+    [
+     "sanic-org/sanic"
+    ],
+    [
+     "pylons/pyramid"
+    ],
+    [
+     "cherrypy/cherrypy"
+    ]
+   ]
+  },
+  {
+   "repo": "expressjs/express",
+   "expected": [
+    [
+     "koajs/koa"
+    ],
+    [
+     "fastify/fastify"
+    ],
+    [
+     "hapijs/hapi"
+    ],
+    [
+     "nestjs/nest"
+    ],
+    [
+     "restify/node-restify"
+    ]
+   ]
+  },
+  {
+   "repo": "psf/requests",
+   "expected": [
+    [
+     "encode/httpx"
+    ],
+    [
+     "aio-libs/aiohttp"
+    ],
+    [
+     "urllib3/urllib3"
+    ],
+    [
+     "httplib2/httplib2"
+    ]
+   ]
+  },
+  {
+   "repo": "facebook/react",
+   "expected": [
+    [
+     "vuejs/core",
+     "vuejs/vue"
+    ],
+    [
+     "sveltejs/svelte"
+    ],
+    [
+     "angular/angular"
+    ],
+    [
+     "preactjs/preact"
+    ],
+    [
+     "solidjs/solid"
+    ]
+   ]
+  },
+  {
+   "repo": "prometheus/prometheus",
+   "expected": [
+    [
+     "influxdata/influxdb"
+    ],
+    [
+     "victoriametrics/victoriametrics"
+    ],
+    [
+     "netdata/netdata"
+    ],
+    [
+     "graphite-project/graphite-web"
+    ],
+    [
+     "opentsdb/opentsdb"
+    ]
+   ]
+  },
+  {
+   "repo": "hashicorp/terraform",
+   "expected": [
+    [
+     "pulumi/pulumi"
+    ],
+    [
+     "opentofu/opentofu"
+    ],
+    [
+     "ansible/ansible"
+    ],
+    [
+     "crossplane/crossplane"
+    ],
+    [
+     "aws/aws-cdk"
+    ]
+   ]
+  },
+  {
+   "repo": "yt-dlp/yt-dlp",
+   "expected": [
+    [
+     "ytdl-org/youtube-dl"
+    ],
+    [
+     "soimort/you-get"
+    ],
+    [
+     "mikf/gallery-dl"
+    ],
+    [
+     "pytube/pytube",
+     "nficano/pytube"
+    ]
+   ]
+  },
+  {
+   "repo": "ggml-org/llama.cpp",
+   "expected": [
+    [
+     "ollama/ollama"
+    ],
+    [
+     "vllm-project/vllm"
+    ],
+    [
+     "mlc-ai/mlc-llm"
+    ],
+    [
+     "huggingface/text-generation-inference"
+    ]
+   ]
+  },
+  {
+   "repo": "apache/airflow",
+   "expected": [
+    [
+     "prefecthq/prefect"
+    ],
+    [
+     "dagster-io/dagster"
+    ],
+    [
+     "spotify/luigi"
+    ],
+    [
+     "argoproj/argo-workflows"
+    ],
+    [
+     "temporalio/temporal"
+    ]
+   ]
+  },
+  {
+   "repo": "burntsushi/ripgrep",
+   "expected": [
+    [
+     "ggreer/the_silver_searcher"
+    ],
+    [
+     "beyondgrep/ack3"
+    ],
+    [
+     "monochromegane/the_platinum_searcher"
+    ]
+   ]
+  },
+  {
+   "repo": "psf/black",
+   "expected": [
+    [
+     "google/yapf"
+    ],
+    [
+     "hhatto/autopep8"
+    ],
+    [
+     "astral-sh/ruff"
+    ]
+   ]
+  },
+  {
+   "repo": "redis/redis",
+   "expected": [
+    [
+     "valkey-io/valkey"
+    ],
+    [
+     "dragonflydb/dragonfly"
+    ],
+    [
+     "memcached/memcached"
+    ],
+    [
+     "snapchat/keydb",
+     "eq-alpha/keydb"
+    ]
+   ]
+  }
+ ]
+}

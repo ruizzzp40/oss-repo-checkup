@@ -1,0 +1,87 @@
+{
+ "by_category": {
+  "has_privacy_statement": {
+   "flag_rate": 0.6667,
+   "flagged": 2,
+   "label": true,
+   "n": 3
+  },
+  "no_privacy_statement": {
+   "flag_rate": 0.0741,
+   "flagged": 2,
+   "label": false,
+   "n": 27
+  }
+ },
+ "code_commit": "3a13b0a+dirty",
+ "confusion": {
+  "fn": 1,
+  "fp": 2,
+  "tn": 25,
+  "tp": 2
+ },
+ "dataset": {
+  "hash": "sha256:74c07dedf5ba152a8db3169506219f7786ee054039f8d88002ba4b04c5cf517b",
+  "n": 30,
+  "name": "privacy-v1-p7v2",
+  "positives": 3,
+  "sources": [
+   "manual"
+  ]
+ },
+ "description": "C4 隐私声明存在性（PRIVACY 文件或文档隐私段落）vs 人工标注",
+ "detector": "privacy_statement",
+ "failures": [
+  {
+   "category": "no_privacy_statement",
+   "flagged": true,
+   "id": "r010",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "no_privacy_statement",
+   "flagged": true,
+   "id": "r011",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "has_privacy_statement",
+   "flagged": false,
+   "id": "r020",
+   "label": true,
+   "score": 0.0
+  }
+ ],
+ "generated_at": "2026-12-17",
+ "metrics": {
+  "accuracy": 0.9,
+  "f1": 0.5714,
+  "fpr": 0.0741,
+  "fpr_ci95": [
+   0.0206,
+   0.2337
+  ],
+  "precision": 0.5,
+  "recall": 0.6667,
+  "recall_ci95": [
+   0.2077,
+   0.9385
+  ]
+ },
+ "n_cases": 30,
+ "params": {
+  "b64_min_len": 200,
+  "c2_high_min_rules": 1,
+  "entropy_min": 4.6,
+  "entropy_min_len": 40,
+  "long_line": 2000,
+  "max_file_bytes": 1000000,
+  "max_files": 6000,
+  "max_total_bytes": 80000000,
+  "obfuscator_min_hits": 20,
+  "rules_version": "p7-v2"
+ },
+ "params_hash": "sha256:61f44e35db4d2a9d"
+}

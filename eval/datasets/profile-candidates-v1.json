@@ -1,0 +1,297 @@
+{
+ "_doc": "块 B（P3）标注集候选，v1。expected 与 why 在看到任何检测器输出之前写定。采集前已人工复核（2026-12-13）各仓库的 API license 字段、许可文件开头与 README 开头，复核结论写在 review_note。标签只依据外部客观事实（官方许可文本/项目自述），不依据检测器输出。tier=main 为入选，reserve 为备选（主选因元数据不可读/克隆超限/事实与预期不符被剔除时按顺序递补）。",
+ "dropped_before_collection": {
+  "redpanda-data/redpanda": "已归档且无许可文件（预期 source_available 的事实基础不存在）",
+  "calcom/cal.com": "LICENSE 现为 MIT，README 称其为社区版（Cal.diy），预期的 ee 商业目录不再可见，事实不符",
+  "appsmithorg/appsmith": "Apache-2.0 全文，没有证据表明存在另行授权目录，事实不符",
+  "warpdotdev/Warp": "现为 AGPL-3.0 开源仓库，事实不符",
+  "espressif/esp32-camera": "Apache-2.0 开源驱动，占位反例，剔除",
+  "microsoft/vscode-cpptools": "仓库 LICENSE 对源码与另行分发的二进制分别授权，类别不明确，剔除",
+  "psf/requests": "已有同类（宽松许可 Python 库）足够，为控制克隆体量不选",
+  "golang/go": "同上，体量大",
+  "ggerganov/llama.cpp": "同上",
+  "microsoft/vscode": "体量大（历史 1.7GB）",
+  "hashicorp/nomad": "与 terraform/vault 同为 HashiCorp BUSL 文本，保留 terraform、vault 两个即可",
+  "hashicorp/packer": "同上",
+  "cockroachdb/cockroach": "备选（历史 2.6GB，克隆体量大），未入选"
+ },
+ "candidates": [
+  {
+   "repo": "pallets/click",
+   "expected": "open",
+   "tier": "main",
+   "why": "BSD-3-Clause，Pallets 社区项目，无商业版本",
+   "review_note": "API=BSD-3-Clause，LICENSE 为 BSD 全文"
+  },
+  {
+   "repo": "numpy/numpy",
+   "expected": "open",
+   "tier": "main",
+   "why": "BSD-3-Clause（NumFOCUS 赞助）；API license 为 NOASSERTION（因附带的第三方许可汇总），属于「许可文本混合但均为 OSI 许可」的难例",
+   "review_note": "LICENSE 开头为 BSD 三条款全文"
+  },
+  {
+   "repo": "BurntSushi/ripgrep",
+   "expected": "open",
+   "tier": "main",
+   "why": "Unlicense/MIT 双许可，个人项目",
+   "review_note": "API=Unlicense"
+  },
+  {
+   "repo": "curl/curl",
+   "expected": "open",
+   "tier": "main",
+   "why": "curl 许可（MIT 风格，OSI 认可其为开源许可），API license=NOASSERTION，属于自定义文本的难例",
+   "review_note": "LICENSE 为 'COPYRIGHT AND PERMISSION NOTICE' 的 MIT 风格许可"
+  },
+  {
+   "repo": "neovim/neovim",
+   "expected": "open",
+   "tier": "main",
+   "why": "Apache-2.0 为主，部分文件 Vim 许可；API=NOASSERTION，难例",
+   "review_note": "LICENSE 开头：Neovim is licensed under the terms of the Apache 2.0 license"
+  },
+  {
+   "repo": "tokio-rs/tokio",
+   "expected": "open",
+   "tier": "main",
+   "why": "MIT",
+   "review_note": "API=MIT"
+  },
+  {
+   "repo": "gradle/gradle",
+   "expected": "open",
+   "tier": "main",
+   "why": "Apache-2.0；仓库含 gradle-wrapper.jar 与测试夹具二进制（对「良性二进制」的负例）",
+   "review_note": "API=Apache-2.0"
+  },
+  {
+   "repo": "langchain-ai/langchain",
+   "expected": "open",
+   "tier": "main",
+   "why": "MIT；文档里大量出现各家 API Key 与 LangSmith 变量（对云依赖规则的难负例）",
+   "review_note": "API=MIT"
+  },
+  {
+   "repo": "hashicorp/terraform",
+   "expected": "source_available",
+   "tier": "main",
+   "why": "2023-08 起 BUSL-1.1",
+   "review_note": "LICENSE 开头为 MariaDB BSL 文本（Licensor: HashiCorp…）"
+  },
+  {
+   "repo": "hashicorp/vault",
+   "expected": "source_available",
+   "tier": "main",
+   "why": "BUSL-1.1",
+   "review_note": "同上"
+  },
+  {
+   "repo": "getsentry/sentry",
+   "expected": "source_available",
+   "tier": "main",
+   "why": "FSL-1.1-Apache-2.0",
+   "review_note": "LICENSE 开头：Functional Source License, Version 1.1, Apache 2.0 Future License"
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "expected": "source_available",
+   "tier": "main",
+   "why": "Sustainable Use License + Enterprise License（fair-code）",
+   "review_note": "LICENSE：Portions of this software are licensed as follows…（Sustainable Use / Enterprise）"
+  },
+  {
+   "repo": "mongodb/mongo",
+   "expected": "source_available",
+   "tier": "main",
+   "why": "SSPL-1.0",
+   "review_note": "LICENSE 为 Server Side Public License v1"
+  },
+  {
+   "repo": "directus/directus",
+   "expected": "source_available",
+   "tier": "main",
+   "why": "LICENSE 现为 Monospace Sustainable Core License（非 OSI）；本工具没有该许可的特征，预期落到「custom」是已知局限",
+   "review_note": "LICENSE 开头：Monospace Sustainable Core License, Version 1.0"
+  },
+  {
+   "repo": "akka/akka",
+   "expected": "source_available",
+   "tier": "main",
+   "why": "BUSL 1.1（Lightbend）",
+   "review_note": "LICENSE 开头：Business Source License 1.1"
+  },
+  {
+   "repo": "Unity-Technologies/UnityCsReference",
+   "expected": "source_available",
+   "tier": "main",
+   "why": "仅供参考（Reference-Only）的自定义许可",
+   "review_note": "LICENSE 为一行指向 Unity_Reference_Only_License 的链接，文本里没有许可条款（对任何只读文本的工具都是难例）"
+  },
+  {
+   "repo": "PostHog/posthog",
+   "expected": "open_core_cloud",
+   "tier": "main",
+   "why": "MIT 根许可，ee/ 目录另行授权",
+   "review_note": "LICENSE：Portions … All content that resides under the \"ee/\" directory … licensed under the PostHog Enterprise License"
+  },
+  {
+   "repo": "metabase/metabase",
+   "expected": "open_core_cloud",
+   "tier": "main",
+   "why": "AGPL + Metabase Commercial License（enterprise/ 目录）",
+   "review_note": "LICENSE 开头：variously licensed under AGPL or the Metabase Commercial License"
+  },
+  {
+   "repo": "langfuse/langfuse",
+   "expected": "open_core_cloud",
+   "tier": "main",
+   "why": "MIT 根许可，ee/ 等目录为商业企业版",
+   "review_note": "LICENSE：Portions … under the \"ee/\", \"web/src/ee/\" … directories"
+  },
+  {
+   "repo": "Infisical/infisical",
+   "expected": "open_core_cloud",
+   "tier": "main",
+   "why": "MIT 根许可，ee/ 目录另行授权",
+   "review_note": "LICENSE：Portions … under any \"ee/\" directory"
+  },
+  {
+   "repo": "bitwarden/server",
+   "expected": "open_core_cloud",
+   "tier": "main",
+   "why": "AGPL-3.0 + Bitwarden License（bitwarden_license/ 目录，目录名不是 ee/enterprise，对检测器是难例）",
+   "review_note": "LICENSE：covered by one of two licenses: AGPL v3.0 / Bitwarden License v1.0"
+  },
+  {
+   "repo": "openai/openai-python",
+   "expected": "open_core_cloud",
+   "tier": "main",
+   "why": "Apache-2.0 开源客户端，功能依赖 OpenAI 托管服务与 API Key（云依赖）",
+   "review_note": "README：provides convenient access to the OpenAI REST API"
+  },
+  {
+   "repo": "anthropics/anthropic-sdk-python",
+   "expected": "open_core_cloud",
+   "tier": "main",
+   "why": "Apache-2.0 开源客户端，功能依赖 Anthropic 托管 API 与 API Key（云依赖）",
+   "review_note": "README：provides access to the Claude API"
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "expected": "closed_binary",
+   "tier": "main",
+   "why": "仓库不含主程序源码，许可为保留所有权利（专有）",
+   "review_note": "API 无 license；README 为产品介绍（采集时再核对 LICENSE.md）"
+  },
+  {
+   "repo": "github/copilot-cli",
+   "expected": "closed_binary",
+   "tier": "main",
+   "why": "GitHub Copilot CLI License（专有，授予安装使用的许可）",
+   "review_note": "LICENSE 开头：GitHub Copilot CLI License 1. License Grant …"
+  },
+  {
+   "repo": "mapbox/mapbox-gl-js",
+   "expected": "closed_binary",
+   "tier": "main",
+   "why": "v2 起专有许可（All rights reserved，受 Mapbox 条款约束）",
+   "review_note": "LICENSE 开头：mapbox-gl-js v2.0 … All rights reserved. The software … are licensed under…"
+  },
+  {
+   "repo": "TypingMind/typingmind",
+   "expected": "closed_binary",
+   "tier": "main",
+   "why": "LICENSE 明确写 NOT open-source，仓库为编译后的前端供自托管",
+   "review_note": "LICENSE：NOTE: This is NOT an open-source software. The source code here is compiled …"
+  },
+  {
+   "repo": "espressif/esp32-wifi-lib",
+   "expected": "closed_binary",
+   "tier": "main",
+   "why": "仓库内容是闭源 Wi-Fi 预编译库（.a），无源码",
+   "review_note": "README：contains binary libraries supporting the ESP32 series RF subsystems"
+  },
+  {
+   "repo": "nxp-imx/imx-firmware",
+   "expected": "closed_binary",
+   "tier": "main",
+   "why": "NXP 软件许可协议下的闭源固件二进制",
+   "review_note": "LICENSE 开头：LA_OPT_NXP_Software_License …"
+  },
+  {
+   "repo": "RPi-Distro/firmware-nonfree",
+   "expected": "closed_binary",
+   "tier": "main",
+   "why": "Raspberry Pi OS 的 non-free 固件二进制（闭源 blobs）",
+   "review_note": "仓库名即 firmware-nonfree；无 README 无许可，内容为固件 blob"
+  },
+  {
+   "repo": "chatwoot/chatwoot",
+   "expected": "open_core_cloud",
+   "tier": "reserve",
+   "why": "MIT + enterprise/ 目录另行授权",
+   "review_note": "LICENSE：All content that resides under the \"enterprise/\" directory …"
+  },
+  {
+   "repo": "strapi/strapi",
+   "expected": "open_core_cloud",
+   "tier": "reserve",
+   "why": "MIT + ee 目录另行授权（Strapi Enterprise）",
+   "review_note": "LICENSE：Portions of the Strapi software are licensed as follows…"
+  },
+  {
+   "repo": "windmill-labs/windmill",
+   "expected": "open_core_cloud",
+   "tier": "reserve",
+   "why": "AGPL/Apache 混合 + 企业版专有目录",
+   "review_note": "LICENSE：variously licensed under Apache 2.0 / AGPLv3 / enterprise"
+  },
+  {
+   "repo": "twilio/twilio-python",
+   "expected": "open_core_cloud",
+   "tier": "reserve",
+   "why": "MIT 开源客户端，必须有 Twilio 账号与凭据（云依赖）"
+  },
+  {
+   "repo": "documenso/documenso",
+   "expected": "open_core_cloud",
+   "tier": "reserve",
+   "why": "AGPL + packages/ee 企业版许可",
+   "review_note": "LICENSE 为 AGPL 全文；ee 目录许可需在树中核对"
+  },
+  {
+   "repo": "raspberrypi/firmware",
+   "expected": "closed_binary",
+   "tier": "reserve",
+   "why": "含 Broadcom 闭源固件与预编译二进制",
+   "review_note": "历史 60GB，浅克隆也可能超 500MB 上限"
+  },
+  {
+   "repo": "armbian/firmware",
+   "expected": "closed_binary",
+   "tier": "reserve",
+   "why": "二进制固件文件集合（README：binary firmware files）",
+   "review_note": "无许可文件"
+  },
+  {
+   "repo": "cockroachdb/cockroach",
+   "expected": "source_available",
+   "tier": "reserve",
+   "why": "CockroachDB Software License",
+   "review_note": "LICENSE：CockroachDB Software License Acceptance"
+  },
+  {
+   "repo": "hashicorp/nomad",
+   "expected": "source_available",
+   "tier": "reserve",
+   "why": "BUSL-1.1"
+  },
+  {
+   "repo": "psf/requests",
+   "expected": "open",
+   "tier": "reserve",
+   "why": "Apache-2.0"
+  }
+ ]
+}

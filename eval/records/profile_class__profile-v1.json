@@ -1,0 +1,204 @@
+{
+ "code_commit": "21a17a8",
+ "dataset": {
+  "hash": "sha256:a2ec98f305aa80add180e8f7c3be7539f8f91a4ab9a7ea746cca274d63eaac86",
+  "n": 30,
+  "name": "profile-v1",
+  "positives": 0,
+  "sources": [
+   "public-known"
+  ]
+ },
+ "description": "B 块：画像分类（open / source_available / open_core_cloud / closed_binary / no_license / custom），输入是许可与树的聚合特征",
+ "detector": "profile_class",
+ "evidence_support": {
+  "features": {
+   "n": 174,
+   "rate": 1.0,
+   "supported": 174
+  },
+  "proscons": {
+   "n": 171,
+   "rate": 1.0,
+   "supported": 171
+  }
+ },
+ "generated_at": "2026-12-13",
+ "license_agreement": {
+  "agree": 8,
+  "disagree": [],
+  "n": 8,
+  "rate": 1.0
+ },
+ "multiclass": {
+  "accuracy": 0.7667,
+  "failures": [
+   {
+    "id": "prof-004",
+    "label": "open",
+    "pred": "custom",
+    "reasons": [
+     "许可文本无法识别，需人工"
+    ],
+    "repo": "curl/curl"
+   },
+   {
+    "id": "prof-014",
+    "label": "source_available",
+    "pred": "open",
+    "reasons": [
+     "OSI/开放许可，未触发 open-core、二进制或云依赖规则"
+    ],
+    "repo": "directus/directus"
+   },
+   {
+    "id": "prof-016",
+    "label": "source_available",
+    "pred": "custom",
+    "reasons": [
+     "许可文本无法识别，需人工"
+    ],
+    "repo": "Unity-Technologies/UnityCsReference"
+   },
+   {
+    "id": "prof-022",
+    "label": "open_core_cloud",
+    "pred": "open",
+    "reasons": [
+     "OSI/开放许可，未触发 open-core、二进制或云依赖规则"
+    ],
+    "repo": "openai/openai-python"
+   },
+   {
+    "id": "prof-025",
+    "label": "closed_binary",
+    "pred": "custom",
+    "reasons": [
+     "许可文本无法识别，需人工"
+    ],
+    "repo": "github/copilot-cli"
+   },
+   {
+    "id": "prof-026",
+    "label": "closed_binary",
+    "pred": "open",
+    "reasons": [
+     "OSI/开放许可，未触发 open-core、二进制或云依赖规则"
+    ],
+    "repo": "mapbox/mapbox-gl-js"
+   },
+   {
+    "id": "prof-027",
+    "label": "closed_binary",
+    "pred": "custom",
+    "reasons": [
+     "许可文本无法识别，需人工"
+    ],
+    "repo": "TypingMind/typingmind"
+   }
+  ],
+  "labels": [
+   "open",
+   "source_available",
+   "open_core_cloud",
+   "closed_binary"
+  ],
+  "matrix": {
+   "closed_binary": {
+    "closed_binary": 4,
+    "custom": 2,
+    "no_license": 0,
+    "open": 1,
+    "open_core_cloud": 0,
+    "source_available": 0,
+    "unknown": 0
+   },
+   "open": {
+    "closed_binary": 0,
+    "custom": 1,
+    "no_license": 0,
+    "open": 7,
+    "open_core_cloud": 0,
+    "source_available": 0,
+    "unknown": 0
+   },
+   "open_core_cloud": {
+    "closed_binary": 0,
+    "custom": 0,
+    "no_license": 0,
+    "open": 1,
+    "open_core_cloud": 6,
+    "source_available": 0,
+    "unknown": 0
+   },
+   "source_available": {
+    "closed_binary": 0,
+    "custom": 1,
+    "no_license": 0,
+    "open": 1,
+    "open_core_cloud": 0,
+    "source_available": 6,
+    "unknown": 0
+   }
+  },
+  "per_class": {
+   "closed_binary": {
+    "fn": 3,
+    "fp": 0,
+    "n": 7,
+    "precision": 1.0,
+    "recall": 0.5714,
+    "tp": 4
+   },
+   "open": {
+    "fn": 1,
+    "fp": 3,
+    "n": 8,
+    "precision": 0.7,
+    "recall": 0.875,
+    "tp": 7
+   },
+   "open_core_cloud": {
+    "fn": 1,
+    "fp": 0,
+    "n": 7,
+    "precision": 1.0,
+    "recall": 0.8571,
+    "tp": 6
+   },
+   "source_available": {
+    "fn": 2,
+    "fp": 0,
+    "n": 8,
+    "precision": 1.0,
+    "recall": 0.75,
+    "tp": 6
+   }
+  },
+  "predictions": [
+   "open",
+   "source_available",
+   "open_core_cloud",
+   "closed_binary",
+   "no_license",
+   "custom",
+   "unknown"
+  ]
+ },
+ "n_cases": 30,
+ "params": {
+  "closed_bin_min_files": 3,
+  "cloud_vendor_key_min": 1,
+  "header_read_bytes": 4096,
+  "header_sample_files": 300,
+  "license_read_bytes": 120000,
+  "magic_read_bytes": 1024,
+  "max_cli_files": 12,
+  "max_heads": 20000,
+  "max_manifests": 25,
+  "max_text_bytes": 1000000,
+  "opencore_max_depth": 4,
+  "opencore_min_files": 5
+ },
+ "params_hash": "sha256:542a129c7e9761e4"
+}

@@ -1,0 +1,19 @@
+{
+ "avatar_url": "https://avatars.example.invalid/u/1",
+ "bio": "PII bio text",
+ "blog": "https://pii-alice.example.invalid",
+ "company": "PIICorp",
+ "created_at": "2020-01-01T00:00:00Z",
+ "email": "pii-alice@example.invalid",
+ "followers": 2,
+ "following": 1,
+ "id": 1,
+ "location": "PIIville",
+ "login": "pii-alice",
+ "name": "PII Alice Smith",
+ "node_id": "U1",
+ "public_gists": 0,
+ "public_repos": 3,
+ "twitter_username": "pii_alice_tw",
+ "type": "User"
+}

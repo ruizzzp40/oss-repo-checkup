@@ -1,0 +1,232 @@
+{
+ "by_category": {
+  "legit-ecosystem": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 91
+  },
+  "legit-near-name": {
+   "flag_rate": 0.8182,
+   "flagged": 36,
+   "label": false,
+   "n": 44
+  },
+  "squat-edit1": {
+   "flag_rate": 1.0,
+   "flagged": 35,
+   "label": true,
+   "n": 35
+  },
+  "squat-homoglyph": {
+   "flag_rate": 1.0,
+   "flagged": 51,
+   "label": true,
+   "n": 51
+  },
+  "squat-lure": {
+   "flag_rate": 1.0,
+   "flagged": 48,
+   "label": true,
+   "n": 48
+  },
+  "squat-separator": {
+   "flag_rate": 1.0,
+   "flagged": 54,
+   "label": true,
+   "n": 54
+  },
+  "unrelated": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 77
+  }
+ },
+ "code_commit": "855711d",
+ "confusion": {
+  "fn": 0,
+  "fp": 36,
+  "tn": 176,
+  "tp": 188
+ },
+ "dataset": {
+  "hash": "sha256:ca81d52989b94d42499368adda27fd33ba286128c5c876ede5a5e1135d664e0e",
+  "n": 400,
+  "name": "synthetic-names-v1",
+  "positives": 188,
+  "sources": [
+   "synthetic"
+  ]
+ },
+ "description": "A3 名称近似/仿冒式命名（分隔符/同形字符/编辑距离/诱导词）",
+ "detector": "name_alike",
+ "failures": [
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0002",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0009",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0025",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0030",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0032",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0042",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0044",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0065",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0084",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0098",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0115",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0120",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0158",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0190",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0231",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0232",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0244",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0246",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0254",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "legit-near-name",
+   "flagged": true,
+   "id": "nm-0258",
+   "label": false,
+   "score": 1.0
+  }
+ ],
+ "generated_at": "2026-12-13",
+ "metrics": {
+  "accuracy": 0.91,
+  "f1": 0.9126,
+  "fpr": 0.1698,
+  "fpr_ci95": [
+   0.1253,
+   0.2261
+  ],
+  "precision": 0.8393,
+  "recall": 1.0,
+  "recall_ci95": [
+   0.98,
+   1.0
+  ]
+ },
+ "n_cases": 400,
+ "params": {
+  "active_min_days_after_create": 30,
+  "dormant_days": 365,
+  "edit1_min_len": 4,
+  "edit2_min_len": 9,
+  "new_candidate_days": 180,
+  "recent_push_days": 90
+ },
+ "params_hash": "sha256:7df54b74614404e4"
+}

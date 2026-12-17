@@ -1,0 +1,5 @@
+{
+ "n8n-io/n8n": "克隆不可用（timeout）：超过时间上限 600 秒，已终止",
+ "PostHog/posthog": "采集失败：git ls-tree 超时（300 秒）",
+ "Infisical/infisical": "克隆不可用（oversize）：克隆中占用超过上限 500 MB，已终止"
+}

@@ -1,0 +1,33 @@
+[
+ {
+  "assets": [
+   {
+    "download_count": 9,
+    "name": "setup.exe",
+    "size": 999,
+    "uploader": {
+     "avatar_url": "https://avatars.example.invalid/u/2001",
+     "email": "pii-squatter@example.invalid",
+     "html_url": "https://example.invalid/pii-squatter",
+     "id": 2001,
+     "login": "pii-squatter",
+     "node_id": "N2001",
+     "type": "User"
+    }
+   }
+  ],
+  "author": {
+   "avatar_url": "https://avatars.example.invalid/u/2001",
+   "email": "pii-squatter@example.invalid",
+   "html_url": "https://example.invalid/pii-squatter",
+   "id": 2001,
+   "login": "pii-squatter",
+   "node_id": "N2001",
+   "type": "User"
+  },
+  "draft": false,
+  "prerelease": false,
+  "published_at": "2026-06-02T00:00:00Z",
+  "tag_name": "v1"
+ }
+]

@@ -1,0 +1,258 @@
+{
+ "by_category": {
+  "fork-active": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 67
+  },
+  "fork-dormant": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 90
+  },
+  "legit-near-name": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 33
+  },
+  "legit-new-near-name": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 30
+  },
+  "squat-new-popular": {
+   "flag_rate": 1.0,
+   "flagged": 96,
+   "label": true,
+   "n": 96
+  },
+  "squat-stale-target": {
+   "flag_rate": 0.4048,
+   "flagged": 34,
+   "label": true,
+   "n": 84
+  }
+ },
+ "code_commit": "855711d",
+ "confusion": {
+  "fn": 50,
+  "fp": 0,
+  "tn": 220,
+  "tp": 130
+ },
+ "dataset": {
+  "hash": "sha256:73531f90da758361f4dcf459b5ec94c9f6b54424ee3bd176f3994684c450acc6",
+  "n": 400,
+  "name": "synthetic-forks-v1",
+  "positives": 180,
+  "sources": [
+   "synthetic"
+  ]
+ },
+ "description": "A3 fork/候选分类（元数据；>= 2 个独立指示项且含名称近似才算 可疑）",
+ "detector": "fork_class",
+ "extra": {
+  "classes_by_category": {
+   "fork-active": {
+    "活跃改版": 67
+   },
+   "fork-dormant": {
+    "休眠": 90
+   },
+   "legit-near-name": {
+    "无法判断": 33
+   },
+   "legit-new-near-name": {
+    "无法判断": 30
+   },
+   "squat-new-popular": {
+    "可疑": 96
+   },
+   "squat-stale-target": {
+    "可疑": 34,
+    "无法判断": 50
+   }
+  },
+  "md_lines": [
+   "\n## 各类别的分类分布\n",
+   "- fork-active：{\"活跃改版\": 67}",
+   "- fork-dormant：{\"休眠\": 90}",
+   "- legit-near-name：{\"无法判断\": 33}",
+   "- legit-new-near-name：{\"无法判断\": 30}",
+   "- squat-new-popular：{\"可疑\": 96}",
+   "- squat-stale-target：{\"可疑\": 34, \"无法判断\": 50}"
+  ]
+ },
+ "failures": [
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0017",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0072",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0074",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0078",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0094",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0099",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0109",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0115",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0124",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0131",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0132",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0133",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0135",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0141",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0146",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0149",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0161",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0162",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0164",
+   "label": true,
+   "score": 2.0
+  },
+  {
+   "category": "squat-stale-target",
+   "flagged": false,
+   "id": "fk-0166",
+   "label": true,
+   "score": 2.0
+  }
+ ],
+ "generated_at": "2026-12-13",
+ "metrics": {
+  "accuracy": 0.875,
+  "f1": 0.8387,
+  "fpr": 0.0,
+  "fpr_ci95": [
+   0.0,
+   0.0172
+  ],
+  "precision": 1.0,
+  "recall": 0.7222,
+  "recall_ci95": [
+   0.6527,
+   0.7825
+  ]
+ },
+ "n_cases": 400,
+ "params": {
+  "active_min_days_after_create": 30,
+  "dormant_days": 365,
+  "edit1_min_len": 4,
+  "edit2_min_len": 9,
+  "new_candidate_days": 180,
+  "recent_push_days": 90
+ },
+ "params_hash": "sha256:7df54b74614404e4"
+}

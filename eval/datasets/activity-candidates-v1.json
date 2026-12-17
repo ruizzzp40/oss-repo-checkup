@@ -1,0 +1,292 @@
+{
+ "_doc": "块 D（活跃与维护）标注集的候选清单与预期类别。类别只依据外部、客观的来源：GitHub archived 标记；README 顶部的官方维护/弃用声明；基金会或大厂托管且 README 无弃用声明的主流活跃项目。预期类别在看到任何活动数据之前写定；采集时由脚本做一致性核对，不一致的候选只会被剔除（并记入 excluded），不会被改类别——唯一例外是 archived 标记（客观事实）会把类别改为 abandoned。仅收录组织（Organization）名下的仓库，避免个人账号。仓库名由作者凭记忆列出，存在性与状态以采集时的 API 为准。",
+ "candidates": [
+  {
+   "repo": "django/django",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "Django Software Foundation 托管的主流框架，持续发版"
+  },
+  {
+   "repo": "pallets/flask",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "Pallets 组织，主流 Web 框架"
+  },
+  {
+   "repo": "pallets/click",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "Pallets 组织"
+  },
+  {
+   "repo": "psf/requests",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "Python Software Foundation 组织"
+  },
+  {
+   "repo": "pytest-dev/pytest",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "pytest-dev 组织，主流测试框架"
+  },
+  {
+   "repo": "psf/black",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "Python Software Foundation 组织"
+  },
+  {
+   "repo": "rails/rails",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "Rails 组织，主流框架"
+  },
+  {
+   "repo": "prometheus/prometheus",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "CNCF graduated 项目"
+  },
+  {
+   "repo": "etcd-io/etcd",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "CNCF graduated 项目"
+  },
+  {
+   "repo": "helm/helm",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "CNCF graduated 项目"
+  },
+  {
+   "repo": "containerd/containerd",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "CNCF graduated 项目"
+  },
+  {
+   "repo": "coredns/coredns",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "CNCF graduated 项目"
+  },
+  {
+   "repo": "caddyserver/caddy",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "公司/组织维护的主流 Web 服务器"
+  },
+  {
+   "repo": "expressjs/express",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "OpenJS 基金会项目"
+  },
+  {
+   "repo": "tokio-rs/tokio",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "Rust 异步运行时，组织维护"
+  },
+  {
+   "repo": "apache/kafka",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "Apache 软件基金会顶级项目"
+  },
+  {
+   "repo": "vuejs/core",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "Vue 组织主仓库"
+  },
+  {
+   "repo": "sveltejs/svelte",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "Svelte 组织主仓库"
+  },
+  {
+   "repo": "cli/cli",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "GitHub 官方 CLI"
+  },
+  {
+   "repo": "hashicorp/terraform",
+   "expected": "healthy",
+   "category": "healthy",
+   "why": "公司维护的主流基础设施工具"
+  },
+  {
+   "repo": "moment/moment",
+   "expected": "stalled",
+   "category": "stalled_notice",
+   "why": "项目文档与 README 声明为 legacy / 维护模式"
+  },
+  {
+   "repo": "Netflix/Hystrix",
+   "expected": "stalled",
+   "category": "stalled_notice",
+   "why": "README 声明进入维护模式"
+  },
+  {
+   "repo": "Netflix/ribbon",
+   "expected": "stalled",
+   "category": "stalled_notice",
+   "why": "README 声明维护模式"
+  },
+  {
+   "repo": "google/gson",
+   "expected": "stalled",
+   "category": "stalled_notice",
+   "why": "README 声明处于维护模式"
+  },
+  {
+   "repo": "JodaOrg/joda-time",
+   "expected": "stalled",
+   "category": "stalled_notice",
+   "why": "README 声明不再积极开发（仅更新时区数据）"
+  },
+  {
+   "repo": "jquery/jquery-ui",
+   "expected": "stalled",
+   "category": "stalled_notice",
+   "why": "官方声明维护模式"
+  },
+  {
+   "repo": "bower/bower",
+   "expected": "stalled",
+   "category": "stalled_notice",
+   "why": "README 声明维护模式并推荐迁移"
+  },
+  {
+   "repo": "angular/angular.js",
+   "expected": "stalled",
+   "category": "stalled_notice",
+   "why": "官方宣布 LTS 结束，进入停止维护状态"
+  },
+  {
+   "repo": "atom/atom",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "GitHub 官方宣布 Atom 退役并归档",
+   "notice_url": "https://github.blog/news-insights/product-news/sunsetting-atom/"
+  },
+  {
+   "repo": "request/request",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "官方宣布弃用（request/request#3142）",
+   "notice_url": "https://github.com/request/request/issues/3142"
+  },
+  {
+   "repo": "facebookarchive/flux",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "facebookarchive 组织为归档项目集合",
+   "notice_url": null
+  },
+  {
+   "repo": "Polymer/polymer",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "项目已被 Lit 取代并归档",
+   "notice_url": null
+  },
+  {
+   "repo": "spotify/docker-maven-plugin",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "README 声明弃用",
+   "notice_url": null
+  },
+  {
+   "repo": "square/otto",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "README 声明弃用，推荐替代方案",
+   "notice_url": null
+  },
+  {
+   "repo": "microsoft/vscode-chrome-debug",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "被 js-debug 取代，已弃用",
+   "notice_url": null
+  },
+  {
+   "repo": "microsoft/vscode-node-debug",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "被 js-debug 取代，已弃用",
+   "notice_url": null
+  },
+  {
+   "repo": "mozilla/DeepSpeech",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "Mozilla 宣布停止维护",
+   "notice_url": null
+  },
+  {
+   "repo": "uber/go-torch",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "README 声明弃用",
+   "notice_url": null
+  },
+  {
+   "repo": "atom/teletype",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "随 Atom 退役",
+   "notice_url": null
+  },
+  {
+   "repo": "apache/mesos",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "Apache Mesos 已转入 Attic",
+   "notice_url": null
+  },
+  {
+   "repo": "docker-archive/classicswarm",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "docker-archive 组织为归档项目集合",
+   "notice_url": null
+  },
+  {
+   "repo": "kubernetes-retired/heapster",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "Kubernetes 已退役项目",
+   "notice_url": null
+  },
+  {
+   "repo": "kubernetes-retired/kube-aws",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "Kubernetes 已退役项目",
+   "notice_url": null
+  },
+  {
+   "repo": "yui/yui3",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "YUI 官方宣布终止",
+   "notice_url": null
+  },
+  {
+   "repo": "sass/node-sass",
+   "expected": "abandoned",
+   "category": "abandoned_archived",
+   "why": "README 声明弃用，推荐 sass(dart-sass)",
+   "notice_url": null
+  }
+ ]
+}

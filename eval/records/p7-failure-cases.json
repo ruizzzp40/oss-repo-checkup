@@ -1,0 +1,1130 @@
+{
+ "_note": "v2 评估结构化失败案例库。只含序号与盲审编号，不含真实仓库名。failure_type 说明见 p7-failure-cases.md。",
+ "n_cases": 120,
+ "cases": [
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-01-2",
+   "target": "t01",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-001"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-01-3",
+   "target": "t01",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-002"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-02-1",
+   "target": "t02",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-003"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-02-3",
+   "target": "t02",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-004"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-02-4",
+   "target": "t02",
+   "failure_type": "excluded_by_rule",
+   "description": "进入候选池但被排除规则删除（mirror）",
+   "case_id": "P7F-005"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-02-5",
+   "target": "t02",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-006"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-02-6",
+   "target": "t02",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-007"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-03-4",
+   "target": "t03",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-008"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-03-5",
+   "target": "t03",
+   "failure_type": "ranked_below_k",
+   "description": "在候选池内但排在第 26 名，未进前 10（排序问题）",
+   "case_id": "P7F-009"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-03-6",
+   "target": "t03",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-010"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-04-1",
+   "target": "t04",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-011"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-04-2",
+   "target": "t04",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-012"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-04-3",
+   "target": "t04",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-013"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-04-4",
+   "target": "t04",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-014"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-05-1",
+   "target": "t05",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-015"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-05-2",
+   "target": "t05",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-016"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-05-3",
+   "target": "t05",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-017"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-06-1",
+   "target": "t06",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-018"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-06-4",
+   "target": "t06",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-019"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-06-5",
+   "target": "t06",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-020"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-06-6",
+   "target": "t06",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-021"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-07-2",
+   "target": "t07",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-022"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-07-3",
+   "target": "t07",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-023"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-07-4",
+   "target": "t07",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-024"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-07-5",
+   "target": "t07",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-025"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-08-1",
+   "target": "t08",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-026"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-08-2",
+   "target": "t08",
+   "failure_type": "ranked_below_k",
+   "description": "在候选池内但排在第 40 名，未进前 10（排序问题）",
+   "case_id": "P7F-027"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-08-3",
+   "target": "t08",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-028"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-09-1",
+   "target": "t09",
+   "failure_type": "ranked_below_k",
+   "description": "在候选池内但排在第 14 名，未进前 10（排序问题）",
+   "case_id": "P7F-029"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-09-2",
+   "target": "t09",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-030"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-09-3",
+   "target": "t09",
+   "failure_type": "ranked_below_k",
+   "description": "在候选池内但排在第 31 名，未进前 10（排序问题）",
+   "case_id": "P7F-031"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-09-4",
+   "target": "t09",
+   "failure_type": "ranked_below_k",
+   "description": "在候选池内但排在第 32 名，未进前 10（排序问题）",
+   "case_id": "P7F-032"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-09-5",
+   "target": "t09",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-033"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-10-1",
+   "target": "t10",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-034"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-10-2",
+   "target": "t10",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-035"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-10-3",
+   "target": "t10",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-036"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-10-4",
+   "target": "t10",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-037"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-11-2",
+   "target": "t11",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-038"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-11-3",
+   "target": "t11",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-039"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-11-4",
+   "target": "t11",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-040"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-12-1",
+   "target": "t12",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-041"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-12-2",
+   "target": "t12",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-042"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-12-3",
+   "target": "t12",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-043"
+  },
+  {
+   "block": "A",
+   "item": "A2",
+   "source": "fresh-competitors-p7",
+   "id": "cr2fresh-12-4",
+   "target": "t12",
+   "failure_type": "not_in_candidate_pool",
+   "description": "公认竞品未进入搜索候选池（候选生成/官方搜索覆盖不足）",
+   "case_id": "P7F-044"
+  },
+  {
+   "block": "A",
+   "item": "A1",
+   "source": "blind-review Pack A",
+   "id": "A-04",
+   "failure_type": "blind_review_disagreement",
+   "description": "复核员 B 判复制或再发布（279 个文件逐字节相同的快照再上传）；A1 不相似（shared 7982，包含度 0.15/0.12）：两侧仓库都大，包含度被稀释",
+   "case_id": "P7F-045"
+  },
+  {
+   "block": "A",
+   "item": "A1",
+   "source": "blind-review Pack A",
+   "id": "A-13",
+   "failure_type": "blind_review_disagreement",
+   "description": "复核员 B 判共同来源或官方关联（共同上游打包历史）；A1 不相似（shared 42）。仅主口径分歧",
+   "case_id": "P7F-046"
+  },
+  {
+   "block": "A",
+   "item": "A1",
+   "source": "blind-review Pack A",
+   "id": "A-34",
+   "failure_type": "rubric_ambiguity",
+   "description": "非官方中文文档翻译；复核员 B 判部分复制或衍生，A1 不相似（候选无源码文件）。标准只定义官方翻译；A1 不比对文档",
+   "case_id": "P7F-047"
+  },
+  {
+   "block": "A",
+   "item": "A1",
+   "source": "blind-review Pack A",
+   "id": "A-35",
+   "failure_type": "rubric_ambiguity",
+   "description": "发行产物打包再分发（vendoring）；复核员 B 判部分复制或衍生，A1 不相似（包含度 <0.01）",
+   "case_id": "P7F-048"
+  },
+  {
+   "block": "A",
+   "item": "A1",
+   "source": "blind-review Pack A",
+   "id": "A-50",
+   "failure_type": "blind_review_disagreement",
+   "description": "早期版本连同历史再上传，上游后来重写，当前内容无重合；A1 不相似（包含度 0.03/0.16）。需历史比对",
+   "case_id": "P7F-049"
+  },
+  {
+   "block": "A",
+   "item": "A1",
+   "source": "blind-review Pack A",
+   "id": "A-38",
+   "failure_type": "rubric_ambiguity",
+   "description": "一方自述源自闭源产品；复核员 B 无法判断，需比对官方发行包（不在允许数据范围）",
+   "case_id": "P7F-050"
+  },
+  {
+   "block": "A",
+   "item": "A1",
+   "source": "blind-review Pack A",
+   "id": "A-32",
+   "failure_type": "insufficient_evidence",
+   "description": "两侧无可读 README 或源码；复核员 B 无法判断",
+   "case_id": "P7F-051"
+  },
+  {
+   "block": "A",
+   "item": "A1",
+   "source": "blind-review Pack A",
+   "id": "A-23",
+   "failure_type": "observation",
+   "description": "镜像的再镜像且许可由 Apache-2.0 改为 MIT；A1 与 复核员 B 一致判相似，但 A1 不输出许可差异",
+   "case_id": "P7F-052"
+  },
+  {
+   "block": "A",
+   "item": "A1",
+   "source": "codesim-v1",
+   "id": "codesim-v1 部分拷贝类",
+   "failure_type": "partial_copy_miss",
+   "description": "拷贝 50% 文件 8/12、拷贝 30% 3/12；任一方向包含度 <0.5 的部分拷贝漏报（A1 v1 记录）",
+   "case_id": "P7F-053"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B (v2 rescan)",
+   "id": "B04",
+   "failure_type": "high_alert_on_normal_install",
+   "description": "v2 仍为高置信；复核员 B 判正常的安装或构建写法（关注程度低）。CI 中按官方地址安装 CLI",
+   "case_id": "P7F-054"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B (v2 rescan)",
+   "id": "B13",
+   "failure_type": "high_alert_on_normal_install",
+   "description": "v2 仍为高置信；复核员 B 判正常的安装或构建写法（关注程度低）。devcontainer 中官方快速安装",
+   "case_id": "P7F-055"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B (v2 rescan)",
+   "id": "B22",
+   "failure_type": "high_alert_on_normal_install",
+   "description": "v2 仍为高置信；复核员 B 判正常的安装或构建写法（关注程度低）。同 B04 文件",
+   "case_id": "P7F-056"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B (v2 rescan)",
+   "id": "B23",
+   "failure_type": "high_alert_on_normal_install",
+   "description": "v2 仍为高置信；复核员 B 判正常的安装或构建写法（关注程度低）。devcontainer 下载官方固定版本安装脚本并执行",
+   "case_id": "P7F-057"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B (v2 rescan)",
+   "id": "B24",
+   "failure_type": "high_alert_on_normal_install",
+   "description": "v2 仍为高置信；复核员 B 判正常的安装或构建写法（关注程度低）。从第三方 GitHub Release 下载固定版本脚本配置开发环境",
+   "case_id": "P7F-058"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B01",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-059"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B02",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-060"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B03",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-061"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B05",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-062"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B06",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-063"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B08",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-064"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B09",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-065"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B10",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-066"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B11",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-067"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B12",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-068"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B15",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-069"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B17",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-070"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B19",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-071"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B20",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-072"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B21",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-073"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B25",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-074"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B26",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-075"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B27",
+   "failure_type": "v1_false_high_fixed_in_v2",
+   "description": "v1 高置信，复核员 B 不认为值得关注；v2 已降级或不再命中",
+   "case_id": "P7F-076"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B19",
+   "failure_type": "rubric_ambiguity",
+   "description": "标出行是注释，下一行才是执行行；v2 降为低",
+   "case_id": "P7F-077"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B07",
+   "failure_type": "observation",
+   "description": "测试数据内嵌 base64 PNG；v1/v2 均为低，复核员 B 判无关",
+   "case_id": "P7F-078"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B21",
+   "failure_type": "unauditable_bundle",
+   "description": "前端打包产物，人工无法细审；v2 降为低，报告应写明「打包产物未细审」",
+   "case_id": "P7F-079"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "blind-review Pack B",
+   "id": "B27",
+   "failure_type": "unauditable_bundle",
+   "description": "前端打包产物，人工无法细审；v2 降为低，报告应写明「打包产物未细审」",
+   "case_id": "P7F-080"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "fresh-p7-secrepo",
+   "id": "f009",
+   "failure_type": "false_positive_high",
+   "description": "正常仓库高置信告警 download_exec（1 条）",
+   "case_id": "P7F-081"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "fresh-p7-secrepo",
+   "id": "f027",
+   "failure_type": "false_positive_high",
+   "description": "正常仓库高置信告警 download_exec（2 条），另有中置信 download_exec、long_base64",
+   "case_id": "P7F-082"
+  },
+  {
+   "block": "C",
+   "item": "C2",
+   "source": "secpat-synth-v2",
+   "id": "secpat-synth-v2 漏报 1 例",
+   "failure_type": "false_negative_synth",
+   "description": "合成集召回 18/19",
+   "case_id": "P7F-083"
+  },
+  {
+   "block": "C",
+   "item": "C3",
+   "source": "fresh-p7-telemetry-absent",
+   "id": "f008",
+   "failure_type": "false_positive_code_evidence",
+   "description": "文档未声明遥测的仓库出现代码遥测证据：google_analytics SDK；文档 doc_claim=denies",
+   "case_id": "P7F-084"
+  },
+  {
+   "block": "C",
+   "item": "C3",
+   "source": "fresh-p7-telemetry-absent",
+   "id": "f013",
+   "failure_type": "false_positive_code_evidence",
+   "description": "文档未声明遥测的仓库出现代码遥测证据：vercel_analytics + 1 个遥测域名；doc_claim=declares",
+   "case_id": "P7F-085"
+  },
+  {
+   "block": "C",
+   "item": "C3",
+   "source": "fresh-p7-telemetry-absent",
+   "id": "f024",
+   "failure_type": "false_positive_code_evidence",
+   "description": "文档未声明遥测的仓库出现代码遥测证据：2 个遥测域名；doc_claim=denies",
+   "case_id": "P7F-086"
+  },
+  {
+   "block": "C",
+   "item": "C3",
+   "source": "fresh normal labels",
+   "id": "f007,f009,f010,f012,f027",
+   "failure_type": "label_boundary_excluded",
+   "description": "新集 5 个遥测边界（产品自含遥测组件、changelog 单句、可选追踪导出 ×2、文档在仓库外），剔除后 declared=0，C3 新集召回无法测量",
+   "case_id": "P7F-087"
+  },
+  {
+   "block": "C",
+   "item": "C3",
+   "source": "telemetry-declared-v1-p7v2",
+   "id": "开发集 3 例",
+   "failure_type": "regression_on_dev",
+   "description": "C3 v2 在开发集声明遥测召回从 7/7 降到 4/7（结构化匹配更严格）",
+   "case_id": "P7F-088"
+  },
+  {
+   "block": "C",
+   "item": "C3-docs",
+   "source": "blind-review Pack C",
+   "id": "C-01",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "doc_claim=declares，复核员 B 否：telemetry 出现在迁移说明与 API 产品功能中",
+   "case_id": "P7F-089"
+  },
+  {
+   "block": "C",
+   "item": "C3-docs",
+   "source": "blind-review Pack C",
+   "id": "C-03",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "doc_claim=declares，复核员 B 否：插桩 SPI 属产品功能",
+   "case_id": "P7F-090"
+  },
+  {
+   "block": "C",
+   "item": "C3-docs",
+   "source": "blind-review Pack C",
+   "id": "C-07",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "doc_claim=denies，复核员 B 是：changelog 单句声明默认开启遥测及关闭方式（人与人分歧）",
+   "case_id": "P7F-091"
+  },
+  {
+   "block": "C",
+   "item": "C3-docs",
+   "source": "blind-review Pack C",
+   "id": "C-08",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "doc_claim=declares，复核员 B 否：产品本身是错误追踪工具",
+   "case_id": "P7F-092"
+  },
+  {
+   "block": "C",
+   "item": "C3-docs",
+   "source": "blind-review Pack C",
+   "id": "C-09",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "doc_claim=declares，复核员 B 否：CI 构建扫描徽章",
+   "case_id": "P7F-093"
+  },
+  {
+   "block": "C",
+   "item": "C3-docs",
+   "source": "blind-review Pack C",
+   "id": "C-15",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "doc_claim=declares，复核员 B 否",
+   "case_id": "P7F-094"
+  },
+  {
+   "block": "C",
+   "item": "C3-docs",
+   "source": "blind-review Pack C",
+   "id": "C-17",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "doc_claim=declares，复核员 B 否",
+   "case_id": "P7F-095"
+  },
+  {
+   "block": "C",
+   "item": "C3-code",
+   "source": "blind-review Pack C",
+   "id": "C-03",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "检测器有代码证据，复核员 B 否：插桩 SPI",
+   "case_id": "P7F-096"
+  },
+  {
+   "block": "C",
+   "item": "C3-code",
+   "source": "blind-review Pack C",
+   "id": "C-10",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "检测器 rollbar，复核员 B 否；依赖清单缺失",
+   "case_id": "P7F-097"
+  },
+  {
+   "block": "C",
+   "item": "C3-code",
+   "source": "blind-review Pack C",
+   "id": "C-17",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "检测器有代码证据，复核员 B 否",
+   "case_id": "P7F-098"
+  },
+  {
+   "block": "C",
+   "item": "C3-code",
+   "source": "blind-review Pack C",
+   "id": "C-04",
+   "failure_type": "rubric_ambiguity",
+   "description": "依赖清单缺失或非主语言清单未读取，复核员 B 选无法判断；「否」与「无法判断」界线未统一",
+   "case_id": "P7F-099"
+  },
+  {
+   "block": "C",
+   "item": "C3-code",
+   "source": "blind-review Pack C",
+   "id": "C-07",
+   "failure_type": "rubric_ambiguity",
+   "description": "依赖清单缺失或非主语言清单未读取，复核员 B 选无法判断；「否」与「无法判断」界线未统一",
+   "case_id": "P7F-100"
+  },
+  {
+   "block": "C",
+   "item": "C3-code",
+   "source": "blind-review Pack C",
+   "id": "C-15",
+   "failure_type": "rubric_ambiguity",
+   "description": "依赖清单缺失或非主语言清单未读取，复核员 B 选无法判断；「否」与「无法判断」界线未统一",
+   "case_id": "P7F-101"
+  },
+  {
+   "block": "C",
+   "item": "C3-docs",
+   "source": "blind-review Pack C",
+   "id": "C-11",
+   "failure_type": "rubric_ambiguity",
+   "description": "无根 README，复核员 B 文档声明与隐私均选无法判断；代码有自研遥测模块",
+   "case_id": "P7F-102"
+  },
+  {
+   "block": "C",
+   "item": "C4",
+   "source": "fresh-p7-privacy",
+   "id": "f026",
+   "failure_type": "false_negative",
+   "description": "标注有隐私说明，检测未发现",
+   "case_id": "P7F-103"
+  },
+  {
+   "block": "C",
+   "item": "C4",
+   "source": "blind-review Pack C",
+   "id": "C-05",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "协议/TLS 隐私讨论被检测器当作隐私声明",
+   "case_id": "P7F-104"
+  },
+  {
+   "block": "C",
+   "item": "C4",
+   "source": "blind-review Pack C",
+   "id": "C-15",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "检测器判有，复核员 B 否",
+   "case_id": "P7F-105"
+  },
+  {
+   "block": "C",
+   "item": "C4",
+   "source": "blind-review Pack C",
+   "id": "C-16",
+   "failure_type": "detector_vs_reviewer_b_disagreement",
+   "description": "检测器判有，复核员 B 否",
+   "case_id": "P7F-106"
+  },
+  {
+   "block": "C",
+   "item": "C4",
+   "source": "fresh normal labels",
+   "id": "f011",
+   "failure_type": "label_boundary_excluded",
+   "description": "隐私政策只针对网站，不针对软件本身",
+   "case_id": "P7F-107"
+  },
+  {
+   "block": "D",
+   "item": "D4",
+   "source": "fresh-stall-p7",
+   "id": "p7s037",
+   "failure_type": "false_positive_notice",
+   "description": "随机活跃仓库，README 中文字被识别为 deprecated 声明",
+   "case_id": "P7F-108"
+  },
+  {
+   "block": "D",
+   "item": "D4",
+   "source": "fresh-stall-p7",
+   "id": "p7s064",
+   "failure_type": "false_positive_notice",
+   "description": "README 提及 deprecated 的活跃仓库，被识别为 deprecated 声明",
+   "case_id": "P7F-109"
+  },
+  {
+   "block": "D",
+   "item": "D4",
+   "source": "fresh-stall-p7",
+   "id": "p7s002",
+   "failure_type": "v1_miss_recovered_by_v2",
+   "description": "正例最近仍有提交（v1 漏报），v2 靠维护者声明检出",
+   "case_id": "P7F-110"
+  },
+  {
+   "block": "D",
+   "item": "D4",
+   "source": "fresh-stall-p7",
+   "id": "p7s008",
+   "failure_type": "v1_miss_recovered_by_v2",
+   "description": "正例最近仍有提交（v1 漏报），v2 靠维护者声明检出",
+   "case_id": "P7F-111"
+  },
+  {
+   "block": "D",
+   "item": "D4",
+   "source": "fresh-stall-p7",
+   "id": "p7s011",
+   "failure_type": "v1_miss_recovered_by_v2",
+   "description": "正例最近仍有提交（v1 漏报），v2 靠维护者声明检出",
+   "case_id": "P7F-112"
+  },
+  {
+   "block": "D",
+   "item": "D4",
+   "source": "fresh-stall-p7",
+   "id": "p7s018",
+   "failure_type": "v1_miss_recovered_by_v2",
+   "description": "正例最近仍有提交（v1 漏报），v2 靠维护者声明检出",
+   "case_id": "P7F-113"
+  },
+  {
+   "block": "B",
+   "item": "B 画像分类",
+   "source": "profile-v1",
+   "id": "prof-004",
+   "failure_type": "misclassification",
+   "description": "open → custom：许可文本无法识别",
+   "case_id": "P7F-114"
+  },
+  {
+   "block": "B",
+   "item": "B 画像分类",
+   "source": "profile-v1",
+   "id": "prof-014",
+   "failure_type": "misclassification",
+   "description": "source_available → open",
+   "case_id": "P7F-115"
+  },
+  {
+   "block": "B",
+   "item": "B 画像分类",
+   "source": "profile-v1",
+   "id": "prof-016",
+   "failure_type": "misclassification",
+   "description": "source_available → custom：许可文本无法识别",
+   "case_id": "P7F-116"
+  },
+  {
+   "block": "B",
+   "item": "B 画像分类",
+   "source": "profile-v1",
+   "id": "prof-022",
+   "failure_type": "misclassification",
+   "description": "open_core_cloud → open",
+   "case_id": "P7F-117"
+  },
+  {
+   "block": "B",
+   "item": "B 画像分类",
+   "source": "profile-v1",
+   "id": "prof-025",
+   "failure_type": "misclassification",
+   "description": "closed_binary → custom：许可文本无法识别",
+   "case_id": "P7F-118"
+  },
+  {
+   "block": "B",
+   "item": "B 画像分类",
+   "source": "profile-v1",
+   "id": "prof-026",
+   "failure_type": "misclassification",
+   "description": "closed_binary → open",
+   "case_id": "P7F-119"
+  },
+  {
+   "block": "B",
+   "item": "B 画像分类",
+   "source": "profile-v1",
+   "id": "prof-027",
+   "failure_type": "misclassification",
+   "description": "closed_binary → custom：许可文本无法识别",
+   "case_id": "P7F-120"
+  }
+ ]
+}

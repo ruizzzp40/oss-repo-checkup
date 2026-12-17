@@ -1,0 +1,101 @@
+{
+ "by_category": {
+  "api_heading": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "changelog_privacy": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "design_doc_privacy_middleware": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "docs_telemetry_privacy": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "no_privacy": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "privacy_file": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "readme_privacy_section": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "rfc_data_collection": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  }
+ },
+ "code_commit": "3a13b0a+dirty",
+ "confusion": {
+  "fn": 0,
+  "fp": 0,
+  "tn": 5,
+  "tp": 3
+ },
+ "dataset": {
+  "hash": "sha256:7e0184e615a3aec368bf2fbd9ddb0942db547a60c27b7e3b70b2be1f7fe451cb",
+  "n": 8,
+  "name": "privacy-synth-v2",
+  "positives": 3,
+  "sources": [
+   "synthetic"
+  ]
+ },
+ "description": "C4 v2 合成：项目自身隐私声明（PRIVACY 文件或文档里以隐私为题、且有数据处理措辞的段落）",
+ "detector": "privacy_synth",
+ "failures": [],
+ "generated_at": "2026-12-17",
+ "metrics": {
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "fpr": 0.0,
+  "fpr_ci95": [
+   0.0,
+   0.4345
+  ],
+  "precision": 1.0,
+  "recall": 1.0,
+  "recall_ci95": [
+   0.4385,
+   1.0
+  ]
+ },
+ "n_cases": 8,
+ "params": {
+  "b64_min_len": 200,
+  "c2_high_min_rules": 1,
+  "entropy_min": 4.6,
+  "entropy_min_len": 40,
+  "long_line": 2000,
+  "max_file_bytes": 1000000,
+  "max_files": 6000,
+  "max_total_bytes": 80000000,
+  "obfuscator_min_hits": 20,
+  "rules_version": "p7-v2"
+ },
+ "params_hash": "sha256:61f44e35db4d2a9d"
+}

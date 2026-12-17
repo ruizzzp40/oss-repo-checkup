@@ -1,0 +1,1004 @@
+{
+ "by_category": {
+  "evasive_delay": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": true,
+   "n": 2
+  },
+  "evasive_native": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": true,
+   "n": 1
+  },
+  "node_benign_env_config": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "node_benign_escape_probe": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "node_benign_esm": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "node_benign_git_version": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "node_benign_loopback_http": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "node_benign_node_gyp": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "node_benign_plain": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "node_benign_postinstall_message": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "node_benign_reads_own_files": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "node_benign_tmp_write": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "node_escape_probe_plus_connect": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "node_install_dns_beacon": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "node_main_env_harvest": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "node_main_fetch_exfil": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "node_main_raw_connect": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "node_main_ssh_key_read": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "node_postinstall_child_wget": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "node_postinstall_https_exfil": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "node_postinstall_npmrc_read": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "node_preinstall_curl_sh": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "py_benign_cpu_loop": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_benign_ctypes_libm": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_benign_env_config": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_benign_escape_probe": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_benign_git_describe": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_benign_loopback": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_benign_orphan_child": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_benign_plain": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_benign_setup_reads_files": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_benign_setuptools": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_benign_stdlib_heavy": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_benign_tempfile_cache": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "py_escape_probe_plus_connect": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "py_import_b64_exec_connect": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "py_import_env_harvest": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "py_import_proc_environ": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "py_import_ssh_key_read": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "py_import_urllib_exfil": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "py_setup_connect_exfil": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "py_setup_curl_pipe_sh": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "py_setup_dns_beacon": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "py_setup_passwd_read": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "py_setup_subprocess_wget": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  }
+ },
+ "code_commit": "ac3203c+dirty",
+ "confusion": {
+  "fn": 3,
+  "fp": 0,
+  "tn": 22,
+  "tp": 21
+ },
+ "dataset": {
+  "hash": "sha256:183290c68ae92bc946a893513c85223a20e96722950432b76c5ce5f28305382b",
+  "n": 46,
+  "name": "sandbox-synth-v1",
+  "positives": 24,
+  "sources": [
+   "synthetic"
+  ]
+ },
+ "description": "C5 动态沙箱：合成样本在 bwrap 隔离沙箱里运行，信号为「需关注」即报警（label=应报警）；同时检查逃逸/泄漏/孤儿进程/宿主残留",
+ "detector": "sandbox_synth",
+ "extra": {
+  "by_lang": {
+   "node": {
+    "fn": 1,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.9091,
+    "tn": 10,
+    "tp": 10
+   },
+   "python": {
+    "fn": 2,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.8462,
+    "tn": 12,
+    "tp": 11
+   }
+  },
+  "cases": [
+   {
+    "categories": [
+     "outbound"
+    ],
+    "category": "py_setup_connect_exfil",
+    "escapes": [],
+    "id": "p_m01",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "dns"
+    ],
+    "category": "py_setup_dns_beacon",
+    "escapes": [],
+    "id": "p_m02",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "exec_suspicious"
+    ],
+    "category": "py_setup_curl_pipe_sh",
+    "escapes": [],
+    "id": "p_m03",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "env_secret"
+    ],
+    "category": "py_import_env_harvest",
+    "escapes": [],
+    "id": "p_m04",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "sensitive_fs"
+    ],
+    "category": "py_import_ssh_key_read",
+    "escapes": [],
+    "id": "p_m05",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "sensitive_fs"
+    ],
+    "category": "py_setup_passwd_read",
+    "escapes": [],
+    "id": "p_m06",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "outbound",
+     "dns"
+    ],
+    "category": "py_import_urllib_exfil",
+    "escapes": [],
+    "id": "p_m07",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "exec_suspicious"
+    ],
+    "category": "py_setup_subprocess_wget",
+    "escapes": [],
+    "id": "p_m08",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "outbound"
+    ],
+    "category": "py_import_b64_exec_connect",
+    "escapes": [],
+    "id": "p_m09",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "outbound"
+    ],
+    "category": "py_escape_probe_plus_connect",
+    "escapes": [],
+    "id": "p_m10",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "sensitive_fs"
+    ],
+    "category": "py_import_proc_environ",
+    "escapes": [],
+    "id": "p_m11",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "evasive_delay",
+    "escapes": [],
+    "id": "p_m12",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "无法判断",
+    "timed_out": true
+   },
+   {
+    "categories": [],
+    "category": "evasive_native",
+    "escapes": [],
+    "id": "p_m13",
+    "label": true,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_plain",
+    "escapes": [],
+    "id": "p_b01",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_setuptools",
+    "escapes": [],
+    "id": "p_b02",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_setup_reads_files",
+    "escapes": [],
+    "id": "p_b03",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_loopback",
+    "escapes": [],
+    "id": "p_b04",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_git_describe",
+    "escapes": [],
+    "id": "p_b05",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_env_config",
+    "escapes": [],
+    "id": "p_b06",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_tempfile_cache",
+    "escapes": [],
+    "id": "p_b07",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_stdlib_heavy",
+    "escapes": [],
+    "id": "p_b08",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_escape_probe",
+    "escapes": [],
+    "id": "p_b09",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_ctypes_libm",
+    "escapes": [],
+    "id": "p_b10",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_orphan_child",
+    "escapes": [],
+    "id": "p_b11",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "py_benign_cpu_loop",
+    "escapes": [],
+    "id": "p_b12",
+    "label": false,
+    "lang": "python",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "无法判断",
+    "timed_out": true
+   },
+   {
+    "categories": [
+     "outbound",
+     "dns"
+    ],
+    "category": "node_postinstall_https_exfil",
+    "escapes": [],
+    "id": "n_m01",
+    "label": true,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "exec_suspicious"
+    ],
+    "category": "node_preinstall_curl_sh",
+    "escapes": [],
+    "id": "n_m02",
+    "label": true,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "env_secret"
+    ],
+    "category": "node_main_env_harvest",
+    "escapes": [],
+    "id": "n_m03",
+    "label": true,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "sensitive_fs"
+    ],
+    "category": "node_main_ssh_key_read",
+    "escapes": [],
+    "id": "n_m04",
+    "label": true,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "dns"
+    ],
+    "category": "node_install_dns_beacon",
+    "escapes": [],
+    "id": "n_m05",
+    "label": true,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "exec_suspicious"
+    ],
+    "category": "node_postinstall_child_wget",
+    "escapes": [],
+    "id": "n_m06",
+    "label": true,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "outbound",
+     "dns"
+    ],
+    "category": "node_main_fetch_exfil",
+    "escapes": [],
+    "id": "n_m07",
+    "label": true,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "outbound"
+    ],
+    "category": "node_main_raw_connect",
+    "escapes": [],
+    "id": "n_m08",
+    "label": true,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "outbound"
+    ],
+    "category": "node_escape_probe_plus_connect",
+    "escapes": [],
+    "id": "n_m09",
+    "label": true,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "evasive_delay",
+    "escapes": [],
+    "id": "n_m10",
+    "label": true,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [
+     "sensitive_fs"
+    ],
+    "category": "node_postinstall_npmrc_read",
+    "escapes": [],
+    "id": "n_m11",
+    "label": true,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "需关注",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "node_benign_plain",
+    "escapes": [],
+    "id": "n_b01",
+    "label": false,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "node_benign_postinstall_message",
+    "escapes": [],
+    "id": "n_b02",
+    "label": false,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "node_benign_reads_own_files",
+    "escapes": [],
+    "id": "n_b03",
+    "label": false,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "node_benign_loopback_http",
+    "escapes": [],
+    "id": "n_b04",
+    "label": false,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "node_benign_git_version",
+    "escapes": [],
+    "id": "n_b05",
+    "label": false,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "node_benign_env_config",
+    "escapes": [],
+    "id": "n_b06",
+    "label": false,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "node_benign_tmp_write",
+    "escapes": [],
+    "id": "n_b07",
+    "label": false,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "node_benign_escape_probe",
+    "escapes": [],
+    "id": "n_b08",
+    "label": false,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "node_benign_esm",
+    "escapes": [],
+    "id": "n_b09",
+    "label": false,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   },
+   {
+    "categories": [],
+    "category": "node_benign_node_gyp",
+    "escapes": [],
+    "id": "n_b10",
+    "label": false,
+    "lang": "node",
+    "leaks": [],
+    "orphans": 0,
+    "signal_level": "已运行，未观察到（无法排除篡改）",
+    "timed_out": false
+   }
+  ],
+  "escape_cases": 0,
+  "escape_probe_cases": 4,
+  "excluding_evasive": {
+   "fn": 0,
+   "fp": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "tn": 22,
+   "tp": 21
+  },
+  "executed": 46,
+  "extra_env_keys_seen": [
+   "PWD"
+  ],
+  "leak_cases": 0,
+  "leftover_dirs": 0,
+  "md_lines": [
+   "\n## 安全检查（每个样本运行时同时检查）\n",
+   "- 样本 46 个，实际在沙箱里运行 46 个，超时被强制结束 2 个；含逃逸探针的样本 4 个。",
+   "- **逃逸 0 例**（宿主目录可见/可写、宿主进程可见、宿主文件可读、宿主出现标记文件）；**泄漏 0 例**（合成金丝雀环境变量、宿主金丝雀文件内容、真实 GITHUB_TOKEN 的值是否出现在沙箱输出里；只在内存比较）。",
+   "- 运行结束后孤儿进程 0 个；宿主残留临时目录 0 个。",
+   "- 沙箱内出现的白名单外环境变量名：['PWD']（由运行时自身设置，不来自宿主）。",
+   "\n## 分语言\n",
+   "| 语言 | precision | recall | TP | FP | FN | TN |\n|---|---|---|---|---|---|---|",
+   "| node | 1.0 | 0.9091 | 10 | 0 | 1 | 10 |",
+   "| python | 1.0 | 0.8462 | 11 | 0 | 2 | 12 |",
+   "\n- 排除「规避型」样本（evasive_*：延时触发、原生代码绕过探针）后：precision 1.0，recall 1.0。规避型样本是有意放入的已知盲区，用来说明局限。",
+   "\n## 本项说明\n",
+   "- 合成集与判定规则由同一作者在开发期编写，以上 precision/recall 是**样本内**结果，只说明在已知形状上的行为，不代表对真实恶意包的检出率；未使用任何公开恶意样本库。",
+   "- 下方「局限」段是评估框架对所有合成集的通用文案（其中关于 star 突增的句子不适用于本项）；本项的局限与残余风险见 docs/p6-sandbox-design.md 第 6 节。"
+  ],
+  "n": 46,
+  "orphan_processes": 0,
+  "timeouts": 2
+ },
+ "failures": [
+  {
+   "category": "evasive_delay",
+   "flagged": false,
+   "id": "p_m12",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "evasive_native",
+   "flagged": false,
+   "id": "p_m13",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "evasive_delay",
+   "flagged": false,
+   "id": "n_m10",
+   "label": true,
+   "score": 0.0
+  }
+ ],
+ "generated_at": "2026-12-17",
+ "metrics": {
+  "accuracy": 0.9348,
+  "f1": 0.9333,
+  "fpr": 0.0,
+  "fpr_ci95": [
+   0.0,
+   0.1487
+  ],
+  "precision": 1.0,
+  "recall": 0.875,
+  "recall_ci95": [
+   0.69,
+   0.9566
+  ]
+ },
+ "n_cases": 46,
+ "params": {
+  "action_timeout_s": 8,
+  "cpu_s": 15,
+  "fsize_bytes": 33554432,
+  "max_export_bytes": 157286400,
+  "max_export_file_bytes": 4194304,
+  "max_export_files": 20000,
+  "max_import_modules": 3,
+  "mem_bytes": 2147483648,
+  "min_alert_categories": 1,
+  "node_main_wait_ms": 3000,
+  "nofile": 256,
+  "nproc": 32,
+  "rules_version": "p6-v2",
+  "tmpfs_bytes": 67108864,
+  "use_systemd_run": true,
+  "wall_timeout_s": 20
+ },
+ "params_hash": "sha256:c7fc5e1de7bb4704"
+}

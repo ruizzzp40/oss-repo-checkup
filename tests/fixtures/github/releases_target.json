@@ -1,0 +1,33 @@
+[
+ {
+  "assets": [
+   {
+    "download_count": 5,
+    "name": "zeta-lib-1.0.0.tar.gz",
+    "size": 10,
+    "uploader": {
+     "avatar_url": "https://avatars.example.invalid/u/31",
+     "email": "pii-maint@example.invalid",
+     "html_url": "https://example.invalid/pii-maint",
+     "id": 31,
+     "login": "pii-maint",
+     "node_id": "N31",
+     "type": "User"
+    }
+   }
+  ],
+  "author": {
+   "avatar_url": "https://avatars.example.invalid/u/31",
+   "email": "pii-maint@example.invalid",
+   "html_url": "https://example.invalid/pii-maint",
+   "id": 31,
+   "login": "pii-maint",
+   "node_id": "N31",
+   "type": "User"
+  },
+  "draft": false,
+  "prerelease": false,
+  "published_at": "2026-11-01T00:00:00Z",
+  "tag_name": "v1.0.0"
+ }
+]

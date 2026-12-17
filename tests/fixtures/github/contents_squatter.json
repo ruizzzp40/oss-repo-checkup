@@ -1,0 +1,14 @@
+[
+ {
+  "name": "README.md",
+  "sha": "a",
+  "size": 10,
+  "type": "file"
+ },
+ {
+  "name": "installer.exe",
+  "sha": "b",
+  "size": 99,
+  "type": "file"
+ }
+]

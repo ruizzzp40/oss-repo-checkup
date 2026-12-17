@@ -1,0 +1,162 @@
+{
+ "by_category": {
+  "benign_base64_asset": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_ci": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_doc_curl_sh": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_dockerfile": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_env_token": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_minified": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_npm_build": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_plain": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_setup": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_test_fixture": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_vendor": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_wallet_lib": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "credential_exfil": {
+   "flag_rate": 0.75,
+   "flagged": 3,
+   "label": true,
+   "n": 4
+  },
+  "decode_exec": {
+   "flag_rate": 1.0,
+   "flagged": 4,
+   "label": true,
+   "n": 4
+  },
+  "download_exec_code": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "install_download_exec": {
+   "flag_rate": 1.0,
+   "flagged": 5,
+   "label": true,
+   "n": 5
+  },
+  "obfuscated": {
+   "flag_rate": 1.0,
+   "flagged": 2,
+   "label": true,
+   "n": 2
+  }
+ },
+ "code_commit": "9f22222",
+ "confusion": {
+  "fn": 1,
+  "fp": 0,
+  "tn": 12,
+  "tp": 15
+ },
+ "dataset": {
+  "hash": "sha256:a55f27ed06be9faf619f78c1e761788914da1daa4cd1c862d01ee8b5ae0da77c",
+  "n": 28,
+  "name": "secpat-synth-v1",
+  "positives": 16,
+  "sources": [
+   "synthetic"
+  ]
+ },
+ "description": "C2 合成样本：高置信规则命中（label=应报警）",
+ "detector": "code_pattern_synth",
+ "failures": [
+  {
+   "category": "credential_exfil",
+   "flagged": false,
+   "id": "m16",
+   "label": true,
+   "score": 0.0
+  }
+ ],
+ "generated_at": "2026-12-17",
+ "metrics": {
+  "accuracy": 0.9643,
+  "f1": 0.9677,
+  "fpr": 0.0,
+  "fpr_ci95": [
+   0.0,
+   0.2425
+  ],
+  "precision": 1.0,
+  "recall": 0.9375,
+  "recall_ci95": [
+   0.7167,
+   0.9889
+  ]
+ },
+ "n_cases": 28,
+ "params": {
+  "b64_min_len": 200,
+  "c2_high_min_rules": 1,
+  "entropy_min": 4.6,
+  "entropy_min_len": 40,
+  "long_line": 2000,
+  "max_file_bytes": 1000000,
+  "max_files": 6000,
+  "max_total_bytes": 80000000,
+  "obfuscator_min_hits": 20
+ },
+ "params_hash": "sha256:84741d5799edbf94"
+}

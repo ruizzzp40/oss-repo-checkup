@@ -1,0 +1,183 @@
+{
+ "by_category": {
+  "copy-moved-renamed": {
+   "flag_rate": 1.0,
+   "flagged": 12,
+   "label": true,
+   "n": 12
+  },
+  "copy-obfuscated": {
+   "flag_rate": 1.0,
+   "flagged": 12,
+   "label": true,
+   "n": 12
+  },
+  "mix-half": {
+   "flag_rate": 0.6667,
+   "flagged": 8,
+   "label": true,
+   "n": 12
+  },
+  "mix-third": {
+   "flag_rate": 0.25,
+   "flagged": 3,
+   "label": true,
+   "n": 12
+  },
+  "neg-cross-lang": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 53
+  },
+  "neg-same-lang": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 13
+  }
+ },
+ "code_commit": "00f29c7",
+ "confusion": {
+  "fn": 13,
+  "fp": 0,
+  "tn": 66,
+  "tp": 35
+ },
+ "dataset": {
+  "hash": "sha256:707423e391c3ba7a30144bcad47efab2ab61ac4206f1a3b0ce8d64f88e21f288",
+  "n": 114,
+  "name": "codesim-v1",
+  "positives": 48,
+  "sources": [
+   "public-known",
+   "synthetic"
+  ]
+ },
+ "description": "A1 代码指纹相似度（winnowing 包含度）：改名/重排/删注释/标识符重命名/子集拷贝 vs 独立实现",
+ "detector": "code_similarity",
+ "failures": [
+  {
+   "category": "mix-half",
+   "flagged": false,
+   "id": "cs-003",
+   "label": true,
+   "score": 0.35
+  },
+  {
+   "category": "mix-third",
+   "flagged": false,
+   "id": "cs-004",
+   "label": true,
+   "score": 0.2
+  },
+  {
+   "category": "mix-third",
+   "flagged": false,
+   "id": "cs-008",
+   "label": true,
+   "score": 0.41
+  },
+  {
+   "category": "mix-third",
+   "flagged": false,
+   "id": "cs-016",
+   "label": true,
+   "score": 0.39
+  },
+  {
+   "category": "mix-half",
+   "flagged": false,
+   "id": "cs-019",
+   "label": true,
+   "score": 0.44
+  },
+  {
+   "category": "mix-third",
+   "flagged": false,
+   "id": "cs-020",
+   "label": true,
+   "score": 0.33
+  },
+  {
+   "category": "mix-half",
+   "flagged": false,
+   "id": "cs-027",
+   "label": true,
+   "score": 0.43
+  },
+  {
+   "category": "mix-third",
+   "flagged": false,
+   "id": "cs-028",
+   "label": true,
+   "score": 0.36
+  },
+  {
+   "category": "mix-third",
+   "flagged": false,
+   "id": "cs-032",
+   "label": true,
+   "score": 0.35
+  },
+  {
+   "category": "mix-third",
+   "flagged": false,
+   "id": "cs-036",
+   "label": true,
+   "score": 0.35
+  },
+  {
+   "category": "mix-third",
+   "flagged": false,
+   "id": "cs-040",
+   "label": true,
+   "score": 0.38
+  },
+  {
+   "category": "mix-half",
+   "flagged": false,
+   "id": "cs-043",
+   "label": true,
+   "score": 0.48
+  },
+  {
+   "category": "mix-third",
+   "flagged": false,
+   "id": "cs-044",
+   "label": true,
+   "score": 0.31
+  }
+ ],
+ "generated_at": "2026-12-13",
+ "metrics": {
+  "accuracy": 0.886,
+  "f1": 0.8434,
+  "fpr": 0.0,
+  "fpr_ci95": [
+   0.0,
+   0.055
+  ],
+  "precision": 1.0,
+  "recall": 0.7292,
+  "recall_ci95": [
+   0.59,
+   0.8343
+  ]
+ },
+ "n_cases": 114,
+ "params": {
+  "contain_min": 0.5,
+  "import_days": 30,
+  "k": 16,
+  "max_file_bytes": 200000,
+  "max_files": 400,
+  "max_total_bytes": 8000000,
+  "min_commits": 3,
+  "min_file_bytes": 200,
+  "min_shared": 100,
+  "same_ts_share": 0.5,
+  "w": 10
+ },
+ "params_hash": "sha256:35f809bac6777904"
+}

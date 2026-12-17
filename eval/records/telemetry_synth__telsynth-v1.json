@@ -1,0 +1,105 @@
+{
+ "by_category": {
+  "no_telemetry": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 3
+  },
+  "no_telemetry_test_only": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "with_telemetry_declared": {
+   "flag_rate": 1.0,
+   "flagged": 2,
+   "label": true,
+   "n": 2
+  },
+  "with_telemetry_denied": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "with_telemetry_domain": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "with_telemetry_optin": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "with_telemetry_undeclared": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  }
+ },
+ "code_commit": "9f22222",
+ "confusion": {
+  "fn": 0,
+  "fp": 0,
+  "tn": 4,
+  "tp": 6
+ },
+ "dataset": {
+  "hash": "sha256:445bc410e610a244ae39a8f6d36d6d2a5b8f60e09b385ea7479cfbea3a1e4cd6",
+  "n": 10,
+  "name": "telsynth-v1",
+  "positives": 6,
+  "sources": [
+   "synthetic"
+  ]
+ },
+ "description": "C3 合成项目：含/不含遥测（label=含遥测）",
+ "detector": "telemetry_synth",
+ "extra": {
+  "md_lines": [
+   "\n## 默认开关与文档对照（合成）\n",
+   "- 默认开关迹象判断正确 3/3",
+   "- 文档 vs 代码不一致判断正确 10/10"
+  ],
+  "mismatch_n": 10,
+  "mismatch_ok": 10,
+  "switch_n": 3,
+  "switch_ok": 3
+ },
+ "failures": [],
+ "generated_at": "2026-12-17",
+ "metrics": {
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "fpr": 0.0,
+  "fpr_ci95": [
+   0.0,
+   0.4899
+  ],
+  "precision": 1.0,
+  "recall": 1.0,
+  "recall_ci95": [
+   0.6097,
+   1.0
+  ]
+ },
+ "n_cases": 10,
+ "params": {
+  "b64_min_len": 200,
+  "c2_high_min_rules": 1,
+  "entropy_min": 4.6,
+  "entropy_min_len": 40,
+  "long_line": 2000,
+  "max_file_bytes": 1000000,
+  "max_files": 6000,
+  "max_total_bytes": 80000000,
+  "obfuscator_min_hits": 20
+ },
+ "params_hash": "sha256:84741d5799edbf94"
+}

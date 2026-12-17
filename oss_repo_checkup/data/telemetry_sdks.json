@@ -1,0 +1,958 @@
+{
+"_note": "已知遥测/分析/错误上报/可观测性 SDK 名单（P5b 建立，P7 v2 改为结构化匹配）。来源：各 SDK 官方文档与包注册表里的公开包名/模块名，由作者整理。P7 v2：modules 按语言只在 import/require/use 语句里匹配（不再做纯字符串包含）；calls 是带标识符边界的 API 调用；scripts 是网页里的脚本地址片段；依赖按生态分别匹配（npm 名单只比 package.json，pypi 只比 Python 清单……），dev/optional/peer 依赖只记为「集成/开发依赖」，不算本项目启用遥测的证据；evidence=false 的条目（如 OTel exporter：默认发往用户自己配置的端点）只列出，不算遥测证据。域名分 telemetry（数据接收端点，代码中非注释行出现才算证据）与 telemetry_vendor（厂商官网/文档，只列出）。名单不可能穷尽，未命中不等于没有遥测。 P7 v2 冻结前补充 snowplow（P5b 开发集里一个文档声明遥测的项目使用它而名单缺失）与 logrocket/heap/hotjar/fullstory（常见会话回放/分析 SDK）。",
+"_version": "p7-v2",
+"sdks": [
+{
+"id": "sentry",
+"kind": "error_reporting",
+"evidence": true,
+"npm": [
+"@sentry/",
+"raven-js"
+],
+"pypi": [
+"sentry-sdk",
+"raven"
+],
+"go": [
+"github.com/getsentry/sentry-go"
+],
+"cargo": [
+"sentry"
+],
+"gem": [
+"sentry-ruby",
+"sentry-rails",
+"sentry-raven"
+],
+"modules": {
+"py": [
+"sentry_sdk",
+"raven"
+],
+"js": [
+"@sentry/",
+"raven-js"
+],
+"go": [
+"github.com/getsentry/sentry-go"
+],
+"jvm": [
+"io.sentry"
+],
+"rb": [
+"sentry-ruby",
+"sentry-raven",
+"sentry"
+],
+"rs": [
+"sentry"
+],
+"cs": [
+"Sentry"
+]
+},
+"calls": [
+"Sentry.init(",
+"sentry_sdk.init(",
+"Raven.config(",
+"sentry.Init("
+],
+"scripts": []
+},
+{
+"id": "posthog",
+"kind": "product_analytics",
+"evidence": true,
+"npm": [
+"posthog-js",
+"posthog-node"
+],
+"pypi": [
+"posthog"
+],
+"go": [
+"github.com/posthog/posthog-go"
+],
+"cargo": [
+"posthog-rs"
+],
+"gem": [
+"posthog-ruby"
+],
+"modules": {
+"py": [
+"posthog"
+],
+"js": [
+"posthog-js",
+"posthog-node"
+],
+"go": [
+"github.com/posthog/posthog-go"
+],
+"rb": [
+"posthog-ruby"
+],
+"rs": [
+"posthog_rs"
+]
+},
+"calls": [
+"posthog.init(",
+"posthog.capture("
+],
+"scripts": []
+},
+{
+"id": "segment",
+"kind": "product_analytics",
+"evidence": true,
+"npm": [
+"analytics-node",
+"@segment/analytics-node",
+"@segment/analytics-next"
+],
+"pypi": [
+"analytics-python",
+"segment-analytics-python"
+],
+"go": [
+"github.com/segmentio/analytics-go",
+"gopkg.in/segmentio/analytics-go"
+],
+"cargo": [],
+"gem": [
+"analytics-ruby"
+],
+"modules": {
+"py": [
+"segment.analytics"
+],
+"js": [
+"analytics-node",
+"@segment/analytics-node",
+"@segment/analytics-next"
+],
+"go": [
+"github.com/segmentio/analytics-go",
+"gopkg.in/segmentio/analytics-go"
+],
+"rb": [
+"segment/analytics"
+]
+},
+"calls": [],
+"scripts": []
+},
+{
+"id": "mixpanel",
+"kind": "product_analytics",
+"evidence": true,
+"npm": [
+"mixpanel",
+"mixpanel-browser"
+],
+"pypi": [
+"mixpanel"
+],
+"go": [
+"github.com/mixpanel/mixpanel-go"
+],
+"cargo": [],
+"gem": [
+"mixpanel-ruby"
+],
+"modules": {
+"py": [
+"mixpanel"
+],
+"js": [
+"mixpanel",
+"mixpanel-browser"
+],
+"go": [
+"github.com/mixpanel/mixpanel-go"
+],
+"rb": [
+"mixpanel-ruby"
+]
+},
+"calls": [
+"mixpanel.init(",
+"mixpanel.track("
+],
+"scripts": []
+},
+{
+"id": "amplitude",
+"kind": "product_analytics",
+"evidence": true,
+"npm": [
+"@amplitude/",
+"amplitude-js"
+],
+"pypi": [
+"amplitude-analytics"
+],
+"go": [
+"github.com/amplitude/analytics-go"
+],
+"cargo": [],
+"gem": [],
+"modules": {
+"py": [
+"amplitude"
+],
+"js": [
+"@amplitude/",
+"amplitude-js"
+],
+"go": [
+"github.com/amplitude/analytics-go"
+]
+},
+"calls": [
+"amplitude.getInstance(",
+"amplitude.init("
+],
+"scripts": []
+},
+{
+"id": "google_analytics",
+"kind": "web_analytics",
+"evidence": true,
+"npm": [
+"react-ga",
+"react-ga4",
+"universal-analytics",
+"@next/third-parties"
+],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"js": [
+"react-ga",
+"react-ga4",
+"universal-analytics",
+"@next/third-parties/google"
+]
+},
+"calls": [
+"gtag(",
+"ga('create'",
+"ga(\"create\""
+],
+"scripts": [
+"google-analytics.com/analytics.js",
+"googletagmanager.com/gtag/js",
+"googletagmanager.com/gtm.js"
+]
+},
+{
+"id": "datadog",
+"kind": "observability",
+"evidence": true,
+"npm": [
+"dd-trace",
+"@datadog/browser-rum",
+"@datadog/browser-logs"
+],
+"pypi": [
+"ddtrace",
+"datadog"
+],
+"go": [
+"github.com/datadog/dd-trace-go",
+"gopkg.in/datadog/dd-trace-go.v1"
+],
+"cargo": [],
+"gem": [
+"ddtrace",
+"datadog"
+],
+"modules": {
+"py": [
+"ddtrace",
+"datadog"
+],
+"js": [
+"dd-trace",
+"@datadog/browser-rum",
+"@datadog/browser-logs"
+],
+"go": [
+"github.com/DataDog/dd-trace-go",
+"gopkg.in/DataDog/dd-trace-go.v1"
+],
+"jvm": [
+"datadog.trace"
+],
+"rb": [
+"ddtrace",
+"datadog"
+]
+},
+"calls": [
+"DD_RUM.init(",
+"datadogRum.init("
+],
+"scripts": []
+},
+{
+"id": "newrelic",
+"kind": "observability",
+"evidence": true,
+"npm": [
+"newrelic",
+"@newrelic/"
+],
+"pypi": [
+"newrelic"
+],
+"go": [
+"github.com/newrelic/go-agent"
+],
+"cargo": [],
+"gem": [
+"newrelic_rpm"
+],
+"modules": {
+"py": [
+"newrelic"
+],
+"js": [
+"newrelic",
+"@newrelic/"
+],
+"go": [
+"github.com/newrelic/go-agent"
+],
+"jvm": [
+"com.newrelic"
+],
+"rb": [
+"newrelic_rpm"
+]
+},
+"calls": [],
+"scripts": []
+},
+{
+"id": "statsig",
+"kind": "product_analytics",
+"evidence": true,
+"npm": [
+"statsig-node",
+"statsig-js",
+"@statsig/"
+],
+"pypi": [
+"statsig"
+],
+"go": [
+"github.com/statsig-io/go-sdk"
+],
+"cargo": [],
+"gem": [],
+"modules": {
+"py": [
+"statsig"
+],
+"js": [
+"statsig-node",
+"statsig-js",
+"@statsig/"
+],
+"go": [
+"github.com/statsig-io/go-sdk"
+]
+},
+"calls": [],
+"scripts": []
+},
+{
+"id": "firebase_analytics",
+"kind": "product_analytics",
+"evidence": true,
+"npm": [
+"@react-native-firebase/analytics",
+"@firebase/analytics"
+],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"js": [
+"firebase/analytics",
+"@react-native-firebase/analytics",
+"@firebase/analytics"
+]
+},
+"calls": [
+"getAnalytics(",
+"firebase.analytics("
+],
+"scripts": []
+},
+{
+"id": "opentelemetry_exporter",
+"kind": "observability_export",
+"evidence": false,
+"npm": [
+"@opentelemetry/exporter-"
+],
+"pypi": [
+"opentelemetry-exporter-"
+],
+"go": [
+"go.opentelemetry.io/otel/exporters/"
+],
+"cargo": [
+"opentelemetry-otlp"
+],
+"gem": [],
+"modules": {
+"py": [
+"opentelemetry.exporter"
+],
+"js": [
+"@opentelemetry/exporter-"
+],
+"go": [
+"go.opentelemetry.io/otel/exporters/"
+],
+"rs": [
+"opentelemetry_otlp"
+]
+},
+"calls": [],
+"scripts": []
+},
+{
+"id": "bugsnag",
+"kind": "error_reporting",
+"evidence": true,
+"npm": [
+"@bugsnag/",
+"bugsnag-js"
+],
+"pypi": [
+"bugsnag"
+],
+"go": [
+"github.com/bugsnag/bugsnag-go"
+],
+"cargo": [],
+"gem": [
+"bugsnag"
+],
+"modules": {
+"py": [
+"bugsnag"
+],
+"js": [
+"@bugsnag/",
+"bugsnag-js"
+],
+"go": [
+"github.com/bugsnag/bugsnag-go"
+],
+"jvm": [
+"com.bugsnag"
+],
+"rb": [
+"bugsnag"
+]
+},
+"calls": [
+"Bugsnag.start(",
+"bugsnag.configure("
+],
+"scripts": []
+},
+{
+"id": "rollbar",
+"kind": "error_reporting",
+"evidence": true,
+"npm": [
+"rollbar"
+],
+"pypi": [
+"rollbar"
+],
+"go": [
+"github.com/rollbar/rollbar-go"
+],
+"cargo": [],
+"gem": [
+"rollbar"
+],
+"modules": {
+"py": [
+"rollbar"
+],
+"js": [
+"rollbar"
+],
+"go": [
+"github.com/rollbar/rollbar-go"
+],
+"jvm": [
+"com.rollbar"
+],
+"rb": [
+"rollbar"
+]
+},
+"calls": [
+"Rollbar.init(",
+"rollbar.init("
+],
+"scripts": []
+},
+{
+"id": "rudderstack",
+"kind": "product_analytics",
+"evidence": true,
+"npm": [
+"@rudderstack/",
+"rudder-sdk-js"
+],
+"pypi": [
+"rudder-sdk-python",
+"rudderstack-sdk-python"
+],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"py": [
+"rudderstack.analytics",
+"rudder_analytics"
+],
+"js": [
+"@rudderstack/",
+"rudder-sdk-js"
+]
+},
+"calls": [
+"rudderanalytics.load("
+],
+"scripts": []
+},
+{
+"id": "application_insights",
+"kind": "observability",
+"evidence": true,
+"npm": [
+"applicationinsights",
+"@microsoft/applicationinsights-web"
+],
+"pypi": [
+"applicationinsights",
+"opencensus-ext-azure",
+"azure-monitor-opentelemetry"
+],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"py": [
+"applicationinsights",
+"opencensus.ext.azure",
+"azure.monitor.opentelemetry"
+],
+"js": [
+"applicationinsights",
+"@microsoft/applicationinsights-web"
+],
+"cs": [
+"Microsoft.ApplicationInsights"
+]
+},
+"calls": [],
+"scripts": []
+},
+{
+"id": "scarf",
+"kind": "install_analytics",
+"evidence": true,
+"npm": [
+"@scarf/scarf"
+],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"js": [
+"@scarf/scarf"
+]
+},
+"calls": [],
+"scripts": [
+"static.scarf.sh/a.png"
+]
+},
+{
+"id": "countly",
+"kind": "product_analytics",
+"evidence": true,
+"npm": [
+"countly-sdk-nodejs",
+"countly-sdk-web"
+],
+"pypi": [
+"countly"
+],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"py": [
+"countly"
+],
+"js": [
+"countly-sdk-nodejs",
+"countly-sdk-web"
+]
+},
+"calls": [
+"Countly.init("
+],
+"scripts": []
+},
+{
+"id": "matomo",
+"kind": "web_analytics",
+"evidence": true,
+"npm": [],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {},
+"calls": [
+"_paq.push("
+],
+"scripts": [
+"matomo.js",
+"piwik.js"
+]
+},
+{
+"id": "plausible",
+"kind": "web_analytics",
+"evidence": true,
+"npm": [
+"plausible-tracker"
+],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"js": [
+"plausible-tracker"
+]
+},
+"calls": [],
+"scripts": [
+"plausible.io/js/"
+]
+},
+{
+"id": "umami",
+"kind": "web_analytics",
+"evidence": true,
+"npm": [],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {},
+"calls": [],
+"scripts": [
+"umami.is/script.js",
+"/umami.js"
+]
+},
+{
+"id": "vercel_analytics",
+"kind": "web_analytics",
+"evidence": true,
+"npm": [
+"@vercel/analytics",
+"@vercel/speed-insights"
+],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"js": [
+"@vercel/analytics",
+"@vercel/speed-insights"
+]
+},
+"calls": [],
+"scripts": []
+},
+{
+"id": "hashicorp_checkpoint",
+"kind": "cli_update_check_telemetry",
+"evidence": true,
+"npm": [],
+"pypi": [],
+"go": [
+"github.com/hashicorp/go-checkpoint"
+],
+"cargo": [],
+"gem": [],
+"modules": {
+"go": [
+"github.com/hashicorp/go-checkpoint"
+]
+},
+"calls": [],
+"scripts": []
+},
+{
+"id": "snowplow",
+"kind": "product_analytics",
+"evidence": true,
+"npm": [
+"@snowplow/",
+"snowplow-tracker"
+],
+"pypi": [
+"snowplow-tracker"
+],
+"go": [
+"github.com/snowplow/snowplow-golang-tracker"
+],
+"cargo": [],
+"gem": [
+"snowplow-tracker"
+],
+"modules": {
+"py": [
+"snowplow_tracker"
+],
+"js": [
+"@snowplow/",
+"snowplow-tracker"
+],
+"go": [
+"github.com/snowplow/snowplow-golang-tracker"
+],
+"jvm": [
+"com.snowplowanalytics"
+],
+"rb": [
+"snowplow-tracker"
+]
+},
+"calls": [
+"snowplow('newTracker'",
+"snowplow(\"newTracker\""
+],
+"scripts": []
+},
+{
+"id": "logrocket",
+"kind": "session_replay",
+"evidence": true,
+"npm": [
+"logrocket"
+],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"js": [
+"logrocket"
+]
+},
+"calls": [
+"LogRocket.init("
+],
+"scripts": []
+},
+{
+"id": "heap",
+"kind": "product_analytics",
+"evidence": true,
+"npm": [
+"heap-api",
+"@heap/"
+],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"js": [
+"@heap/",
+"heap-api"
+]
+},
+"calls": [
+"heap.load("
+],
+"scripts": []
+},
+{
+"id": "hotjar",
+"kind": "session_replay",
+"evidence": true,
+"npm": [
+"@hotjar/browser",
+"react-hotjar"
+],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"js": [
+"@hotjar/browser",
+"react-hotjar"
+]
+},
+"calls": [
+"hj('identify'"
+],
+"scripts": [
+"static.hotjar.com/c/hotjar-"
+]
+},
+{
+"id": "fullstory",
+"kind": "session_replay",
+"evidence": true,
+"npm": [
+"@fullstory/browser"
+],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {
+"js": [
+"@fullstory/browser"
+]
+},
+"calls": [
+"FullStory.init("
+],
+"scripts": []
+},
+{
+"id": "homebrew_analytics",
+"kind": "cli_analytics",
+"evidence": true,
+"npm": [],
+"pypi": [],
+"go": [],
+"cargo": [],
+"gem": [],
+"modules": {},
+"calls": [],
+"scripts": []
+}
+],
+"domains": {
+"telemetry": [
+"ingest.sentry.io",
+"ingest.us.sentry.io",
+"ingest.de.sentry.io",
+"app.posthog.com",
+"us.i.posthog.com",
+"eu.i.posthog.com",
+"i.posthog.com",
+"api.segment.io",
+"cdn.segment.com",
+"api.segmentapis.com",
+"api.mixpanel.com",
+"api-js.mixpanel.com",
+"api2.amplitude.com",
+"api.amplitude.com",
+"api.eu.amplitude.com",
+"google-analytics.com",
+"www.google-analytics.com",
+"region1.google-analytics.com",
+"ssl.google-analytics.com",
+"googletagmanager.com",
+"www.googletagmanager.com",
+"browser-intake-datadoghq.com",
+"browser-intake-datadoghq.eu",
+"http-intake.logs.datadoghq.com",
+"bam.nr-data.net",
+"js-agent.newrelic.com",
+"api.statsig.com",
+"featuregates.org",
+"notify.bugsnag.com",
+"sessions.bugsnag.com",
+"api.rollbar.com",
+"dc.services.visualstudio.com",
+"applicationinsights.azure.com",
+"static.scarf.sh",
+"gateway.scarf.sh",
+"plausible.io",
+"matomo.cloud",
+"checkpoint-api.hashicorp.com",
+"vitals.vercel-insights.com",
+"api.countly.com",
+"collector.snowplowanalytics.com",
+"r.lr-ingest.io",
+"r.lr-in.com",
+"heapanalytics.com",
+"in.hotjar.com",
+"rs.fullstory.com"
+],
+"telemetry_vendor": [
+"sentry.io",
+"posthog.com",
+"segment.io",
+"segment.com",
+"mixpanel.com",
+"amplitude.com",
+"analytics.google.com",
+"datadoghq.com",
+"newrelic.com",
+"statsig.com",
+"bugsnag.com",
+"rollbar.com",
+"rudderstack.com",
+"scarf.sh",
+"count.ly",
+"countly.com"
+],
+"update_check": [
+"registry.npmjs.org",
+"pypi.org",
+"update.code.visualstudio.com",
+"api.github.com"
+],
+"download": [
+"github.com",
+"objects.githubusercontent.com",
+"releases.hashicorp.com",
+"dl.google.com",
+"nodejs.org",
+"files.pythonhosted.org"
+],
+"auth": [
+"accounts.google.com",
+"login.microsoftonline.com",
+"oauth2.googleapis.com",
+"github.com/login"
+]
+}
+}

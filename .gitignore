@@ -1,0 +1,32 @@
+# 运行产物与缓存（含加盐哈希假名、真实仓库名、缓存的 API 响应）：永不入库
+cache/
+cache-*/
+samples/
+samples-*/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+*.salt
+.salt
+
+# 本地工作笔记（草稿、实测记录、进度表）：不入库
+/ROADMAP-*
+/*-draft.md
+/livetest-*.md
+/进度跟踪.md
+
+# A4 label files (names/sources; private)
+eval/datasets/*.private.json
+# 逐日 star 序列可被对照公开历史再识别：只留本地，不随公开仓库发布（见 eval/datasets/popularity-README.md）
+eval/datasets/popularity-v1.jsonl
+.coverage
+coverage.xml
+htmlcov/
+
+# 打包/安装产物
+*.egg-info/
+build/
+dist/

@@ -1,0 +1,395 @@
+{
+ "agreement_c2": {
+  "agreement": 0.5,
+  "agreement_ci95": [
+   0.2538,
+   0.7462
+  ],
+  "kappa": 0.0769,
+  "n": 12,
+  "table": {
+   "both": 2,
+   "dyn_only": 1,
+   "neither": 4,
+   "static_only": 5
+  }
+ },
+ "agreement_c3_network": {
+  "agreement": 0.75,
+  "agreement_ci95": [
+   0.4677,
+   0.9111
+  ],
+  "kappa": 0.4375,
+  "n": 12,
+  "table": {
+   "both": 2,
+   "dyn_only": 0,
+   "neither": 7,
+   "static_only": 3
+  }
+ },
+ "agreement_primary": {
+  "agreement": 0.5833,
+  "agreement_ci95": [
+   0.3195,
+   0.8067
+  ],
+  "kappa": 0.2857,
+  "n": 12,
+  "table": {
+   "both": 3,
+   "dyn_only": 0,
+   "neither": 4,
+   "static_only": 5
+  }
+ },
+ "code_commit": "3dd9ea6+dirty",
+ "counts": {
+  "executed": 12,
+  "export_truncated": 5,
+  "node": 20,
+  "python": 10,
+  "repos": 26,
+  "static_unavailable": 1,
+  "timed_out": 0,
+  "unrunnable": 14
+ },
+ "dataset": {
+  "n": 26,
+  "name": "sandbox-normal-v1"
+ },
+ "detector": "sandbox_normal",
+ "dynamic_alert": {
+  "by_category": {
+   "dns": 2,
+   "env_secret": 3,
+   "outbound": 2
+  },
+  "ci95": [
+   0.0889,
+   0.5323
+  ],
+  "n": 3,
+  "of": 12,
+  "rate": 0.25
+ },
+ "generated_at": "2026-12-17",
+ "params": {
+  "action_timeout_s": 8,
+  "cpu_s": 15,
+  "fsize_bytes": 33554432,
+  "max_export_bytes": 157286400,
+  "max_export_file_bytes": 4194304,
+  "max_export_files": 20000,
+  "max_import_modules": 3,
+  "mem_bytes": 2147483648,
+  "min_alert_categories": 1,
+  "node_main_wait_ms": 3000,
+  "nofile": 256,
+  "nproc": 128,
+  "tmpfs_bytes": 67108864,
+  "wall_timeout_s": 20
+ },
+ "params_hash": "sha256:673438685102777b",
+ "rows": [
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s001",
+   "signal": "无法判断",
+   "static_c2_watch": false,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s002",
+   "signal": "无法判断",
+   "static_c2_watch": false,
+   "static_c3_watch": true,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "py:import"
+   ],
+   "categories": [],
+   "executed": true,
+   "id": "s003",
+   "signal": "未见明显动态异常",
+   "static_c2_watch": false,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s004",
+   "signal": "无法判断",
+   "static_c2_watch": true,
+   "static_c3_watch": true,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s005",
+   "signal": "无法判断",
+   "static_c2_watch": false,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "py:import",
+    "node:postinstall"
+   ],
+   "categories": [],
+   "executed": true,
+   "id": "s006",
+   "signal": "未见明显动态异常",
+   "static_c2_watch": true,
+   "static_c3_watch": true,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "node:preinstall",
+    "node:postinstall"
+   ],
+   "categories": [
+    "outbound",
+    "dns",
+    "env_secret"
+   ],
+   "executed": true,
+   "id": "s007",
+   "signal": "需关注",
+   "static_c2_watch": true,
+   "static_c3_watch": true,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s008",
+   "signal": "无法判断",
+   "static_c2_watch": false,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "node:preinstall",
+    "node:postinstall"
+   ],
+   "categories": [
+    "env_secret"
+   ],
+   "executed": true,
+   "id": "s009",
+   "signal": "需关注",
+   "static_c2_watch": true,
+   "static_c3_watch": true,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "py:import"
+   ],
+   "categories": [],
+   "executed": true,
+   "id": "s010",
+   "signal": "未见明显动态异常",
+   "static_c2_watch": true,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "py:import"
+   ],
+   "categories": [],
+   "executed": true,
+   "id": "s011",
+   "signal": "未见明显动态异常",
+   "static_c2_watch": false,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "py:import"
+   ],
+   "categories": [],
+   "executed": true,
+   "id": "s012",
+   "signal": "未见明显动态异常",
+   "static_c2_watch": true,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "py:import"
+   ],
+   "categories": [],
+   "executed": true,
+   "id": "s013",
+   "signal": "未见明显动态异常",
+   "static_c2_watch": false,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "node:postinstall"
+   ],
+   "categories": [],
+   "executed": true,
+   "id": "s014",
+   "signal": "未见明显动态异常",
+   "static_c2_watch": true,
+   "static_c3_watch": true,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s015",
+   "signal": "无法判断",
+   "static_c2_watch": false,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s016",
+   "signal": "无法判断",
+   "static_c2_watch": true,
+   "static_c3_watch": true,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s017",
+   "signal": "无法判断",
+   "static_c2_watch": true,
+   "static_c3_watch": true,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s018",
+   "signal": "无法判断",
+   "static_c2_watch": true,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s019",
+   "signal": "无法判断",
+   "static_c2_watch": true,
+   "static_c3_watch": true,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "py:import"
+   ],
+   "categories": [],
+   "executed": true,
+   "id": "s020",
+   "signal": "未见明显动态异常",
+   "static_c2_watch": true,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s021",
+   "signal": "无法判断",
+   "static_c2_watch": false,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s022",
+   "signal": "无法判断",
+   "static_c2_watch": true,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s023",
+   "signal": "无法判断",
+   "static_c2_watch": true,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "py:import"
+   ],
+   "categories": [],
+   "executed": true,
+   "id": "s024",
+   "signal": "未见明显动态异常",
+   "static_c2_watch": false,
+   "static_c3_watch": false,
+   "timed_out": false
+  },
+  {
+   "actions": [
+    "node:postinstall"
+   ],
+   "categories": [
+    "outbound",
+    "dns",
+    "env_secret"
+   ],
+   "executed": true,
+   "id": "s025",
+   "signal": "需关注",
+   "static_c2_watch": false,
+   "static_c3_watch": true,
+   "timed_out": false
+  },
+  {
+   "actions": [],
+   "categories": [],
+   "executed": false,
+   "id": "s026",
+   "signal": "无法判断",
+   "static_c2_watch": false,
+   "static_c3_watch": false,
+   "timed_out": false
+  }
+ ],
+ "rules_version": "p6-v1"
+}

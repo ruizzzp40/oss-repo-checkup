@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oss-repo-checkup"
+version = "0.2.0.dev1"
+description = "GitHub 开源项目体检（oss-repo-checkup）：只用官方 API 与只读克隆做静态分析，输出中文「可疑信号」报告"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
+authors = [{ name = "kuma (GitHub @ruizzzp40)" }]
+# 直接依赖精确锁定；传递依赖见 requirements.lock
+dependencies = [
+    "requests==2.34.2",
+    "numpy==2.5.5",
+    "matplotlib==3.11.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "pytest-cov==7.1.0",
+    "ruff==0.17.7",
+]
+
+[project.scripts]
+oss-repo-checkup = "oss_repo_checkup.cli:_entry"
+
+[tool.setuptools.packages.find]
+include = ["oss_repo_checkup*"]
+
+[tool.setuptools.package-data]
+oss_repo_checkup = ["data/*.json", "data/sandbox_probes/*", "data/sandbox_probes/py/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]
+filterwarnings = ["error::DeprecationWarning:oss_repo_checkup.*"]
+
+[tool.coverage.run]
+source = ["oss_repo_checkup"]
+branch = false
+omit = ["oss_repo_checkup/__main__.py", "oss_repo_checkup/data/*"]
+
+[tool.coverage.report]
+fail_under = 93
+show_missing = true
+skip_covered = false
+
+[tool.ruff]
+line-length = 160
+target-version = "py312"
+extend-exclude = [".venv", "cache", "cache-*", "samples", "samples-*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S"]
+ignore = [
+    "E501",  # 报告文案为长中文字符串（ruff 按双宽度计），不强制折行
+    "E702",  # 少量“同行多语句”的紧凑写法（分析器里的 score/evidence 累加）
+    "E701",
+    "S603",  # subprocess：只在 gitclone.py 里使用，参数为列表且经白名单校验
+    "S607",  # 使用 PATH 中的 git：gitclone 会解析为绝对路径后再用
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S107", "S108", "S310", "E501"]
+"oss_repo_checkup/eval/**" = ["S311"]
+"oss_repo_checkup/eval/sandbox.py" = ["S311", "S108"]  # 宿主金丝雀/标记文件的固定路径（逃逸检查用）  # 评估用合成数据允许 random
+"oss_repo_checkup/analyze.py" = ["S311"]
+"oss_repo_checkup/collect.py" = ["S311"]
+"oss_repo_checkup/cli.py" = ["S311"]
+"oss_repo_checkup/sandbox.py" = ["S104", "S108"]  # 沙箱内路径（/tmp 为沙箱自己的 tmpfs）与回环地址判定，不是宿主临时文件/监听

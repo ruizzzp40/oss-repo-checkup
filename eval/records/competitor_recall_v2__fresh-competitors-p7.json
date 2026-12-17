@@ -1,0 +1,298 @@
+{
+ "by_category": {
+  "recognized-competitor": {
+   "flag_rate": 0.1852,
+   "flagged": 10,
+   "label": true,
+   "n": 54
+  }
+ },
+ "code_commit": "fa339b0",
+ "confusion": {
+  "fn": 44,
+  "fp": 0,
+  "tn": 0,
+  "tp": 10
+ },
+ "dataset": {
+  "hash": "sha256:de09fa77c182431f8ec94723b959fbc91fb3624ddc34f79fef429044f7f39601",
+  "n": 54,
+  "name": "fresh-competitors-p7",
+  "positives": 54,
+  "sources": [
+   "manual"
+  ]
+ },
+ "description": "A2 v2 竞品召回@k：替代品/对比/类别查询 + 排除同名封装/镜像 + README/主题/描述/语言/自述替代/人气排序",
+ "detector": "competitor_recall_v2",
+ "extra": {
+  "by_target": {
+   "t01": {
+    "excluded": 0,
+    "hit": 1,
+    "in_pool": 1,
+    "n": 3
+   },
+   "t02": {
+    "excluded": 1,
+    "hit": 1,
+    "in_pool": 2,
+    "n": 6
+   },
+   "t03": {
+    "excluded": 0,
+    "hit": 3,
+    "in_pool": 4,
+    "n": 6
+   },
+   "t04": {
+    "excluded": 0,
+    "hit": 0,
+    "in_pool": 0,
+    "n": 4
+   },
+   "t05": {
+    "excluded": 0,
+    "hit": 0,
+    "in_pool": 0,
+    "n": 3
+   },
+   "t06": {
+    "excluded": 0,
+    "hit": 2,
+    "in_pool": 2,
+    "n": 6
+   },
+   "t07": {
+    "excluded": 0,
+    "hit": 1,
+    "in_pool": 1,
+    "n": 5
+   },
+   "t08": {
+    "excluded": 0,
+    "hit": 0,
+    "in_pool": 1,
+    "n": 3
+   },
+   "t09": {
+    "excluded": 0,
+    "hit": 0,
+    "in_pool": 3,
+    "n": 5
+   },
+   "t10": {
+    "excluded": 0,
+    "hit": 0,
+    "in_pool": 0,
+    "n": 4
+   },
+   "t11": {
+    "excluded": 0,
+    "hit": 2,
+    "in_pool": 2,
+    "n": 5
+   },
+   "t12": {
+    "excluded": 0,
+    "hit": 0,
+    "in_pool": 0,
+    "n": 4
+   }
+  },
+  "md_lines": [
+   "\n## 覆盖与分目标召回（v2）\n",
+   "- 公认竞品出现在搜索候选池里的：16/54",
+   "\n| 目标 | 清单竞品数 | 在候选池 | 被排除规则误删 | 召回@k |\n|---|---|---|---|---|",
+   "| t01 | 3 | 1 | 0 | 1 |",
+   "| t02 | 6 | 2 | 1 | 1 |",
+   "| t03 | 6 | 4 | 0 | 3 |",
+   "| t04 | 4 | 0 | 0 | 0 |",
+   "| t05 | 3 | 0 | 0 | 0 |",
+   "| t06 | 6 | 2 | 0 | 2 |",
+   "| t07 | 5 | 1 | 0 | 1 |",
+   "| t08 | 3 | 1 | 0 | 0 |",
+   "| t09 | 5 | 3 | 0 | 0 |",
+   "| t10 | 4 | 0 | 0 | 0 |",
+   "| t11 | 5 | 2 | 0 | 2 |",
+   "| t12 | 4 | 0 | 0 | 0 |"
+  ],
+  "pool_coverage": [
+   16,
+   54
+  ]
+ },
+ "failures": [
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-01-2",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-01-3",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-02-1",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-02-3",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-02-4",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-02-5",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-02-6",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-03-4",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-03-5",
+   "label": true,
+   "score": 0.04
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-03-6",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-04-1",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-04-2",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-04-3",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-04-4",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-05-1",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-05-2",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-05-3",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-06-1",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-06-4",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "recognized-competitor",
+   "flagged": false,
+   "id": "cr2fresh-06-5",
+   "label": true,
+   "score": 0.0
+  }
+ ],
+ "generated_at": "2026-12-17",
+ "metrics": {
+  "accuracy": 0.1852,
+  "f1": 0.3125,
+  "fpr": null,
+  "fpr_ci95": null,
+  "precision": 1.0,
+  "recall": 0.1852,
+  "recall_ci95": [
+   0.1038,
+   0.3084
+  ]
+ },
+ "n_cases": 54,
+ "params": {
+  "category_topics": 4,
+  "k": 10,
+  "keywords": 3,
+  "min_stars_alt": 100,
+  "min_stars_topic": 500,
+  "per_page": 30,
+  "readme_fetch": 25,
+  "version": "p7-v2",
+  "w_alt": 0.15,
+  "w_desc": 0.1,
+  "w_lang": 0.05,
+  "w_pop": 0.3,
+  "w_readme": 0.25,
+  "w_topic": 0.15
+ },
+ "params_hash": "sha256:3251921e723ac12c"
+}

@@ -1,0 +1,58 @@
+# 与 scripts/ci.sh 对齐；所有 Action 固定到完整 commit SHA。
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: install bubblewrap (C5 sandbox tests)
+        run: |
+          sudo apt-get update && sudo apt-get install -y bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+      - run: pip install -r requirements-dev.txt
+      - name: lint
+        run: ruff check .
+      - name: verify sandbox capability (fail fast if bwrap/userns unavailable)
+        run: python -c "from oss_repo_checkup.sandbox import check_sandbox_capability; c = check_sandbox_capability(); print(c); assert c['supported'], c"
+      - name: tests + coverage (fail_under=93)
+        run: python -m pytest --cov --cov-report=term-missing:skip-covered   # 含主机白名单静态扫描与阈值冻结检查
+      - name: documented CLI commands (README/README.en/FAQ, offline)
+        run: python -m pytest -q -p no:cacheprovider tests/test_doc_commands.py
+      - name: eval threshold freeze + dataset hashes
+        run: python -m oss_repo_checkup.eval check
+  secrets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0   # gitleaks 要扫描完整历史
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
+        with:
+          go-version: stable
+      - name: install gitleaks (pinned)
+        run: go install github.com/zricethezav/gitleaks/v8@v8.30.1
+      - name: gitleaks — workspace (--no-git)
+        run: '"$(go env GOPATH)/bin/gitleaks" detect --no-banner --redact -v --source . --no-git'
+      - name: gitleaks — git history
+        run: '"$(go env GOPATH)/bin/gitleaks" detect --no-banner --redact -v --source .'

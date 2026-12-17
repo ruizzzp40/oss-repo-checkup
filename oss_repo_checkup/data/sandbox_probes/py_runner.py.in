@@ -1,0 +1,49 @@
+"""oss-repo-checkup P6 沙箱内的 Python 入口驱动（只在 bwrap 隔离环境里运行）。
+
+模式：
+- setup  ：以 setup.py --name 运行 /repo/setup.py（只查询元数据；setup.py 顶层代码会被执行，这正是要观察的）
+- import ：依次导入给定的顶层模块（sys.path 前置 /repo/src 与 /repo）
+"""
+import importlib
+import json
+import os
+import runpy
+import sys
+
+import sitecustomize  # noqa: F401  确保探针已安装（正常情况下 site 已加载）
+
+
+def note(**kw):
+    try:
+        fd = os.open("/work/_audit.jsonl", os.O_WRONLY | os.O_APPEND | os.O_CREAT, 0o600)
+        os.write(fd, (json.dumps({"rt": "harness", **kw}) + "\n").encode())
+        os.close(fd)
+    except OSError:
+        pass
+
+
+def main():
+    mode = sys.argv[1]
+    if mode == "setup":
+        os.chdir("/repo")
+        sys.path.insert(0, "/repo")
+        sys.argv = ["setup.py", "--name"]
+        try:
+            runpy.run_path("/repo/setup.py", run_name="__main__")
+            note(k="action", name="py:setup.py --name", ok=True)
+        except SystemExit as e:
+            note(k="action", name="py:setup.py --name", ok=e.code in (0, None), err="SystemExit")
+        except BaseException as e:  # noqa: BLE001
+            note(k="action", name="py:setup.py --name", ok=False, err=type(e).__name__)
+    elif mode == "import":
+        os.chdir("/work")
+        sys.path[:0] = ["/repo/src", "/repo"]
+        for name in sys.argv[2:]:
+            try:
+                importlib.import_module(name)
+                note(k="action", name="py:import", module=name, ok=True)
+            except BaseException as e:  # noqa: BLE001
+                note(k="action", name="py:import", module=name, ok=False, err=type(e).__name__)
+
+
+main()

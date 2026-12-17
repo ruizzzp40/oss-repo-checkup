@@ -1,0 +1,883 @@
+{
+ "activity": {
+  "clone": {
+   "reason": "用户指定 --no-clone",
+   "status": "skipped"
+  },
+  "crosscheck": {},
+  "generated_at": "2026-12-13T04:00:00Z",
+  "git": null,
+  "inputs": {
+   "active_weeks_52": 39,
+   "age_days": 3.5,
+   "age_source": "participation(±7天，含机器人提交)",
+   "archived": false,
+   "commits_52w": 130,
+   "contributors_api": 5,
+   "git_available": false,
+   "has_issues": true,
+   "owner_type": "Organization",
+   "release_latest_age_days": 42.2,
+   "release_median_interval_days": null,
+   "release_n": 1,
+   "resp_answered": 16,
+   "resp_median_days": 2.04,
+   "resp_n": 24,
+   "resp_unanswered": 0.333
+  },
+  "maintenance": {
+   "activity_level": "active",
+   "flag": false,
+   "notice": null,
+   "status": "active",
+   "version": "p7-v3"
+  },
+  "params": {
+   "abandoned_days": 730,
+   "authors90_full": 3,
+   "bus_full": 3,
+   "consistency_full_weeks": 26,
+   "min_weight_covered": 0.5,
+   "recency_full_days": 30,
+   "recency_zero_days": 730,
+   "release_full_days": 90,
+   "release_zero_days": 1095,
+   "resp_fast_days": 3,
+   "resp_min_n": 8,
+   "resp_slow_days": 60,
+   "slow_days": 120,
+   "stale_days": 365,
+   "w_breadth": 0.15,
+   "w_consistency": 0.2,
+   "w_recency": 0.3,
+   "w_release": 0.1,
+   "w_response": 0.25
+  },
+  "pulls": {
+   "median_ci95": null,
+   "median_days_to_merge": 1.0,
+   "merged_ratio": 0.5,
+   "n": 10
+  },
+  "release": {
+   "latest_age_days": 42.2,
+   "median_interval_days": null,
+   "n": 1,
+   "n_prerelease": 0
+  },
+  "response": {
+   "answered": 16,
+   "maint_share": 1.0,
+   "median_ci95": [
+    2.04,
+    2.04
+   ],
+   "median_days": 2.04,
+   "n": 24,
+   "sufficient": true,
+   "unanswered_ci95": [
+    0.1797,
+    0.5329
+   ],
+   "unanswered_ratio": 0.333
+  },
+  "result": {
+   "archived": false,
+   "covered_weight": 0.85,
+   "level": "active",
+   "not_scored": {
+    "breadth": "无 git 提交历史（未克隆/超限/截断），无法计算作者集中度"
+   },
+   "stale_flag": false,
+   "subscores": {
+    "breadth": null,
+    "consistency": 100.0,
+    "recency": 100.0,
+    "release": 100.0,
+    "response": 80.0
+   },
+   "total": 94.1,
+   "weights": {
+    "breadth": 0.15,
+    "consistency": 0.2,
+    "recency": 0.3,
+    "release": 0.1,
+    "response": 0.25
+   }
+  }
+ },
+ "api": {
+  "authed": true,
+  "endpoints": {
+   "/repos/{o}/{r}": 1,
+   "/repos/{o}/{r}/commits": 1,
+   "/repos/{o}/{r}/contributors": 1,
+   "/repos/{o}/{r}/forks": 4,
+   "/repos/{o}/{r}/issues": 1,
+   "/repos/{o}/{r}/issues/{n}/comments": 16,
+   "/repos/{o}/{r}/pulls": 1,
+   "/repos/{o}/{r}/readme": 1,
+   "/repos/{o}/{r}/releases": 1,
+   "/repos/{o}/{r}/stargazers/count": 1,
+   "/repos/{o}/{r}/stargazers/history": 1,
+   "/repos/{o}/{r}/stats/participation": 1,
+   "/search/issues": 3,
+   "/search/repositories": 3,
+   "/user/{id}": 6,
+   "外部:api.deps.dev": 2,
+   "外部:api.securityscorecards.dev": 1
+  },
+  "quota_anomalies": [],
+  "stats": {
+   "cache_hits": 6,
+   "core_calls": 36,
+   "errors": 0,
+   "external_calls": 3,
+   "not_modified_304": 0,
+   "rate_limit_waits": 0,
+   "search_calls": 6,
+   "secondary_limit_backoffs": 0
+  },
+  "token_source": "GITHUB_TOKEN",
+  "usage": {
+   "core_non304_requests": 36,
+   "core_unaccounted": 7,
+   "rate_limit_endpoint": {
+    "core": {
+     "delta": 29,
+     "same_window": true,
+     "used_end": 29,
+     "used_start": 0
+    },
+    "graphql": {
+     "delta": 29,
+     "same_window": true,
+     "used_end": 29,
+     "used_start": 0
+    },
+    "search": {
+     "delta": 6,
+     "same_window": true,
+     "used_end": 6,
+     "used_start": 0
+    }
+   }
+  }
+ },
+ "audience": "internal",
+ "baseline_fork_star_median": 0.2,
+ "baseline_repo": null,
+ "blocks": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "calibration_points": 6,
+ "card": {
+  "blocks": {
+   "A": {
+    "checked": 1,
+    "not_implemented": 0,
+    "skipped": false,
+    "state": "需关注",
+    "top_confidence": null,
+    "unknown": 6
+   },
+   "B": {
+    "checked": 1,
+    "not_implemented": 0,
+    "skipped": false,
+    "state": "正常",
+    "top_confidence": null,
+    "unknown": 3
+   },
+   "C": {
+    "checked": 0,
+    "not_implemented": 0,
+    "skipped": false,
+    "state": "无法判断",
+    "top_confidence": null,
+    "unknown": 5
+   },
+   "D": {
+    "checked": 5,
+    "not_implemented": 0,
+    "skipped": false,
+    "state": "正常",
+    "top_confidence": null,
+    "unknown": 1
+   }
+  },
+  "items": [
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": null,
+    "id": "A1",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "用户指定 --no-clone",
+    "state": "无法判断",
+    "title": "原创性：是否有更早的上游"
+   },
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": null,
+    "id": "A2",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "竞品发现方案未达发布门槛：v2 在全新目标集上召回@10 仅 18.5%（10/54，95% CI 10.4%–30.8%；发布门 60%；v1 为 5.5%），主要瓶颈是官方搜索的候选池覆盖不到公认竞品；暂不输出竞品清单以免误导（见 eval/records/p7-summary-report.md）",
+    "state": "无法判断",
+    "title": "相似与竞品项目"
+   },
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": null,
+    "id": "A3",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "未深查任何候选（无命中或调用预算用尽）",
+    "state": "无法判断",
+    "title": "仿冒/投毒候选与下游 fork"
+   },
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": null,
+    "id": "A4.1",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "/stargazers/history 不可用：HTTP 404 Not Found",
+    "state": "无法判断",
+    "title": "star 时间线与突增"
+   },
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": null,
+    "id": "A4.2",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "未请求（第三方仓库实测 403）：第三方仓库的 stargazer 账号列表在 2026-12-13 用 fine-grained PAT 实测对非协作者返回 HTTP 403（classic token/OAuth 未测），本工具不请求，也不做 stargazer 账号画像。热度曲线只用 /stargazers/history 曲线与 star/fork/watcher 计数（见 A4.4）。",
+    "state": "无法判断",
+    "title": "stargazer 账号画像"
+   },
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": "同页内注册时间（id 推算）相差 ≤1 天且 ≥5 个账号的簇覆盖 100.0% 的已推算事件；本仓库 0.0049；GitHub 高星前 100 仓库中位数 0.2（检测置信度 低；本项最高只标「需关注」，热度异常不能区分人为刷量与自然传播，需人工复核）",
+    "id": "A4.3",
+    "level": "E2",
+    "method": "按页对推算注册时间做滑动窗口聚类",
+    "planned": null,
+    "reason": null,
+    "state": "需关注",
+    "title": "fork 时间线与 forker 画像"
+   },
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": null,
+    "id": "A4.4",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "star 时间线不可用，无法计算集中度与突增占比",
+    "state": "无法判断",
+    "title": "热度曲线与比例（时间线 + 比例）"
+   },
+   {
+    "block": "B",
+    "confidence": null,
+    "evidence": "API license 字段为 MIT（仅读取该字段，未核对 LICENSE 全文与源文件头；用户指定 --no-clone）",
+    "id": "B1",
+    "level": "E1",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "它是什么，是否真开源"
+   },
+   {
+    "block": "B",
+    "confidence": null,
+    "evidence": null,
+    "id": "B1.2",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "未取得仓库文件内容，无法静态读取（用户指定 --no-clone）",
+    "state": "无法判断",
+    "title": "闭源/预编译二进制与 open-core"
+   },
+   {
+    "block": "B",
+    "confidence": null,
+    "evidence": null,
+    "id": "B1.3",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "未取得仓库文件内容，无法静态读取（用户指定 --no-clone）",
+    "state": "无法判断",
+    "title": "登录/云服务依赖提示"
+   },
+   {
+    "block": "B",
+    "confidence": null,
+    "evidence": null,
+    "id": "B2",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "未取得仓库文件内容，无法静态读取（用户指定 --no-clone）",
+    "state": "无法判断",
+    "title": "功能清单与优缺点"
+   },
+   {
+    "block": "C",
+    "confidence": null,
+    "evidence": null,
+    "id": "C1",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "用户指定 --no-clone",
+    "state": "无法判断",
+    "title": "依赖漏洞"
+   },
+   {
+    "block": "C",
+    "confidence": null,
+    "evidence": null,
+    "id": "C2",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "用户指定 --no-clone",
+    "state": "无法判断",
+    "title": "代码/安装脚本/release 资产中的已知风险写法"
+   },
+   {
+    "block": "C",
+    "confidence": null,
+    "evidence": null,
+    "id": "C3",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "用户指定 --no-clone",
+    "state": "无法判断",
+    "title": "隐藏遥测与数据外传"
+   },
+   {
+    "block": "C",
+    "confidence": null,
+    "evidence": null,
+    "id": "C4",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "用户指定 --no-clone",
+    "state": "无法判断",
+    "title": "隐私：数据存放与隐私声明"
+   },
+   {
+    "block": "C",
+    "confidence": null,
+    "evidence": null,
+    "id": "C5",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "动态沙箱未启用，默认关闭（需显式 --sandbox；只在通过隔离预检的 bubblewrap 命名空间沙箱里运行）",
+    "state": "无法判断",
+    "title": "动态沙箱（隔离执行观察）"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": "最后一次人类提交距今 3.5 天（来源：participation(±7天，含机器人提交)）；近 52 周 130 次提交（39 周有提交）；release 1 个，最近一个 42.2 天前；活动状态：活跃",
+    "id": "D1",
+    "level": "E2",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "提交与发布活跃度"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": "抽样 24 个 issue：无人类回复 33%（95% 区间 18%–53%）；首次回复时长中位 2.04 天（95% 区间 2.04–2.04 天）；回复者属协作者/成员占 100%。已关闭 PR 样本 10 个，合并占比 50%，合并耗时中位 1.0 天",
+    "id": "D2",
+    "level": "E2",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "issue/PR 响应时长"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": null,
+    "id": "D3",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "无 git 提交历史（未克隆、超限或被截断），无法计算作者集中度；API 的贡献者计数不含提交占比",
+    "state": "无法判断",
+    "title": "维护者集中度（bus factor）"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": "仅依据 GitHub 上的提交活动：活跃（最后一次人类提交 3.5 天前；阈值 120/365/730 天）。活动若发生在别处（其他平台、邮件列表、私有分支）或本仓库是镜像，则此判断不成立",
+    "id": "D4",
+    "level": "E2",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "停更/弃坑状态"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": "总分 94.1/100（已覆盖权重 0.85；分项：提交新鲜度 100.0，提交持续性 100.0，issue 响应 80.0，release 新鲜度 100.0；未计分：维护者广度（无 git 提交历史（未克隆/超限/截断），无法计算作者集中度））。公式与权重公开，见 README 与 metrics.json；与下一行 Scorecard 并列、不混算",
+    "id": "D5",
+    "level": "E2",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "健康评分（本工具公式）"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": "总分 6.1（2026-12-01；来源 api.securityscorecards.dev；衡量安全实践，与活跃度评分并列、不混算）",
+    "id": "D6",
+    "level": "E1",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "OpenSSF Scorecard（并列，不混算）"
+   }
+  ],
+  "skipped_blocks": []
+ },
+ "deps": {
+  "available": false,
+  "reason": "用户指定 --no-clone"
+ },
+ "fork_accounts": {
+  "age_hist": [
+   1858.0,
+   1859.0,
+   1860.0,
+   1861.0,
+   1862.0,
+   1863.0,
+   1858.0,
+   1859.0,
+   1860.0,
+   1861.0,
+   1862.0,
+   1863.0
+  ],
+  "est_n": 12,
+  "est_share_age_lt_30d": 0.0,
+  "est_share_age_lt_7d": 0.0,
+  "examples_pseudonymized": [],
+  "median_age_days": 1860.5,
+  "n_missing_or_deleted": 0,
+  "n_profiles": 12,
+  "share_age_lt_30d": 0.0,
+  "share_age_lt_7d": 0.0,
+  "share_empty_profile": 0.0,
+  "share_new_and_zero": 0.0,
+  "share_zero_activity": 0.0
+ },
+ "fork_batch": {
+  "max_cluster_accounts_in_page": 6,
+  "n_est": 12,
+  "params": {
+   "day_window": 1.0,
+   "min_size": 5
+  },
+  "share_in_clusters": 1.0
+ },
+ "fork_classes": {
+  "classes": {
+   "休眠": 6
+  },
+  "more_starred": 0,
+  "n": 6,
+  "name_alike": 0
+ },
+ "fork_timeline": {
+  "accessible_pages": 1,
+  "accessible_star_events": 6,
+  "burst_pages": [],
+  "cum_points": [
+   [
+    "2025-02-01T00:00:00Z",
+    1.0
+   ],
+   [
+    "2025-02-01T00:00:00Z",
+    100.0
+   ],
+   [
+    "2025-02-02T00:00:00Z",
+    2.0
+   ],
+   [
+    "2025-02-02T00:00:00Z",
+    99.0
+   ],
+   [
+    "2025-02-03T00:00:00Z",
+    3.0
+   ],
+   [
+    "2025-02-03T00:00:00Z",
+    98.0
+   ],
+   [
+    "2025-02-04T00:00:00Z",
+    4.0
+   ],
+   [
+    "2025-02-04T00:00:00Z",
+    97.0
+   ],
+   [
+    "2025-02-05T00:00:00Z",
+    5.0
+   ],
+   [
+    "2025-02-05T00:00:00Z",
+    96.0
+   ],
+   [
+    "2025-02-06T00:00:00Z",
+    6.0
+   ],
+   [
+    "2025-02-06T00:00:00Z",
+    95.0
+   ]
+  ],
+  "daily_estimated": [
+   [
+    "2025-02-01",
+    -1.0
+   ],
+   [
+    "2025-02-02",
+    -1.0
+   ],
+   [
+    "2025-02-03",
+    -1.0
+   ],
+   [
+    "2025-02-04",
+    -1.0
+   ],
+   [
+    "2025-02-05",
+    -1.0
+   ],
+   [
+    "2025-02-06",
+    0.0
+   ]
+  ],
+  "first_star": "2025-02-01T00:00Z",
+  "full_list_accessible": true,
+  "last_sampled_star": "2025-02-06T00:00Z",
+  "lifetime_avg_per_day": 0.0,
+  "median_page_rate": 0.05,
+  "observed_days": 6,
+  "page_stats": [
+   {
+    "end": "2025-02-06T00:00Z",
+    "gap_cv": 0.0,
+    "n": 6,
+    "page": 1.0,
+    "same_second_ratio": 0.0,
+    "spike_window_sample": false,
+    "stars_per_hour": 0.05,
+    "start": "2025-02-01T00:00Z"
+   },
+   {
+    "end": "2025-02-06T00:00Z",
+    "gap_cv": 0.0,
+    "n": 6,
+    "page": 1.94,
+    "same_second_ratio": 0.0,
+    "spike_window_sample": false,
+    "stars_per_hour": 0.05,
+    "start": "2025-02-01T00:00Z"
+   }
+  ],
+  "pages_fetched": [
+   1.0,
+   1.94
+  ],
+  "rate_jumps": [],
+  "sampled_star_events": 12,
+  "segments": [
+   {
+    "events": 88,
+    "from": "2025-02-06T00:00Z",
+    "per_day": 2112.0,
+    "to": "2025-02-06T00:00Z"
+   }
+  ],
+  "spikes": [],
+  "total_pages": 1,
+  "total_stars": 6
+ },
+ "forks": {
+  "accessible_pages_oldest": 1,
+  "created": [
+   "2025-02-01T00:00:00Z",
+   "2025-02-02T00:00:00Z",
+   "2025-02-03T00:00:00Z",
+   "2025-02-04T00:00:00Z",
+   "2025-02-05T00:00:00Z",
+   "2025-02-06T00:00:00Z"
+  ],
+  "fork_star_ratio": 0.0049,
+  "never_pushed_ratio": 1.0,
+  "owner_types": {
+   "User": 6
+  },
+  "recent_forks_per_hour": 0.05,
+  "recent_window": [
+   "2025-02-01T00:00Z",
+   "2025-02-06T00:00Z"
+  ],
+  "sampled_forks": 6,
+  "total_forks": 6
+ },
+ "generated_at": "2026-12-13T04:00:00Z",
+ "health": {
+  "active_weeks_52": 39,
+  "archived": false,
+  "commits_count_default_branch": 321,
+  "commits_last_12w": 30,
+  "commits_last_4w": 10,
+  "commits_last_52w": 130,
+  "contributors_count": 5,
+  "contributors_status": 200,
+  "depsdev": {
+   "forksCount": 6,
+   "license": "MIT",
+   "openIssuesCount": 4,
+   "starsCount": 1213
+  },
+  "latest_release": "2026-11-01",
+  "latest_release_tag": "v1.0.0",
+  "license": "MIT",
+  "open_issues_count_meta": 4,
+  "pushed_at": "2026-12-01T00:00:00Z",
+  "recent_closed_prs_merged_ratio": 0.5,
+  "recent_closed_prs_n": 10,
+  "recent_issues_by_maintainer_assoc": {
+   "NONE": 27
+  },
+  "recent_issues_closed_ratio": 0.667,
+  "recent_issues_median_days_to_close": 0.5,
+  "recent_issues_n": 27,
+  "recent_issues_window": [
+   "2026-11-01",
+   "2026-11-01"
+  ],
+  "recent_issues_with_comments_ratio": 0.444,
+  "recent_merged_median_days": 1.0,
+  "releases_seen": 1,
+  "scorecard_checks": [
+   [
+    "Maintained",
+    10
+   ],
+   [
+    "Code-Review",
+    2
+   ]
+  ],
+  "scorecard_date": "2026-12-01",
+  "scorecard_score": 6.1,
+  "search_open_issues": 4,
+  "search_open_prs": 4,
+  "subscribers_count": 9
+ },
+ "impersonation": {
+  "n_checked": 0,
+  "n_search_matches": 0,
+  "rows": []
+ },
+ "meta": {
+  "archived": false,
+  "created_at": "2025-01-07T00:00:00Z",
+  "default_branch": "main",
+  "description": "Zeta library for parsing widgets quickly",
+  "disabled": false,
+  "fork": false,
+  "forks_count": 6,
+  "full_name": "example-org/beta-tool",
+  "has_issues": true,
+  "homepage": "https://beta-tool.example.invalid",
+  "id": 424242,
+  "language": "Python",
+  "license": "MIT",
+  "name": "beta-tool",
+  "open_issues_count": 4,
+  "owner_type": "Organization",
+  "parent": null,
+  "pushed_at": "2026-12-01T00:00:00Z",
+  "size": 2048,
+  "stargazers_count": 1213,
+  "subscribers_count": 9,
+  "topics": [
+   "widgets",
+   "parser"
+  ],
+  "updated_at": "2026-12-01T00:00:00Z"
+ },
+ "notes": [
+  "star 历史不可用：HTTP 404 Not Found"
+ ],
+ "originality": {
+  "available": false,
+  "history": null,
+  "history_flags": [],
+  "reason": "用户指定 --no-clone",
+  "rows": []
+ },
+ "partial": true,
+ "partial_reasons": [
+  "star 历史不可用：HTTP 404 Not Found"
+ ],
+ "plan": {
+  "candidate_tree": true,
+  "candidates": 8,
+  "fork_newest_pages": 3,
+  "fork_spread_pages": 20,
+  "fork_users": 60,
+  "history_pages": 40,
+  "spike_pages": 3,
+  "spike_users": 100,
+  "star_pages": 30,
+  "star_users": 200
+ },
+ "plan_name": "standard",
+ "popularity": null,
+ "profile": {
+  "available": false,
+  "reason": "用户指定 --no-clone"
+ },
+ "repo": "example-org/beta-tool",
+ "sandbox": {
+  "actions": [],
+  "categories": [],
+  "dns_attempts": [],
+  "enabled": false,
+  "env_enumerated": false,
+  "env_probe_attempts": [],
+  "evidence": [],
+  "exec_attempts": [],
+  "executed": false,
+  "exit_code": null,
+  "integrity": [],
+  "isolation": {},
+  "notes": [
+   "未启用，默认关闭（需显式 --sandbox 才会在隔离环境里运行目标代码）"
+  ],
+  "outbound_attempts": [],
+  "rules_version": "p6-v2",
+  "runtime": [],
+  "seconds": 0.0,
+  "sensitive_fs_attempts": [],
+  "signal_level": "无法判断",
+  "supported": null,
+  "timed_out": false
+ },
+ "security": {
+  "available": false,
+  "reason": "用户指定 --no-clone"
+ },
+ "signals": [
+  {
+   "caveat": "热门仓库会吸引大量新注册用户，单凭此项不足以判断",
+   "conf": "低",
+   "evidence": "同页内注册时间（id 推算）相差 ≤1 天且 ≥5 个账号的簇覆盖 100.0% 的已推算事件",
+   "method": "按页对推算注册时间做滑动窗口聚类",
+   "title": "fork 账号批量注册簇"
+  },
+  {
+   "caveat": "教程/模板类仓库 fork 比天然偏高；StarScout 指出部分商家同时售卖 fork",
+   "conf": "低",
+   "evidence": "本仓库 0.0049；GitHub 高星前 100 仓库中位数 0.2",
+   "method": "search/repositories stars:>10000 按 star 排序前 100 个仓库的 fork/star 中位数",
+   "title": "fork/star 比偏离基线"
+  }
+ ],
+ "star_access": {
+  "message": null,
+  "requested": false,
+  "state": "policy_blocked",
+  "status": 403
+ },
+ "star_accounts": {
+  "n_profiles": 0,
+  "n_requested": 0,
+  "reason": "policy_blocked"
+ },
+ "star_history": {
+  "available": false,
+  "message": "Not Found",
+  "status": 404
+ },
+ "stars": {
+  "accessible_pages": 0,
+  "accessible_star_events": 0,
+  "burst_pages": [],
+  "cum_points": [],
+  "daily_estimated": [],
+  "first_star": null,
+  "full_list_accessible": false,
+  "last_sampled_star": null,
+  "lifetime_avg_per_day": 1.7,
+  "median_page_rate": null,
+  "observed_days": 0,
+  "page_stats": [],
+  "pages_fetched": [],
+  "rate_jumps": [],
+  "sampled_star_events": 0,
+  "segments": [],
+  "spikes": [],
+  "total_pages": 13,
+  "total_stars": 1213
+ },
+ "target_exec": {
+  "exec_like_assets": 0,
+  "exts": {},
+  "n_releases_seen": 1
+ }
+}

@@ -1,0 +1,172 @@
+[
+ {
+  "author_association": "MEMBER",
+  "closed_at": "2026-11-02T00:00:00Z",
+  "created_at": "2026-11-01T00:00:00Z",
+  "merged_at": null,
+  "number": 0,
+  "state": "closed",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/8000",
+   "email": "pii-pr0@example.invalid",
+   "html_url": "https://example.invalid/pii-pr0",
+   "id": 8000,
+   "login": "pii-pr0",
+   "node_id": "N8000",
+   "type": "User"
+  }
+ },
+ {
+  "author_association": "MEMBER",
+  "closed_at": "2026-11-02T00:00:00Z",
+  "created_at": "2026-11-01T00:00:00Z",
+  "merged_at": "2026-11-02T00:00:00Z",
+  "number": 1,
+  "state": "closed",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/8001",
+   "email": "pii-pr1@example.invalid",
+   "html_url": "https://example.invalid/pii-pr1",
+   "id": 8001,
+   "login": "pii-pr1",
+   "node_id": "N8001",
+   "type": "User"
+  }
+ },
+ {
+  "author_association": "MEMBER",
+  "closed_at": "2026-11-02T00:00:00Z",
+  "created_at": "2026-11-01T00:00:00Z",
+  "merged_at": null,
+  "number": 2,
+  "state": "closed",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/8002",
+   "email": "pii-pr2@example.invalid",
+   "html_url": "https://example.invalid/pii-pr2",
+   "id": 8002,
+   "login": "pii-pr2",
+   "node_id": "N8002",
+   "type": "User"
+  }
+ },
+ {
+  "author_association": "MEMBER",
+  "closed_at": "2026-11-02T00:00:00Z",
+  "created_at": "2026-11-01T00:00:00Z",
+  "merged_at": "2026-11-02T00:00:00Z",
+  "number": 3,
+  "state": "closed",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/8003",
+   "email": "pii-pr3@example.invalid",
+   "html_url": "https://example.invalid/pii-pr3",
+   "id": 8003,
+   "login": "pii-pr3",
+   "node_id": "N8003",
+   "type": "User"
+  }
+ },
+ {
+  "author_association": "MEMBER",
+  "closed_at": "2026-11-02T00:00:00Z",
+  "created_at": "2026-11-01T00:00:00Z",
+  "merged_at": null,
+  "number": 4,
+  "state": "closed",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/8004",
+   "email": "pii-pr4@example.invalid",
+   "html_url": "https://example.invalid/pii-pr4",
+   "id": 8004,
+   "login": "pii-pr4",
+   "node_id": "N8004",
+   "type": "User"
+  }
+ },
+ {
+  "author_association": "MEMBER",
+  "closed_at": "2026-11-02T00:00:00Z",
+  "created_at": "2026-11-01T00:00:00Z",
+  "merged_at": "2026-11-02T00:00:00Z",
+  "number": 5,
+  "state": "closed",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/8005",
+   "email": "pii-pr5@example.invalid",
+   "html_url": "https://example.invalid/pii-pr5",
+   "id": 8005,
+   "login": "pii-pr5",
+   "node_id": "N8005",
+   "type": "User"
+  }
+ },
+ {
+  "author_association": "MEMBER",
+  "closed_at": "2026-11-02T00:00:00Z",
+  "created_at": "2026-11-01T00:00:00Z",
+  "merged_at": null,
+  "number": 6,
+  "state": "closed",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/8006",
+   "email": "pii-pr6@example.invalid",
+   "html_url": "https://example.invalid/pii-pr6",
+   "id": 8006,
+   "login": "pii-pr6",
+   "node_id": "N8006",
+   "type": "User"
+  }
+ },
+ {
+  "author_association": "MEMBER",
+  "closed_at": "2026-11-02T00:00:00Z",
+  "created_at": "2026-11-01T00:00:00Z",
+  "merged_at": "2026-11-02T00:00:00Z",
+  "number": 7,
+  "state": "closed",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/8007",
+   "email": "pii-pr7@example.invalid",
+   "html_url": "https://example.invalid/pii-pr7",
+   "id": 8007,
+   "login": "pii-pr7",
+   "node_id": "N8007",
+   "type": "User"
+  }
+ },
+ {
+  "author_association": "MEMBER",
+  "closed_at": "2026-11-02T00:00:00Z",
+  "created_at": "2026-11-01T00:00:00Z",
+  "merged_at": null,
+  "number": 8,
+  "state": "closed",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/8008",
+   "email": "pii-pr8@example.invalid",
+   "html_url": "https://example.invalid/pii-pr8",
+   "id": 8008,
+   "login": "pii-pr8",
+   "node_id": "N8008",
+   "type": "User"
+  }
+ },
+ {
+  "author_association": "MEMBER",
+  "closed_at": "2026-11-02T00:00:00Z",
+  "created_at": "2026-11-01T00:00:00Z",
+  "merged_at": "2026-11-02T00:00:00Z",
+  "number": 9,
+  "state": "closed",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/8009",
+   "email": "pii-pr9@example.invalid",
+   "html_url": "https://example.invalid/pii-pr9",
+   "id": 8009,
+   "login": "pii-pr9",
+   "node_id": "N8009",
+   "type": "User"
+  }
+ }
+]

@@ -1,0 +1,131 @@
+{
+ "note": "C1 回归集：作者凭公开知识在采集前写定的「已知含漏洞的包版本 + 应命中的公告 id/别名」（21 条，6 个生态）。若某条真值有误会拉低命中率，如实呈现。",
+ "cases": [
+  {
+   "eco": "PyPI",
+   "pkg": "requests",
+   "version": "2.19.0",
+   "expected": "CVE-2018-18074"
+  },
+  {
+   "eco": "PyPI",
+   "pkg": "pyyaml",
+   "version": "5.3",
+   "expected": "CVE-2020-14343"
+  },
+  {
+   "eco": "PyPI",
+   "pkg": "jinja2",
+   "version": "2.10",
+   "expected": "CVE-2019-10906"
+  },
+  {
+   "eco": "PyPI",
+   "pkg": "urllib3",
+   "version": "1.24.1",
+   "expected": "CVE-2019-11324"
+  },
+  {
+   "eco": "PyPI",
+   "pkg": "django",
+   "version": "2.2.3",
+   "expected": "CVE-2019-14234"
+  },
+  {
+   "eco": "npm",
+   "pkg": "lodash",
+   "version": "4.17.11",
+   "expected": "CVE-2019-10744"
+  },
+  {
+   "eco": "npm",
+   "pkg": "minimist",
+   "version": "1.2.0",
+   "expected": "CVE-2020-7598"
+  },
+  {
+   "eco": "npm",
+   "pkg": "axios",
+   "version": "0.18.0",
+   "expected": "CVE-2019-10742"
+  },
+  {
+   "eco": "npm",
+   "pkg": "handlebars",
+   "version": "4.0.11",
+   "expected": "CVE-2019-19919"
+  },
+  {
+   "eco": "npm",
+   "pkg": "node-fetch",
+   "version": "2.6.0",
+   "expected": "CVE-2020-15168"
+  },
+  {
+   "eco": "Go",
+   "pkg": "golang.org/x/text",
+   "version": "0.3.0",
+   "expected": "CVE-2020-14040"
+  },
+  {
+   "eco": "Go",
+   "pkg": "github.com/dgrijalva/jwt-go",
+   "version": "3.2.0",
+   "expected": "CVE-2020-26160"
+  },
+  {
+   "eco": "crates.io",
+   "pkg": "smallvec",
+   "version": "0.6.9",
+   "expected": "RUSTSEC-2019-0009"
+  },
+  {
+   "eco": "crates.io",
+   "pkg": "regex",
+   "version": "1.5.4",
+   "expected": "CVE-2022-24713"
+  },
+  {
+   "eco": "crates.io",
+   "pkg": "time",
+   "version": "0.1.43",
+   "expected": "RUSTSEC-2020-0071"
+  },
+  {
+   "eco": "RubyGems",
+   "pkg": "nokogiri",
+   "version": "1.10.0",
+   "expected": "CVE-2019-5477"
+  },
+  {
+   "eco": "RubyGems",
+   "pkg": "rack",
+   "version": "2.0.6",
+   "expected": "CVE-2019-16782"
+  },
+  {
+   "eco": "Maven",
+   "pkg": "org.apache.logging.log4j:log4j-core",
+   "version": "2.14.1",
+   "expected": "CVE-2021-44228"
+  },
+  {
+   "eco": "Maven",
+   "pkg": "com.fasterxml.jackson.core:jackson-databind",
+   "version": "2.9.8",
+   "expected": "CVE-2019-12384"
+  },
+  {
+   "eco": "Maven",
+   "pkg": "org.springframework:spring-beans",
+   "version": "5.3.17",
+   "expected": "CVE-2022-22965"
+  },
+  {
+   "eco": "Maven",
+   "pkg": "org.apache.struts:struts2-core",
+   "version": "2.3.31",
+   "expected": "CVE-2017-5638"
+  }
+ ]
+}

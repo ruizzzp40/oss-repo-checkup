@@ -1,0 +1,80 @@
+{
+ "by_category": {
+  "Go": {
+   "flag_rate": 1.0,
+   "flagged": 2,
+   "label": true,
+   "n": 2
+  },
+  "Maven": {
+   "flag_rate": 1.0,
+   "flagged": 4,
+   "label": true,
+   "n": 4
+  },
+  "PyPI": {
+   "flag_rate": 1.0,
+   "flagged": 5,
+   "label": true,
+   "n": 5
+  },
+  "RubyGems": {
+   "flag_rate": 1.0,
+   "flagged": 2,
+   "label": true,
+   "n": 2
+  },
+  "crates.io": {
+   "flag_rate": 1.0,
+   "flagged": 3,
+   "label": true,
+   "n": 3
+  },
+  "npm": {
+   "flag_rate": 1.0,
+   "flagged": 5,
+   "label": true,
+   "n": 5
+  }
+ },
+ "code_commit": "2ee6358",
+ "confusion": {
+  "fn": 0,
+  "fp": 0,
+  "tn": 0,
+  "tp": 21
+ },
+ "dataset": {
+  "hash": "sha256:01b62910227c3fd3786ee10f3707b2b47d8fe0e2ed9420d5272297a6e6ba7a2a",
+  "n": 21,
+  "name": "vuln-regression-v1",
+  "positives": 21,
+  "sources": [
+   "manual"
+  ]
+ },
+ "description": "C1 已知漏洞回归：合成 manifest（多种格式）→ 解析 → OSV 查询，应命中预期公告（id 或别名）",
+ "detector": "vuln_regression",
+ "failures": [],
+ "generated_at": "2026-12-13",
+ "metrics": {
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "fpr": null,
+  "fpr_ci95": null,
+  "precision": 1.0,
+  "recall": 1.0,
+  "recall_ci95": [
+   0.8454,
+   1.0
+  ]
+ },
+ "n_cases": 21,
+ "params": {
+  "batch_size": 1000,
+  "details_cap": 300,
+  "max_packages": 2000,
+  "ttl_s": 86400
+ },
+ "params_hash": "sha256:c7ec796dbd991496"
+}

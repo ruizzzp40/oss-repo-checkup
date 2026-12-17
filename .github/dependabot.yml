@@ -1,0 +1,13 @@
+# Dependabot：每周检查 GitHub Actions（保持 commit SHA 固定）与 pip 依赖的更新。
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5

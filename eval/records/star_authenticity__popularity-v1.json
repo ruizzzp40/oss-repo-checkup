@@ -1,0 +1,236 @@
+{
+ "by_category": {
+  "boosted-documented": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": true,
+   "n": 1
+  },
+  "boosted-suspected": {
+   "flag_rate": 0.125,
+   "flagged": 1,
+   "label": true,
+   "n": 8
+  },
+  "organic-control": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 12
+  },
+  "organic-sampled": {
+   "flag_rate": 0.0625,
+   "flagged": 1,
+   "label": false,
+   "n": 16
+  },
+  "organic-viral": {
+   "flag_rate": 0.25,
+   "flagged": 1,
+   "label": false,
+   "n": 4
+  }
+ },
+ "code_commit": "855711d",
+ "confusion": {
+  "fn": 8,
+  "fp": 2,
+  "tn": 30,
+  "tp": 1
+ },
+ "dataset": {
+  "hash": "sha256:ed213dc131353c5bf406cca2c9869889544a0c5b3b50c39413b45507f7c50442",
+  "n": 41,
+  "name": "popularity-v1",
+  "positives": 9,
+  "sources": [
+   "public-known"
+  ]
+ },
+ "description": "A4 热度真实性：star 时间线突增/集中度 + fork、watcher 比例（>= 2 个指示项才报警；不看账号）",
+ "detector": "star_authenticity",
+ "extra": {
+  "any_indicator": {
+   "confusion": {
+    "fn": 6,
+    "fp": 7,
+    "tn": 25,
+    "tp": 3
+   },
+   "metrics": {
+    "accuracy": 0.6829,
+    "f1": 0.3158,
+    "fpr": 0.2188,
+    "precision": 0.3,
+    "recall": 0.3333
+   },
+   "note": "放宽到 >= 1 个指示项（即 需关注 以上）时的混淆矩阵"
+  },
+  "by_split": {
+   "dev": {
+    "confusion": {
+     "fn": 5,
+     "fp": 0,
+     "tn": 16,
+     "tp": 0
+    },
+    "metrics": {
+     "accuracy": 0.7619,
+     "f1": null,
+     "fpr": 0.0,
+     "precision": null,
+     "recall": 0.0
+    },
+    "n": 21
+   },
+   "heldout": {
+    "confusion": {
+     "fn": 3,
+     "fp": 2,
+     "tn": 14,
+     "tp": 1
+    },
+    "metrics": {
+     "accuracy": 0.75,
+     "f1": 0.2857,
+     "fpr": 0.125,
+     "precision": 0.3333,
+     "recall": 0.25
+    },
+    "n": 20
+   }
+  },
+  "indicator_hit_rate": {
+   "R1": {
+    "negatives": "7/32",
+    "positives": "3/9"
+   },
+   "R2": {
+    "negatives": "1/32",
+    "positives": "1/9"
+   },
+   "R3": {
+    "negatives": "1/32",
+    "positives": "0/9"
+   },
+   "R4": {
+    "negatives": "0/32",
+    "positives": "0/9"
+   }
+  },
+  "md_lines": [
+   "\n## 按拆分（dev / heldout；阈值在采集前冻结，两个拆分都未用于调参）\n",
+   "| 拆分 | 例数 | TP | FP | TN | FN | precision | recall |\n|---|---|---|---|---|---|---|---|",
+   "| dev | 21 | 0 | 0 | 16 | 5 | None | 0.0 |",
+   "| heldout | 20 | 1 | 2 | 14 | 3 | 0.3333 | 0.25 |",
+   "\n放宽到 >= 1 个指示项：TP 3 FP 7 TN 25 FN 6（precision 0.3，recall 0.3333）",
+   "\n## 各指示项在正例/负例中的命中\n\n| 指示项 | 正例命中 | 负例命中 |\n|---|---|---|",
+   "| R1 | 3/9 | 7/32 |",
+   "| R2 | 1/9 | 1/32 |",
+   "| R3 | 0/9 | 1/32 |",
+   "| R4 | 0/9 | 0/32 |"
+  ]
+ },
+ "failures": [
+  {
+   "category": "boosted-suspected",
+   "flagged": false,
+   "id": "pop-005",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "organic-sampled",
+   "flagged": true,
+   "id": "pop-015",
+   "label": false,
+   "score": 2.0
+  },
+  {
+   "category": "boosted-suspected",
+   "flagged": false,
+   "id": "pop-022",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "boosted-suspected",
+   "flagged": false,
+   "id": "pop-032",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "boosted-documented",
+   "flagged": false,
+   "id": "pop-033",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "boosted-suspected",
+   "flagged": false,
+   "id": "pop-034",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "boosted-suspected",
+   "flagged": false,
+   "id": "pop-036",
+   "label": true,
+   "score": 0.0
+  },
+  {
+   "category": "organic-viral",
+   "flagged": true,
+   "id": "pop-038",
+   "label": false,
+   "score": 2.0
+  },
+  {
+   "category": "boosted-suspected",
+   "flagged": false,
+   "id": "pop-040",
+   "label": true,
+   "score": 1.0
+  },
+  {
+   "category": "boosted-suspected",
+   "flagged": false,
+   "id": "pop-041",
+   "label": true,
+   "score": 1.0
+  }
+ ],
+ "generated_at": "2026-12-13",
+ "metrics": {
+  "accuracy": 0.7561,
+  "f1": 0.1666,
+  "fpr": 0.0625,
+  "fpr_ci95": [
+   0.0173,
+   0.2015
+  ],
+  "precision": 0.3333,
+  "recall": 0.1111,
+  "recall_ci95": [
+   0.0199,
+   0.435
+  ]
+ },
+ "n_cases": 41,
+ "params": {
+  "fork_per_star_max": 0.02,
+  "min_stars_ratio": 1000,
+  "min_visible_days": 90,
+  "min_visible_stars": 500,
+  "spike_min_count": 20,
+  "spike_share_min": 0.25,
+  "spike_thr": 3.5,
+  "spike_window": 14,
+  "top7_share_min": 0.4,
+  "watch_per_star_max": 0.002
+ },
+ "params_hash": "sha256:c6d6e629ea0d3326"
+}

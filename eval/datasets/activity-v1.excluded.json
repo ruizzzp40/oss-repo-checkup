@@ -1,0 +1,8 @@
+{
+ "bower/bower": "预期停更，但 README 顶部无维护模式声明——证据不足，剔除",
+ "Polymer/polymer": "预期弃坑，但未归档且 README 顶部无弃用声明——证据不足，剔除",
+ "apache/mesos": "预期弃坑，但未归档且 README 顶部无弃用声明——证据不足，剔除",
+ "kubernetes-retired/kube-aws": "元数据不可用：无法读取仓库元数据（HTTP 401）",
+ "yui/yui3": "元数据不可用：无法读取仓库元数据（HTTP 401）",
+ "sass/node-sass": "元数据不可用：无法读取仓库元数据（HTTP 401）"
+}

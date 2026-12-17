@@ -1,0 +1,211 @@
+{
+ "by_category": {
+  "injected_burst": {
+   "flag_rate": 1.0,
+   "flagged": 100,
+   "label": true,
+   "n": 100
+  },
+  "organic_growth": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 100
+  },
+  "organic_steady": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 100
+  },
+  "organic_viral": {
+   "flag_rate": 1.0,
+   "flagged": 100,
+   "label": false,
+   "n": 100
+  }
+ },
+ "code_commit": "a749456",
+ "confusion": {
+  "fn": 0,
+  "fp": 100,
+  "tn": 200,
+  "tp": 100
+ },
+ "dataset": {
+  "hash": "sha256:eb25009d6326275e8afdd0c67706db57a06dbe82fb792c227a09910aceac748d",
+  "n": 400,
+  "name": "synthetic-spikes-v1",
+  "positives": 100,
+  "sources": [
+   "synthetic"
+  ]
+ },
+ "description": "A4.1 star 日增量突增（滚动中位数 + MAD 稳健 z）",
+ "detector": "star_spikes",
+ "failures": [
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0003",
+   "label": false,
+   "score": 124.0
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0007",
+   "label": false,
+   "score": 59.3
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0011",
+   "label": false,
+   "score": 72.7
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0015",
+   "label": false,
+   "score": 61.5
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0019",
+   "label": false,
+   "score": 120.8
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0023",
+   "label": false,
+   "score": 133.4
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0027",
+   "label": false,
+   "score": 29.3
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0031",
+   "label": false,
+   "score": 65.1
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0035",
+   "label": false,
+   "score": 122.3
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0039",
+   "label": false,
+   "score": 35.4
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0043",
+   "label": false,
+   "score": 196.2
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0047",
+   "label": false,
+   "score": 54.2
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0051",
+   "label": false,
+   "score": 91.1
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0055",
+   "label": false,
+   "score": 26.0
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0059",
+   "label": false,
+   "score": 102.6
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0063",
+   "label": false,
+   "score": 74.2
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0067",
+   "label": false,
+   "score": 132.4
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0071",
+   "label": false,
+   "score": 13.8
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0075",
+   "label": false,
+   "score": 128.3
+  },
+  {
+   "category": "organic_viral",
+   "flagged": true,
+   "id": "syn-0079",
+   "label": false,
+   "score": 27.0
+  }
+ ],
+ "generated_at": "2026-12-13",
+ "metrics": {
+  "accuracy": 0.75,
+  "f1": 0.6667,
+  "fpr": 0.3333,
+  "fpr_ci95": [
+   0.2824,
+   0.3885
+  ],
+  "precision": 0.5,
+  "recall": 1.0,
+  "recall_ci95": [
+   0.963,
+   1.0
+  ]
+ },
+ "n_cases": 400,
+ "params": {
+  "min_count": 20,
+  "thr": 3.5,
+  "window": 14
+ },
+ "params_hash": "sha256:ab744b630b242a16"
+}

@@ -1,0 +1,70 @@
+{
+ "by_category": {
+  "declared_deprecated": {
+   "flag_rate": 1.0,
+   "flagged": 3,
+   "label": true,
+   "n": 3
+  },
+  "declared_maintenance": {
+   "flag_rate": 1.0,
+   "flagged": 2,
+   "label": true,
+   "n": 2
+  },
+  "healthy": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 6
+  },
+  "inactive_no_notice": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  }
+ },
+ "code_commit": "ac3203c+dirty",
+ "confusion": {
+  "fn": 0,
+  "fp": 0,
+  "tn": 6,
+  "tp": 6
+ },
+ "dataset": {
+  "hash": "sha256:f88b3801b16657a0ae501c3e9c7e2268872b0df3e9ffc3ad30a81f0ea2cb842a",
+  "n": 12,
+  "name": "stall-synth-v2",
+  "positives": 6,
+  "sources": [
+   "synthetic"
+  ]
+ },
+ "description": "D4 v2：未归档项目的维护状态提示（维护者在 README 开头/简介里的弃用或维护模式声明，或最后提交距今 > stale_days）",
+ "detector": "stalled_not_archived",
+ "failures": [],
+ "generated_at": "2026-12-17",
+ "metrics": {
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "fpr": 0.0,
+  "fpr_ci95": [
+   0.0,
+   0.3903
+  ],
+  "precision": 1.0,
+  "recall": 1.0,
+  "recall_ci95": [
+   0.6097,
+   1.0
+  ]
+ },
+ "n_cases": 12,
+ "params": {
+  "notice_head_chars": 3000,
+  "notice_version": "p7-v3",
+  "stale_days": 365
+ },
+ "params_hash": "sha256:43aaeafd7a3243a7"
+}

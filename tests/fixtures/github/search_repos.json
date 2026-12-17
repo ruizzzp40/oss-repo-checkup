@@ -1,0 +1,69 @@
+{
+ "incomplete_results": false,
+ "items": [
+  {
+   "created_at": "2026-06-01T00:00:00Z",
+   "description": "Zeta library for parsing widgets quickly",
+   "fork": false,
+   "forks_count": 0,
+   "full_name": "pii-squatter/zeta-lib-pro",
+   "id": 1001,
+   "name": "zeta-lib-pro",
+   "owner": {
+    "avatar_url": "https://avatars.example.invalid/u/2001",
+    "email": "pii-squatter@example.invalid",
+    "html_url": "https://example.invalid/pii-squatter",
+    "id": 2001,
+    "login": "pii-squatter",
+    "node_id": "N2001",
+    "type": "User"
+   },
+   "pushed_at": "2026-06-01T00:00:00Z",
+   "size": 100,
+   "stargazers_count": 3
+  },
+  {
+   "created_at": "2026-07-01T00:00:00Z",
+   "description": "Zeta library for parsing widgets quickly",
+   "fork": false,
+   "forks_count": 0,
+   "full_name": "pii-copycat/zeta-lib",
+   "id": 1002,
+   "name": "zeta-lib",
+   "owner": {
+    "avatar_url": "https://avatars.example.invalid/u/2002",
+    "email": "pii-copycat@example.invalid",
+    "html_url": "https://example.invalid/pii-copycat",
+    "id": 2002,
+    "login": "pii-copycat",
+    "node_id": "N2002",
+    "type": "User"
+   },
+   "pushed_at": "2026-07-01T00:00:00Z",
+   "size": 100,
+   "stargazers_count": 4
+  },
+  {
+   "created_at": "2025-05-01T00:00:00Z",
+   "description": "something else entirely",
+   "fork": false,
+   "forks_count": 0,
+   "full_name": "pii-other/unrelated-thing",
+   "id": 1003,
+   "name": "unrelated-thing",
+   "owner": {
+    "avatar_url": "https://avatars.example.invalid/u/2003",
+    "email": "pii-other@example.invalid",
+    "html_url": "https://example.invalid/pii-other",
+    "id": 2003,
+    "login": "pii-other",
+    "node_id": "N2003",
+    "type": "User"
+   },
+   "pushed_at": "2025-05-01T00:00:00Z",
+   "size": 100,
+   "stargazers_count": 5
+  }
+ ],
+ "total_count": 3
+}

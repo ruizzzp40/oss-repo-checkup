@@ -1,0 +1,43 @@
+name: 异议与下架 / Dispute & takedown request
+description: 对本仓库中引用的项目名称、评估数据或示例提出异议或移除请求 / Object to or request removal of a reference, evaluation data or example
+labels: ["takedown"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这是公开 issue，请勿填写任何敏感或个人隐私细节。** 涉及个人隐私时，可只写「请维护者联系我」，或直接使用 GitHub 官方的
+        [私人信息移除政策](https://docs.github.com/en/site-policy/content-removal-policies/github-private-information-removal-policy) /
+        [DMCA 下架政策](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy)。
+        **This is a public issue — do not include sensitive or private details.** For privacy matters, just ask the maintainer to follow up, or use GitHub's official
+        Private Information Removal Policy / DMCA Takedown Policy linked above.
+  - type: input
+    id: location
+    attributes:
+      label: 涉及的文件路径或条目 / File path or entry
+      placeholder: "eval/records/... 或 docs/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: 请求类型 / Request
+      options:
+        - 移除 / Remove
+        - 匿名化 / Anonymise
+        - 更正 / Correct
+        - 涉及隐私，请维护者联系我 / Privacy-related — please follow up with me
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 理由（不含敏感信息）/ Reason (no sensitive details)
+    validations:
+      required: true
+  - type: checkboxes
+    id: ack
+    attributes:
+      label: 确认 / Acknowledgement
+      options:
+        - label: 我理解内容会从默认分支当前版本移除；已有 fork 与第三方镜像无法保证清除。/ I understand content is removed from the current version of the default branch; existing forks and third-party mirrors cannot be guaranteed to be cleared.
+          required: true

@@ -1,0 +1,54 @@
+{
+ "archived": false,
+ "created_at": "2025-01-07T00:00:00Z",
+ "default_branch": "main",
+ "description": "Zeta library for parsing widgets quickly",
+ "disabled": false,
+ "fork": false,
+ "forks_count": 6,
+ "full_name": "acme-labs/zeta-lib",
+ "has_issues": true,
+ "homepage": "https://zeta-lib.example.invalid",
+ "html_url": "https://example.invalid/acme-labs/zeta-lib",
+ "id": 424242,
+ "language": "Python",
+ "license": {
+  "key": "mit",
+  "name": "MIT License",
+  "spdx_id": "MIT"
+ },
+ "name": "zeta-lib",
+ "network_count": 6,
+ "node_id": "R424242",
+ "open_issues_count": 4,
+ "organization": {
+  "avatar_url": "https://avatars.example.invalid/u/777",
+  "email": "acme-labs@example.invalid",
+  "html_url": "https://example.invalid/acme-labs",
+  "id": 777,
+  "login": "acme-labs",
+  "node_id": "N777",
+  "type": "Organization"
+ },
+ "owner": {
+  "avatar_url": "https://avatars.example.invalid/u/777",
+  "email": "acme-labs@example.invalid",
+  "html_url": "https://example.invalid/acme-labs",
+  "id": 777,
+  "login": "acme-labs",
+  "node_id": "N777",
+  "type": "Organization"
+ },
+ "private": false,
+ "pushed_at": "2026-12-01T00:00:00Z",
+ "size": 2048,
+ "stargazers_count": 1213,
+ "subscribers_count": 9,
+ "temp_clone_token": null,
+ "topics": [
+  "widgets",
+  "parser"
+ ],
+ "updated_at": "2026-12-01T00:00:00Z",
+ "watchers_count": 1213
+}

@@ -1,0 +1,211 @@
+{
+ "by_category": {
+  "benign_base64_asset": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_ci": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_doc_curl_sh": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_dockerfile": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_env_token": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_minified": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_npm_build": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_plain": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_setup": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_test_fixture": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_vendor": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "benign_wallet_lib": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "bundled_chunk": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "commented_install": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "credential_exfil": {
+   "flag_rate": 0.75,
+   "flagged": 3,
+   "label": true,
+   "n": 4
+  },
+  "decode_exec": {
+   "flag_rate": 1.0,
+   "flagged": 4,
+   "label": true,
+   "n": 4
+  },
+  "dockerfile_unknown_host": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "download_exec_code": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "install_download_exec": {
+   "flag_rate": 1.0,
+   "flagged": 5,
+   "label": true,
+   "n": 5
+  },
+  "json_parse_pipe": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "lifecycle_runs_bundled_payload": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  },
+  "obfuscated": {
+   "flag_rate": 1.0,
+   "flagged": 2,
+   "label": true,
+   "n": 2
+  },
+  "official_installer_devcontainer": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "official_installer_dockerfile": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 1
+  },
+  "workflow_unknown_host": {
+   "flag_rate": 1.0,
+   "flagged": 1,
+   "label": true,
+   "n": 1
+  }
+ },
+ "code_commit": "3a13b0a+dirty",
+ "confusion": {
+  "fn": 1,
+  "fp": 0,
+  "tn": 17,
+  "tp": 18
+ },
+ "dataset": {
+  "hash": "sha256:49ace94336185f7f587c3baac796429d9ba4816493ff19c81215ad9178d69ed7",
+  "n": 36,
+  "name": "secpat-synth-v2",
+  "positives": 19,
+  "sources": [
+   "synthetic"
+  ]
+ },
+ "description": "C2 合成样本：高置信规则命中（label=应报警）",
+ "detector": "code_pattern_synth",
+ "failures": [
+  {
+   "category": "credential_exfil",
+   "flagged": false,
+   "id": "m16",
+   "label": true,
+   "score": 0.0
+  }
+ ],
+ "generated_at": "2026-12-17",
+ "metrics": {
+  "accuracy": 0.9722,
+  "f1": 0.973,
+  "fpr": 0.0,
+  "fpr_ci95": [
+   0.0,
+   0.1843
+  ],
+  "precision": 1.0,
+  "recall": 0.9474,
+  "recall_ci95": [
+   0.7536,
+   0.9906
+  ]
+ },
+ "n_cases": 36,
+ "params": {
+  "b64_min_len": 200,
+  "c2_high_min_rules": 1,
+  "entropy_min": 4.6,
+  "entropy_min_len": 40,
+  "long_line": 2000,
+  "max_file_bytes": 1000000,
+  "max_files": 6000,
+  "max_total_bytes": 80000000,
+  "obfuscator_min_hits": 20,
+  "rules_version": "p7-v2"
+ },
+ "params_hash": "sha256:61f44e35db4d2a9d"
+}

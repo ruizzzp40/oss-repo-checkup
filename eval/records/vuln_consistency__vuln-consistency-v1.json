@@ -1,0 +1,100 @@
+{
+ "by_category": {
+  "Go": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 10
+  },
+  "Maven": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 2
+  },
+  "crates.io": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 5
+  },
+  "npm": {
+   "flag_rate": 0.0451,
+   "flagged": 6,
+   "label": false,
+   "n": 133
+  }
+ },
+ "code_commit": "2ee6358",
+ "confusion": {
+  "fn": 0,
+  "fp": 0,
+  "tn": 132,
+  "tp": 6
+ },
+ "dataset": {
+  "hash": "sha256:ad22a6420c4af82d1c6fc2ca032b968fc460813fd0766b08864e2539d556b7e1",
+  "n": 150,
+  "name": "vuln-consistency-v1",
+  "positives": 6,
+  "sources": [
+   "public-known"
+  ]
+ },
+ "description": "C1 三源一致：以 OSV 是否有公告为参照，deps.dev 是否也有（另报 GHSA 集合一致率）",
+ "detector": "vuln_consistency",
+ "extra": {
+  "md_lines": [
+   "\n## 三源一致率（按 GHSA id 集合比较；OSV 的 id 与别名里取 GHSA-*）\n",
+   "| 对比 | 可比包版本数 | 是否有公告一致 | 至少一方非空的数量 | 其中 GHSA 集合完全相等 |\n|---|---|---|---|---|",
+   "| osv_vs_depsdev | 138 | 138/138 | 6 | 6/6 |",
+   "| osv_vs_ghsa_api | 150 | 149/150 | 7 | 5/7 |",
+   "| depsdev_vs_ghsa_api | 138 | 138/138 | 6 | 5/6 |"
+  ],
+  "pairs": {
+   "depsdev_vs_ghsa_api": {
+    "any_agree": 138,
+    "n": 138,
+    "n_nonempty": 6,
+    "set_equal": 5
+   },
+   "osv_vs_depsdev": {
+    "any_agree": 138,
+    "n": 138,
+    "n_nonempty": 6,
+    "set_equal": 6
+   },
+   "osv_vs_ghsa_api": {
+    "any_agree": 149,
+    "n": 150,
+    "n_nonempty": 7,
+    "set_equal": 5
+   }
+  }
+ },
+ "failures": [],
+ "generated_at": "2026-12-13",
+ "metrics": {
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "fpr": 0.0,
+  "fpr_ci95": [
+   0.0,
+   0.0283
+  ],
+  "precision": 1.0,
+  "recall": 1.0,
+  "recall_ci95": [
+   0.6097,
+   1.0
+  ]
+ },
+ "n_cases": 150,
+ "params": {
+  "batch_size": 1000,
+  "details_cap": 300,
+  "max_packages": 2000,
+  "ttl_s": 86400
+ },
+ "params_hash": "sha256:c7ec796dbd991496"
+}

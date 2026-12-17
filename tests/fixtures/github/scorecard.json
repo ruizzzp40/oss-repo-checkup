@@ -1,0 +1,19 @@
+{
+ "checks": [
+  {
+   "name": "Maintained",
+   "reason": "x",
+   "score": 10
+  },
+  {
+   "name": "Code-Review",
+   "reason": "y",
+   "score": 2
+  }
+ ],
+ "date": "2026-12-01",
+ "repo": {
+  "name": "github.com/acme-labs/zeta-lib"
+ },
+ "score": 6.1
+}

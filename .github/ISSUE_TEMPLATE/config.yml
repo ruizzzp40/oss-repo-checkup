@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞（私下报告）/ Security vulnerability (private)
+    url: https://github.com/ruizzzp40/oss-repo-checkup/security/advisories/new
+    about: 请勿公开提交本工具自身的安全漏洞，使用 GitHub 私有漏洞报告。/ Do not file security issues publicly; use GitHub Private Vulnerability Reporting.
+  - name: 涉及个人隐私的移除请求 / Private information removal (GitHub policy)
+    url: https://docs.github.com/en/site-policy/content-removal-policies/github-private-information-removal-policy
+    about: 涉及个人隐私的内容也可直接走 GitHub 官方的私人信息移除流程。/ You can also use GitHub's official Private Information Removal process.

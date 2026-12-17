@@ -1,0 +1,39 @@
+oss-repo-checkup
+Copyright 2026 kuma (GitHub @ruizzzp40)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Authorship note: this project was developed with the assistance of AI coding tools.
+All code, documentation and evaluation records were directed, reviewed and accepted by
+the copyright holder, who is responsible for their publication under the license above.
+No claim is made regarding copyright in purely machine-generated portions beyond what
+applicable law recognises.
+
+This product includes data derived from the SPDX License List
+(https://spdx.org/licenses/, version 3.29.0, via https://github.com/spdx/license-list-data),
+(c) the SPDX contributors / The Linux Foundation and its contributors.
+oss_repo_checkup/data/spdx_licenses.json keeps only the license identifiers and the
+isOsiApproved / isDeprecated flags; no license texts are included.
+"SPDX" is a trademark of The Linux Foundation; its use here is for identification only
+and implies no endorsement.
+
+At run time this product queries, on demand and only for the repository being checked,
+public services whose data carry their own terms and attribution requirements:
+  - GitHub REST and GraphQL APIs (GitHub Terms of Service)
+  - OSV.dev (each record keeps the license of its upstream source: mostly CC-BY-4.0,
+    some CC0-1.0 / CC-BY-SA-4.0, and some upstream sources publish records under
+    CC-BY-NC-ND-4.0; this product queries records on demand for the checked repository
+    only and does NOT bulk-download or redistribute OSV data)
+  - GitHub Advisory Database (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/),
+    (c) GitHub, Inc.
+  - deps.dev / Open Source Insights (generated data CC-BY-4.0,
+    https://creativecommons.org/licenses/by/4.0/; Google APIs Terms of Service)
+  - OpenSSF Scorecard REST API (data under CDLA-Permissive-2.0,
+    https://cdla.dev/permissive-2-0/)
+No database or bulk export from these services is bundled with or redistributed by this product.
+
+This project is not affiliated with, sponsored by or endorsed by GitHub, Google
+(deps.dev / OSV), the OpenSSF or PyPI.
+
+See THIRD_PARTY_NOTICES.md for the full list of third-party dependencies, tools and data
+sources, their licenses and attribution notes.

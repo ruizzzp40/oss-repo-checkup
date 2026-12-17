@@ -1,0 +1,2809 @@
+{
+ "activity": {
+  "clone": {
+   "filter": "tree:0",
+   "reason": null,
+   "seconds": 0.2,
+   "size_bytes": 12345,
+   "status": "ok"
+  },
+  "crosscheck": {
+   "total_commits": {
+    "api": 321,
+    "delta": -313,
+    "git": 8,
+    "within_tolerance": false
+   },
+   "weekly_52": {
+    "abs_diff_sum": 124,
+    "api_52w": 130,
+    "corr": 0.0779,
+    "delta": -122,
+    "git_52w": 8,
+    "lag_weeks": 1,
+    "time_field": "作者时间",
+    "weeks_exact_equal": 13,
+    "window": "上一个完整周为末位",
+    "within_tolerance": false
+   }
+  },
+  "generated_at": "2026-12-13T04:00:00Z",
+  "git": {
+   "active_weeks_52": 7,
+   "authors_12m": 2,
+   "authors_12m_also_in_prev": 0,
+   "authors_90d": 2,
+   "authors_all_time": 2,
+   "authors_prev_12m": 0,
+   "bus_factor": 1,
+   "commits_12m": 8,
+   "commits_52w_human": 8,
+   "last_human_commit_age_days": 2.0,
+   "n_bot": 0,
+   "n_commits_read": 8,
+   "n_human": 8,
+   "top1_share": 0.75,
+   "top3_share": 1.0,
+   "truncated": false,
+   "weekly_human_52": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    2,
+    0
+   ],
+   "window_complete": true
+  },
+  "inputs": {
+   "active_weeks_52": 7,
+   "age_days": 2.0,
+   "age_source": "git",
+   "archived": false,
+   "authors_12m": 2,
+   "authors_12m_also_in_prev": 0,
+   "authors_90d": 2,
+   "authors_all_time": 2,
+   "authors_prev_12m": 0,
+   "bus_factor": 1,
+   "commits_12m": 8,
+   "commits_52w": 8,
+   "contributors_api": 5,
+   "git_available": true,
+   "has_issues": true,
+   "owner_type": "Organization",
+   "release_latest_age_days": 42.2,
+   "release_median_interval_days": null,
+   "release_n": 1,
+   "resp_answered": 16,
+   "resp_median_days": 2.04,
+   "resp_n": 24,
+   "resp_unanswered": 0.333,
+   "top1_share": 0.75,
+   "top3_share": 1.0,
+   "truncated": false
+  },
+  "maintenance": {
+   "activity_level": "active",
+   "flag": false,
+   "notice": null,
+   "status": "active",
+   "version": "p7-v3"
+  },
+  "params": {
+   "abandoned_days": 730,
+   "authors90_full": 3,
+   "bus_full": 3,
+   "consistency_full_weeks": 26,
+   "min_weight_covered": 0.5,
+   "recency_full_days": 30,
+   "recency_zero_days": 730,
+   "release_full_days": 90,
+   "release_zero_days": 1095,
+   "resp_fast_days": 3,
+   "resp_min_n": 8,
+   "resp_slow_days": 60,
+   "slow_days": 120,
+   "stale_days": 365,
+   "w_breadth": 0.15,
+   "w_consistency": 0.2,
+   "w_recency": 0.3,
+   "w_release": 0.1,
+   "w_response": 0.25
+  },
+  "pulls": {
+   "median_ci95": null,
+   "median_days_to_merge": 1.0,
+   "merged_ratio": 0.5,
+   "n": 10
+  },
+  "release": {
+   "latest_age_days": 42.2,
+   "median_interval_days": null,
+   "n": 1,
+   "n_prerelease": 0
+  },
+  "response": {
+   "answered": 16,
+   "maint_share": 1.0,
+   "median_ci95": [
+    2.04,
+    2.04
+   ],
+   "median_days": 2.04,
+   "n": 24,
+   "sufficient": true,
+   "unanswered_ci95": [
+    0.1797,
+    0.5329
+   ],
+   "unanswered_ratio": 0.333
+  },
+  "result": {
+   "archived": false,
+   "covered_weight": 1.0,
+   "level": "active",
+   "not_scored": {},
+   "stale_flag": false,
+   "subscores": {
+    "breadth": 50.0,
+    "consistency": 26.9,
+    "recency": 100.0,
+    "release": 100.0,
+    "response": 80.0
+   },
+   "total": 72.9,
+   "weights": {
+    "breadth": 0.15,
+    "consistency": 0.2,
+    "recency": 0.3,
+    "release": 0.1,
+    "response": 0.25
+   }
+  }
+ },
+ "api": {
+  "authed": true,
+  "endpoints": {
+   "/repos/{o}/{r}": 1,
+   "/repos/{o}/{r}/commits": 1,
+   "/repos/{o}/{r}/contributors": 1,
+   "/repos/{o}/{r}/forks": 4,
+   "/repos/{o}/{r}/issues": 1,
+   "/repos/{o}/{r}/issues/{n}/comments": 16,
+   "/repos/{o}/{r}/pulls": 1,
+   "/repos/{o}/{r}/readme": 1,
+   "/repos/{o}/{r}/releases": 1,
+   "/repos/{o}/{r}/stargazers/count": 1,
+   "/repos/{o}/{r}/stargazers/history": 1,
+   "/repos/{o}/{r}/stats/participation": 1,
+   "/repositories/{id}/contents": 2,
+   "/repositories/{id}/readme": 2,
+   "/repositories/{id}/releases": 2,
+   "/search/issues": 3,
+   "/search/repositories": 3,
+   "/user/{id}": 6,
+   "外部:api.deps.dev": 2,
+   "外部:api.osv.dev": 2,
+   "外部:api.securityscorecards.dev": 1
+  },
+  "quota_anomalies": [],
+  "stats": {
+   "cache_hits": 6,
+   "core_calls": 42,
+   "errors": 0,
+   "external_calls": 5,
+   "not_modified_304": 0,
+   "rate_limit_waits": 0,
+   "search_calls": 6,
+   "secondary_limit_backoffs": 0
+  },
+  "token_source": "GITHUB_TOKEN",
+  "usage": {
+   "core_non304_requests": 42,
+   "core_unaccounted": 7,
+   "rate_limit_endpoint": {
+    "core": {
+     "delta": 35,
+     "same_window": true,
+     "used_end": 35,
+     "used_start": 0
+    },
+    "graphql": {
+     "delta": 35,
+     "same_window": true,
+     "used_end": 35,
+     "used_start": 0
+    },
+    "search": {
+     "delta": 6,
+     "same_window": true,
+     "used_end": 6,
+     "used_start": 0
+    }
+   }
+  }
+ },
+ "audience": "internal",
+ "baseline_fork_star_median": 0.2,
+ "baseline_repo": null,
+ "blocks": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "calibration_points": 6,
+ "card": {
+  "blocks": {
+   "A": {
+    "checked": 4,
+    "not_implemented": 0,
+    "skipped": false,
+    "state": "可疑信号",
+    "top_confidence": "中",
+    "unknown": 3
+   },
+   "B": {
+    "checked": 4,
+    "not_implemented": 0,
+    "skipped": false,
+    "state": "需关注",
+    "top_confidence": null,
+    "unknown": 0
+   },
+   "C": {
+    "checked": 4,
+    "not_implemented": 0,
+    "skipped": false,
+    "state": "需关注",
+    "top_confidence": null,
+    "unknown": 1
+   },
+   "D": {
+    "checked": 6,
+    "not_implemented": 0,
+    "skipped": false,
+    "state": "正常",
+    "top_confidence": null,
+    "unknown": 0
+   }
+  },
+  "items": [
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": null,
+    "id": "A1",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "未取得目标仓库源码文件（无法克隆/无可识别的源码文件）",
+    "state": "无法判断",
+    "title": "原创性：是否有更早的上游"
+   },
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": null,
+    "id": "A2",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "竞品发现方案未达发布门槛：v2 在全新目标集上召回@10 仅 18.5%（10/54，95% CI 10.4%–30.8%；发布门 60%；v1 为 5.5%），主要瓶颈是官方搜索的候选池覆盖不到公认竞品；暂不输出竞品清单以免误导（见 eval/records/p7-summary-report.md）",
+    "state": "无法判断",
+    "title": "相似与竞品项目"
+   },
+   {
+    "block": "A",
+    "confidence": "中",
+    "evidence": "2 个候选触发：名称相似度 1.0；README 5-gram Jaccard 1.0；创建时间晚于目标仓库；README 5-gram Jaccard 1.0；含可执行/压缩包 1 个 release 资产、1 个根目录文件；创建时间晚于目标仓库；fork 抽样 6 个（元数据分类，未比对提交内容）：活跃改版 0、休眠 6、可疑 0、无法判断 0；star 高于本仓库的 fork 0 个；名称近似的 fork 0 个",
+    "id": "A3",
+    "level": "E3",
+    "method": "search/repositories 名称/描述检索 → 名称相似度、README 5-gram Jaccard、release 资产与根目录可执行文件检查",
+    "planned": null,
+    "reason": null,
+    "state": "可疑信号",
+    "title": "仿冒/投毒候选与下游 fork"
+   },
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": "2025-03-18 实测 400/天（14 日中位 6.0，稳健 z=265.7）；覆盖 20 周，已追溯到创建当周；周合计 1,213，count 端点 1213（检测置信度 低；本项最高只标「需关注」，热度异常不能区分人为刷量与自然传播，需人工复核）",
+    "id": "A4.1",
+    "level": "E2",
+    "method": "/stargazers/history 周聚合给出的逐日精确计数（API 日界线，近似 UTC，无插值），滚动中位数 + MAD 稳健 z ≥ 3.5 且 ≥ 3 倍中位数",
+    "planned": null,
+    "reason": null,
+    "state": "需关注",
+    "title": "star 时间线与突增"
+   },
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": null,
+    "id": "A4.2",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "未请求（第三方仓库实测 403）：第三方仓库的 stargazer 账号列表在 2026-12-13 用 fine-grained PAT 实测对非协作者返回 HTTP 403（classic token/OAuth 未测），本工具不请求，也不做 stargazer 账号画像。热度曲线只用 /stargazers/history 曲线与 star/fork/watcher 计数（见 A4.4）。",
+    "state": "无法判断",
+    "title": "stargazer 账号画像"
+   },
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": "同页内注册时间（id 推算）相差 ≤1 天且 ≥5 个账号的簇覆盖 100.0% 的已推算事件；本仓库 0.0049；GitHub 高星前 100 仓库中位数 0.2（检测置信度 低；本项最高只标「需关注」，热度异常不能区分人为刷量与自然传播，需人工复核）",
+    "id": "A4.3",
+    "level": "E2",
+    "method": "按页对推算注册时间做滑动窗口聚类",
+    "planned": null,
+    "reason": null,
+    "state": "需关注",
+    "title": "fork 时间线与 forker 画像"
+   },
+   {
+    "block": "A",
+    "confidence": null,
+    "evidence": "突增日合计占可见 star 的 33%（1 个突增日；阈值 25%）；fork/star = 0.0050（每 202 个 star 不到 1 个 fork；阈值 0.02）。自然爆款也会触发这些指标；可见 140 天、1,213 个 star；星数 1,213（检测置信度 低；本项最高只标「需关注」，热度异常不能区分人为刷量与自然传播，需人工复核）",
+    "id": "A4.4",
+    "level": "E2",
+    "method": "逐日 star 序列的突增占比/7 日集中度 + fork、watcher 与 star 的比例；>= 2 个指示项才触发（阈值在采集评估数据前冻结）",
+    "planned": null,
+    "reason": null,
+    "state": "需关注",
+    "title": "热度曲线与比例（时间线 + 比例）"
+   },
+   {
+    "block": "B",
+    "confidence": null,
+    "evidence": "许可识别为 MIT（open）；与 API 字段一致",
+    "id": "B1",
+    "level": "E2",
+    "method": "读取许可文件全文做签名比对 + 包清单 license 字段 + 源文件头 SPDX 抽样（clone 的 HEAD，静态读取）",
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "它是什么，是否真开源"
+   },
+   {
+    "block": "B",
+    "confidence": null,
+    "evidence": "1 个 open-core 类目录（ee/enterprise 等），目录内另有许可文件；release 有 1 个二进制资产，且未附校验/签名/SBOM 类文件",
+    "id": "B1.2",
+    "level": "E3",
+    "method": "文件头魔数 + 目录名/许可文本规则 + README/描述关键词规则（启发式，可能有误报）",
+    "planned": null,
+    "reason": null,
+    "state": "需关注",
+    "title": "闭源/预编译二进制与 open-core"
+   },
+   {
+    "block": "B",
+    "confidence": null,
+    "evidence": "README/示例配置未发现需要注册账号、项目自家服务密钥或仅云端提供的措辞",
+    "id": "B1.3",
+    "level": "E3",
+    "method": "静态读取 README 与示例配置的关键词/环境变量规则",
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "登录/云服务依赖提示"
+   },
+   {
+    "block": "B",
+    "confidence": null,
+    "evidence": "抽取 8 项功能、3 条优点、1 条缺点；证据指针有效 12/12（只验证指针有效，不代表语义正确）",
+    "id": "B2",
+    "level": "E3",
+    "method": "README/清单/CLI 定义的规则抽取，不用 LLM；每条结论带文件行/计数/缺失/指标类证据指针",
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "功能清单与优缺点"
+   },
+   {
+    "block": "C",
+    "confidence": null,
+    "evidence": "OSV 对 1 个锁定包版本返回 1 条公告（严重度：MODERATE 1；仅影响开发依赖的 0 条；已有修复版本的 1 条；前几条 GHSA-0000-example）；只说明锁定版本落在公告的受影响范围内，未判断代码是否调用到有问题的功能；解析 1 个清单文件、1 个锁定包版本（其中开发依赖 0）；未发现需单独列出的未覆盖项（仍可能有清单里看不到的依赖）；漏洞库有滞后，未命中不等于没有漏洞",
+    "id": "C1",
+    "level": "E1",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "需关注",
+    "title": "依赖漏洞"
+   },
+   {
+    "block": "C",
+    "confidence": null,
+    "evidence": "未发现已知的高/中置信可疑模式（静态读取 12 个文本文件，安装/构建相关入口 1 个；最近 1 个 release 中可执行/压缩包类资产 0 个（按文件名）；有可执行/压缩包类资产，但仓库工作流文件名里未见构建/发布流程（可能使用其他 CI））；静态未发现不等于没有此类模式，加密/打包二进制与运行时下载的内容静态不可见",
+    "id": "C2",
+    "level": "E3",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "代码/安装脚本/release 资产中的已知风险写法"
+   },
+   {
+    "block": "C",
+    "confidence": null,
+    "evidence": "未发现已知遥测 SDK 或遥测类域名：已知遥测/分析 SDK 0 个（无）；遥测类域名 0 个；默认开关：未见开关迹象；文档中未见遥测说明。静态检查没看到，不代表运行时没有遥测行为：运行时拼接的地址、混淆域名、经依赖间接外传都可能看不到；SDK 名称匹配可能把普通词或集成对象算进来（评估中文档未声明遥测的 25 个全新仓库里 3 个出现此类证据（12.0%）；声明遥测的召回在全新样本上无法测量）",
+    "id": "C3",
+    "level": "E3",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "隐藏遥测与数据外传"
+   },
+   {
+    "block": "C",
+    "confidence": null,
+    "evidence": "未发现隐私声明文件或文档隐私段落；存储去向线索：未见已知存储去向线索；出现账号类字段名的文件 0 个、设备标识字段名的文件 0 个；未见自托管说明。只能看仓库/客户端代码，服务端处理不可见；隐私声明识别在全新样本上：命中 1/2（正例过少，不能下结论）、误报 0/27",
+    "id": "C4",
+    "level": "E3",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "隐私：数据存放与隐私声明"
+   },
+   {
+    "block": "C",
+    "confidence": null,
+    "evidence": null,
+    "id": "C5",
+    "level": "E4",
+    "method": null,
+    "planned": null,
+    "reason": "动态沙箱未启用，默认关闭（需显式 --sandbox；只在通过隔离预检的 bubblewrap 命名空间沙箱里运行）",
+    "state": "无法判断",
+    "title": "动态沙箱（隔离执行观察）"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": "最后一次人类提交距今 2.0 天（来源：git）；近 52 周 8 次提交（7 周有提交）；release 1 个，最近一个 42.2 天前；活动状态：活跃",
+    "id": "D1",
+    "level": "E1",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "提交与发布活跃度"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": "抽样 24 个 issue：无人类回复 33%（95% 区间 18%–53%）；首次回复时长中位 2.04 天（95% 区间 2.04–2.04 天）；回复者属协作者/成员占 100%。已关闭 PR 样本 10 个，合并占比 50%，合并耗时中位 1.0 天",
+    "id": "D2",
+    "level": "E2",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "issue/PR 响应时长"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": "近 12 个月 8 次非合并人类提交、2 位作者；bus factor=1（覆盖半数提交所需的最少作者数），首位作者占 75%、前三位占 100%；近 90 天活跃作者 2 位；前一年 0 位作者中 0 位仍在提交；仓库所有者类型 Organization（作者只做计数，不输出身份）",
+    "id": "D3",
+    "level": "E1",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "维护者集中度（bus factor）"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": "仅依据 GitHub 上的提交活动：活跃（最后一次人类提交 2.0 天前；阈值 120/365/730 天）。活动若发生在别处（其他平台、邮件列表、私有分支）或本仓库是镜像，则此判断不成立",
+    "id": "D4",
+    "level": "E1",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "停更/弃坑状态"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": "总分 72.9/100（已覆盖权重 1.0；分项：提交新鲜度 100.0，提交持续性 26.9，维护者广度 50.0，issue 响应 80.0，release 新鲜度 100.0）。公式与权重公开，见 README 与 metrics.json；与下一行 Scorecard 并列、不混算",
+    "id": "D5",
+    "level": "E2",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "健康评分（本工具公式）"
+   },
+   {
+    "block": "D",
+    "confidence": null,
+    "evidence": "总分 6.1（2026-12-01；来源 api.securityscorecards.dev；衡量安全实践，与活跃度评分并列、不混算）",
+    "id": "D6",
+    "level": "E1",
+    "method": null,
+    "planned": null,
+    "reason": null,
+    "state": "正常",
+    "title": "OpenSSF Scorecard（并列，不混算）"
+   }
+  ],
+  "skipped_blocks": []
+ },
+ "deps": {
+  "available": true,
+  "by_eco": {
+   "PyPI": 1
+  },
+  "details_missing": 0,
+  "failed_batches": 0,
+  "files": [
+   "requirements.txt"
+  ],
+  "n_dev": 0,
+  "n_files": 1,
+  "n_not_queried": 0,
+  "n_packages": 1,
+  "n_queried": 1,
+  "n_vulnerable_pkgs": 1,
+  "queried_at": "2026-12-13T04:00:00Z",
+  "source": "OSV.dev（/v1/querybatch + /v1/vulns/{id}）",
+  "summary": {
+   "by_severity": {
+    "MODERATE": 1
+   },
+   "dev_only": 0,
+   "n": 1,
+   "with_fix": 1
+  },
+  "truncated_pages": 0,
+  "unscannable": [],
+  "vulns": [
+   {
+    "aliases": [],
+    "fixed": [
+     "2.20.0"
+    ],
+    "has_cvss": false,
+    "id": "GHSA-0000-example",
+    "pkgs": [
+     {
+      "dev": null,
+      "eco": "PyPI",
+      "name": "requests",
+      "version": "2.19.0"
+     }
+    ],
+    "published": "",
+    "severity": "MODERATE",
+    "summary": "synthetic advisory",
+    "withdrawn": false
+   }
+  ]
+ },
+ "fork_accounts": {
+  "age_hist": [
+   1858.0,
+   1859.0,
+   1860.0,
+   1861.0,
+   1862.0,
+   1863.0,
+   1858.0,
+   1859.0,
+   1860.0,
+   1861.0,
+   1862.0,
+   1863.0
+  ],
+  "est_n": 12,
+  "est_share_age_lt_30d": 0.0,
+  "est_share_age_lt_7d": 0.0,
+  "examples_pseudonymized": [],
+  "median_age_days": 1860.5,
+  "n_missing_or_deleted": 0,
+  "n_profiles": 12,
+  "share_age_lt_30d": 0.0,
+  "share_age_lt_7d": 0.0,
+  "share_empty_profile": 0.0,
+  "share_new_and_zero": 0.0,
+  "share_zero_activity": 0.0
+ },
+ "fork_batch": {
+  "max_cluster_accounts_in_page": 6,
+  "n_est": 12,
+  "params": {
+   "day_window": 1.0,
+   "min_size": 5
+  },
+  "share_in_clusters": 1.0
+ },
+ "fork_classes": {
+  "classes": {
+   "休眠": 6
+  },
+  "more_starred": 0,
+  "n": 6,
+  "name_alike": 0
+ },
+ "fork_timeline": {
+  "accessible_pages": 1,
+  "accessible_star_events": 6,
+  "burst_pages": [],
+  "cum_points": [
+   [
+    "2025-02-01T00:00:00Z",
+    1.0
+   ],
+   [
+    "2025-02-01T00:00:00Z",
+    100.0
+   ],
+   [
+    "2025-02-02T00:00:00Z",
+    2.0
+   ],
+   [
+    "2025-02-02T00:00:00Z",
+    99.0
+   ],
+   [
+    "2025-02-03T00:00:00Z",
+    3.0
+   ],
+   [
+    "2025-02-03T00:00:00Z",
+    98.0
+   ],
+   [
+    "2025-02-04T00:00:00Z",
+    4.0
+   ],
+   [
+    "2025-02-04T00:00:00Z",
+    97.0
+   ],
+   [
+    "2025-02-05T00:00:00Z",
+    5.0
+   ],
+   [
+    "2025-02-05T00:00:00Z",
+    96.0
+   ],
+   [
+    "2025-02-06T00:00:00Z",
+    6.0
+   ],
+   [
+    "2025-02-06T00:00:00Z",
+    95.0
+   ]
+  ],
+  "daily_estimated": [
+   [
+    "2025-02-01",
+    -1.0
+   ],
+   [
+    "2025-02-02",
+    -1.0
+   ],
+   [
+    "2025-02-03",
+    -1.0
+   ],
+   [
+    "2025-02-04",
+    -1.0
+   ],
+   [
+    "2025-02-05",
+    -1.0
+   ],
+   [
+    "2025-02-06",
+    0.0
+   ]
+  ],
+  "first_star": "2025-02-01T00:00Z",
+  "full_list_accessible": true,
+  "last_sampled_star": "2025-02-06T00:00Z",
+  "lifetime_avg_per_day": 0.0,
+  "median_page_rate": 0.05,
+  "observed_days": 6,
+  "page_stats": [
+   {
+    "end": "2025-02-06T00:00Z",
+    "gap_cv": 0.0,
+    "n": 6,
+    "page": 1.0,
+    "same_second_ratio": 0.0,
+    "spike_window_sample": false,
+    "stars_per_hour": 0.05,
+    "start": "2025-02-01T00:00Z"
+   },
+   {
+    "end": "2025-02-06T00:00Z",
+    "gap_cv": 0.0,
+    "n": 6,
+    "page": 1.94,
+    "same_second_ratio": 0.0,
+    "spike_window_sample": false,
+    "stars_per_hour": 0.05,
+    "start": "2025-02-01T00:00Z"
+   }
+  ],
+  "pages_fetched": [
+   1.0,
+   1.94
+  ],
+  "rate_jumps": [],
+  "sampled_star_events": 12,
+  "segments": [
+   {
+    "events": 88,
+    "from": "2025-02-06T00:00Z",
+    "per_day": 2112.0,
+    "to": "2025-02-06T00:00Z"
+   }
+  ],
+  "spikes": [],
+  "total_pages": 1,
+  "total_stars": 6
+ },
+ "forks": {
+  "accessible_pages_oldest": 1,
+  "created": [
+   "2025-02-01T00:00:00Z",
+   "2025-02-02T00:00:00Z",
+   "2025-02-03T00:00:00Z",
+   "2025-02-04T00:00:00Z",
+   "2025-02-05T00:00:00Z",
+   "2025-02-06T00:00:00Z"
+  ],
+  "fork_star_ratio": 0.0049,
+  "never_pushed_ratio": 1.0,
+  "owner_types": {
+   "User": 6
+  },
+  "recent_forks_per_hour": 0.05,
+  "recent_window": [
+   "2025-02-01T00:00Z",
+   "2025-02-06T00:00Z"
+  ],
+  "sampled_forks": 6,
+  "total_forks": 6
+ },
+ "generated_at": "2026-12-13T04:00:00Z",
+ "health": {
+  "active_weeks_52": 39,
+  "archived": false,
+  "commits_count_default_branch": 321,
+  "commits_last_12w": 30,
+  "commits_last_4w": 10,
+  "commits_last_52w": 130,
+  "contributors_count": 5,
+  "contributors_status": 200,
+  "depsdev": {
+   "forksCount": 6,
+   "license": "MIT",
+   "openIssuesCount": 4,
+   "starsCount": 1213
+  },
+  "latest_release": "2026-11-01",
+  "latest_release_tag": "v1.0.0",
+  "license": "MIT",
+  "open_issues_count_meta": 4,
+  "pushed_at": "2026-12-01T00:00:00Z",
+  "recent_closed_prs_merged_ratio": 0.5,
+  "recent_closed_prs_n": 10,
+  "recent_issues_by_maintainer_assoc": {
+   "NONE": 27
+  },
+  "recent_issues_closed_ratio": 0.667,
+  "recent_issues_median_days_to_close": 0.5,
+  "recent_issues_n": 27,
+  "recent_issues_window": [
+   "2026-11-01",
+   "2026-11-01"
+  ],
+  "recent_issues_with_comments_ratio": 0.444,
+  "recent_merged_median_days": 1.0,
+  "releases_seen": 1,
+  "scorecard_checks": [
+   [
+    "Maintained",
+    10
+   ],
+   [
+    "Code-Review",
+    2
+   ]
+  ],
+  "scorecard_date": "2026-12-01",
+  "scorecard_score": 6.1,
+  "search_open_issues": 4,
+  "search_open_prs": 4,
+  "subscribers_count": 9
+ },
+ "impersonation": {
+  "n_checked": 2,
+  "n_search_matches": 2,
+  "rows": [
+   {
+    "alike_class": "无法判断",
+    "alike_indicators": [],
+    "alike_kind": null,
+    "checked": true,
+    "created_at": "2026-07-01",
+    "desc_sim": 1.0,
+    "evidence": [
+     "名称相似度 1.0",
+     "README 5-gram Jaccard 1.0",
+     "创建时间晚于目标仓库"
+    ],
+    "exe_ext_seen": [],
+    "exe_release_assets": 0,
+    "exe_root_files": 0,
+    "name": "alpha-kit",
+    "name_sim": 1.0,
+    "owner_pid": "owner_0f7c66",
+    "owner_type": "User",
+    "readme_jaccard": 1.0,
+    "readme_mentions_target": false,
+    "repo_id": 1002,
+    "signal_conf": "低",
+    "stars": 4
+   },
+   {
+    "alike_class": "无法判断",
+    "alike_indicators": [],
+    "alike_kind": null,
+    "checked": true,
+    "created_at": "2026-06-01",
+    "desc_sim": 1.0,
+    "evidence": [
+     "README 5-gram Jaccard 1.0",
+     "含可执行/压缩包 1 个 release 资产、1 个根目录文件",
+     "创建时间晚于目标仓库"
+    ],
+    "exe_ext_seen": [
+     "exe"
+    ],
+    "exe_release_assets": 1,
+    "exe_root_files": 1,
+    "name": "alpha-kit-pro",
+    "name_sim": 0.842,
+    "owner_pid": "owner_7e41a2",
+    "owner_type": "User",
+    "readme_jaccard": 1.0,
+    "readme_mentions_target": false,
+    "repo_id": 1001,
+    "signal_conf": "中",
+    "stars": 3
+   }
+  ]
+ },
+ "meta": {
+  "archived": false,
+  "created_at": "2025-01-07T00:00:00Z",
+  "default_branch": "main",
+  "description": "Zeta library for parsing widgets quickly",
+  "disabled": false,
+  "fork": false,
+  "forks_count": 6,
+  "full_name": "example-org/alpha-kit",
+  "has_issues": true,
+  "homepage": "https://alpha-kit.example.invalid",
+  "id": 424242,
+  "language": "Python",
+  "license": "MIT",
+  "name": "alpha-kit",
+  "open_issues_count": 4,
+  "owner_type": "Organization",
+  "parent": null,
+  "pushed_at": "2026-12-01T00:00:00Z",
+  "size": 2048,
+  "stargazers_count": 1213,
+  "subscribers_count": 9,
+  "topics": [
+   "widgets",
+   "parser"
+  ],
+  "updated_at": "2026-12-01T00:00:00Z"
+ },
+ "notes": [],
+ "originality": {
+  "available": false,
+  "cands_considered": 2,
+  "cands_older": 0,
+  "history": {
+   "first_commit_days_before_created": -610.2,
+   "imported": false,
+   "mass_same_ts": false,
+   "n_commits": 8,
+   "same_ts_share": 0.125,
+   "squashed": false
+  },
+  "history_flags": [],
+  "n_unavailable": 0,
+  "parent": null,
+  "reason": "未取得目标仓库源码文件（无法克隆/无可识别的源码文件）",
+  "rows": [],
+  "target_files": 0
+ },
+ "partial": false,
+ "partial_reasons": [],
+ "plan": {
+  "candidate_tree": true,
+  "candidates": 8,
+  "fork_newest_pages": 3,
+  "fork_spread_pages": 20,
+  "fork_users": 60,
+  "history_pages": 40,
+  "spike_pages": 3,
+  "spike_users": 100,
+  "star_pages": 30,
+  "star_users": 200
+ },
+ "plan_name": "standard",
+ "popularity": {
+  "confidence": "低",
+  "features": {
+   "fork_per_star": 0.00495,
+   "n_spike_days": 1,
+   "spike_share": 0.3298,
+   "stars": 1213,
+   "top7_share": 0.3578,
+   "truncated": false,
+   "visible_days": 140,
+   "visible_stars": 1213,
+   "watch_per_star": 0.00742
+  },
+  "indicators": [
+   {
+    "id": "R1",
+    "text": "突增日合计占可见 star 的 33%（1 个突增日；阈值 25%）"
+   },
+   {
+    "id": "R3",
+    "text": "fork/star = 0.0050（每 202 个 star 不到 1 个 fork；阈值 0.02）"
+   }
+  ],
+  "n_indicators": 2,
+  "state": "suspicious"
+ },
+ "profile": {
+  "api_license": {
+   "name": null,
+   "spdx_id": "MIT"
+  },
+  "available": true,
+  "binaries": {
+   "by_kind": {},
+   "bytes_exec_nonbenign": 0,
+   "examples": [],
+   "head_candidates": 0,
+   "heads_truncated": false,
+   "n_archives": 0,
+   "n_exec": 0,
+   "n_exec_benign": 0,
+   "n_exec_nonbenign": 0,
+   "n_files": 0,
+   "tree_bytes": 0,
+   "unread_heads": 0
+  },
+  "claims": {
+   "features": [
+    {
+     "basis": "README 声称，未核对实现",
+     "evidence": [
+      {
+       "l1": 13,
+       "l2": 13,
+       "path": "README.md",
+       "quote": "Set FOO_API_KEY to your key.",
+       "t": "line"
+      }
+     ],
+     "id": "F-tagline",
+     "kind": "feature",
+     "text": "项目自述（README 首段）：Set FOO_API_KEY to your key."
+    },
+    {
+     "basis": "README 声称，未核对实现",
+     "evidence": [
+      {
+       "l1": 6,
+       "l2": 6,
+       "path": "README.md",
+       "quote": "Fast parsing of things",
+       "t": "line"
+      }
+     ],
+     "id": "F-1",
+     "kind": "feature",
+     "text": "Fast parsing of things"
+    },
+    {
+     "basis": "README 声称，未核对实现",
+     "evidence": [
+      {
+       "l1": 7,
+       "l2": 7,
+       "path": "README.md",
+       "quote": "Plugin system",
+       "t": "line"
+      }
+     ],
+     "id": "F-2",
+     "kind": "feature",
+     "text": "Plugin system"
+    },
+    {
+     "basis": "清单/源码静态读取",
+     "evidence": [
+      {
+       "l1": 2,
+       "l2": 2,
+       "path": "pyproject.toml",
+       "quote": "name=\"foo\"",
+       "t": "line"
+      }
+     ],
+     "id": "C-foo",
+     "kind": "feature",
+     "text": "命令行入口/子命令：foo（console_script）"
+    },
+    {
+     "basis": "扩展名统计",
+     "evidence": [
+      {
+       "key": "profile.tree.lang_files",
+       "t": "metric",
+       "value": {
+        "Python": 8
+       }
+      }
+     ],
+     "id": "F-lang",
+     "kind": "feature",
+     "text": "源码主要语言（按文件数）：Python×8"
+    },
+    {
+     "basis": "清单统计",
+     "evidence": [
+      {
+       "path": "pyproject.toml",
+       "t": "file"
+      },
+      {
+       "key": "profile.deps_by_path.pyproject.toml",
+       "t": "metric",
+       "value": 1
+      }
+     ],
+     "id": "F-deps-pyproject.toml",
+     "kind": "feature",
+     "text": "根清单 pyproject.toml 声明运行时依赖 1 个"
+    },
+    {
+     "basis": "清单统计",
+     "evidence": [
+      {
+       "path": "requirements.txt",
+       "t": "file"
+      },
+      {
+       "key": "profile.deps_by_path.requirements.txt",
+       "t": "metric",
+       "value": 1
+      }
+     ],
+     "id": "F-deps-requirements.txt",
+     "kind": "feature",
+     "text": "根清单 requirements.txt 声明运行时依赖 1 个"
+    },
+    {
+     "basis": "GitHub API",
+     "evidence": [
+      {
+       "key": "meta.topics",
+       "t": "metric",
+       "value": [
+        "widgets",
+        "parser"
+       ]
+      }
+     ],
+     "id": "F-topics",
+     "kind": "feature",
+     "text": "仓库主题标签：widgets、parser"
+    }
+   ],
+   "strengths": [
+    {
+     "basis": "文件存在",
+     "evidence": [
+      {
+       "examples": [
+        ".github/workflows/ci.yml"
+       ],
+       "n": 1,
+       "patterns": [
+        "^(\\.github/workflows/[^/]+\\.ya?ml|\\.gitlab-ci\\.yml|\\.circleci/config\\.yml|azure-pipelines\\.yml|Jenkinsfile|\\.travis\\.yml|\\.drone\\.yml|appveyor\\.yml|bitbucket-pipelines\\.yml|\\.buildkite/[^/]+\\.ya?ml)$"
+       ],
+       "t": "count"
+      }
+     ],
+     "id": "S-ci",
+     "kind": "strength",
+     "text": "配置了持续集成（1 个 CI 配置文件）"
+    },
+    {
+     "basis": "文本特征匹配",
+     "evidence": [
+      {
+       "path": "LICENSE",
+       "t": "file"
+      },
+      {
+       "key": "profile.license.state",
+       "t": "metric",
+       "value": "open"
+      }
+     ],
+     "id": "S-license",
+     "kind": "strength",
+     "text": "根目录有许可证文件，识别为开放许可：MIT"
+    },
+    {
+     "basis": "块 D 指标",
+     "evidence": [
+      {
+       "key": "activity.inputs.age_days",
+       "t": "metric",
+       "value": 2.0
+      },
+      {
+       "key": "activity.result.level",
+       "t": "metric",
+       "value": "active"
+      }
+     ],
+     "id": "S-active",
+     "kind": "strength",
+     "text": "近期仍有人类提交（最后一次 2.0 天前）"
+    }
+   ],
+   "undetermined": [],
+   "weaknesses": [
+    {
+     "basis": "按文件名与长度判断",
+     "evidence": [
+      {
+       "patterns": [
+        "(?i)((^|/)(docs?|documentation|doc-site|website/docs)/[^/]+\\.(?:md|mdx|rst|adoc|txt|ipynb))|((^|/)(mkdocs\\.ya?ml|docusaurus\\.config\\.[a-z]+|\\.readthedocs\\.ya?ml|conf\\.py))$"
+       ],
+       "t": "absent"
+      },
+      {
+       "key": "profile.readme.chars",
+       "t": "metric",
+       "value": 133
+      }
+     ],
+     "id": "W-docs",
+     "kind": "weakness",
+     "text": "没有独立文档目录，且 README 很短（133 字符 < 600）"
+    }
+   ]
+  },
+  "classification": {
+   "class": "open_core_cloud",
+   "reasons": [
+    "存在 open-core 目录 ee（目录内有独立许可文件）"
+   ]
+  },
+  "cli": [
+   {
+    "kind": "console_script",
+    "line": 2,
+    "name": "foo",
+    "path": "pyproject.toml",
+    "quote": "name=\"foo\""
+   }
+  ],
+  "clone": {
+   "depth": 1,
+   "seconds": 0.1,
+   "size_bytes": 1000,
+   "status": "ok"
+  },
+  "closed_hint": {
+   "few_source": false,
+   "hits": []
+  },
+  "cloud": {
+   "hits": [],
+   "selfhost": []
+  },
+  "deps": [
+   {
+    "count": 1,
+    "dev": null,
+    "monorepo": false,
+    "path": "pyproject.toml"
+   },
+   {
+    "count": 1,
+    "dev": null,
+    "monorepo": false,
+    "path": "requirements.txt"
+   }
+  ],
+  "deps_by_path": {
+   "pyproject.toml": 1,
+   "requirements.txt": 1
+  },
+  "license": {
+   "api_agrees": true,
+   "files": [
+    "LICENSE"
+   ],
+   "files_detail": [
+    {
+     "custom": false,
+     "depth": 0,
+     "ids": [
+      [
+       "MIT",
+       "full"
+      ]
+     ],
+     "path": "LICENSE",
+     "proprietary": false
+    },
+    {
+     "custom": false,
+     "depth": 1,
+     "ids": [],
+     "path": "ee/LICENSE",
+     "proprietary": true
+    }
+   ],
+   "headers": {
+    "ids": {},
+    "sampled": 8,
+    "with_spdx": 0
+   },
+   "kinds": {
+    "MIT": "open"
+   },
+   "manifests": [
+    {
+     "ids": [
+      "MIT"
+     ],
+     "kind": "pyproject",
+     "path": "pyproject.toml",
+     "raw": [
+      "MIT"
+     ],
+     "references_file": false
+    }
+   ],
+   "primary_ids": [
+    "MIT"
+   ],
+   "signals": [],
+   "spdx_list_version": "3.29.0",
+   "state": "open"
+  },
+  "open_core": {
+   "dirs": [
+    {
+     "dir": "ee",
+     "n_files": 7
+    }
+   ],
+   "license_in_dir": [
+    "ee/LICENSE"
+   ],
+   "root_mentions": false
+  },
+  "params": {
+   "closed_bin_min_files": 3,
+   "cloud_vendor_key_min": 1,
+   "header_read_bytes": 4096,
+   "header_sample_files": 300,
+   "license_read_bytes": 120000,
+   "magic_read_bytes": 1024,
+   "max_cli_files": 12,
+   "max_heads": 20000,
+   "max_manifests": 25,
+   "max_text_bytes": 1000000,
+   "opencore_max_depth": 4,
+   "opencore_min_files": 5
+  },
+  "readme": {
+   "chars": 133,
+   "code_fences": 0,
+   "feature_heading": {
+    "l": 5,
+    "quote": "Features",
+    "text": "Features"
+   },
+   "has_install": true,
+   "n_features": 2,
+   "n_headings": 3,
+   "path": "README.md",
+   "tagline": {
+    "l": 13,
+    "quote": "Set FOO_API_KEY to your key.",
+    "text": "Set FOO_API_KEY to your key."
+   },
+   "title": "Foo"
+  },
+  "release_assets": {
+   "examples": [
+    "alpha-kit-1.0.0.tar.gz"
+   ],
+   "ext_seen": [
+    ".0.0.tar.gz"
+   ],
+   "has_ci_config": true,
+   "n_assets": 1,
+   "n_binary_assets": 1,
+   "n_integrity_assets": 0,
+   "n_releases": 1
+  },
+  "tree": {
+   "lang_files": {
+    "Python": 8
+   },
+   "n_files": 14,
+   "n_source_files": 8
+  },
+  "usage": {
+   "blobs_read": 9,
+   "bytes_read": 1441
+  },
+  "verification": {
+   "n": 12,
+   "supported": 12,
+   "unsupported": []
+  }
+ },
+ "repo": "example-org/alpha-kit",
+ "sandbox": {
+  "actions": [],
+  "categories": [],
+  "dns_attempts": [],
+  "enabled": false,
+  "env_enumerated": false,
+  "env_probe_attempts": [],
+  "evidence": [],
+  "exec_attempts": [],
+  "executed": false,
+  "exit_code": null,
+  "integrity": [],
+  "isolation": {},
+  "notes": [
+   "未启用，默认关闭（需显式 --sandbox 才会在隔离环境里运行目标代码）"
+  ],
+  "outbound_attempts": [],
+  "rules_version": "p6-v2",
+  "runtime": [],
+  "seconds": 0.0,
+  "sensitive_fs_attempts": [],
+  "signal_level": "无法判断",
+  "supported": null,
+  "timed_out": false
+ },
+ "security": {
+  "available": true,
+  "c2": {
+   "by_confidence": {},
+   "findings": [],
+   "high": [],
+   "high_rules": [],
+   "install_hooks": [
+    {
+     "hook": "install_context",
+     "kind": "file",
+     "path": ".github/workflows/ci.yml"
+    }
+   ],
+   "medium_rules": [],
+   "n_findings": 0,
+   "n_high": 0,
+   "n_install_hooks": 1,
+   "n_medium": 0,
+   "release_assets": {
+    "available": true,
+    "build_workflows": 0,
+    "findings": [
+     {
+      "confidence": "低",
+      "note": "有可执行/压缩包类资产，但仓库工作流文件名里未见构建/发布流程（可能使用其他 CI）",
+      "rule": "asset_without_build_workflow"
+     }
+    ],
+    "n_assets": 1,
+    "n_exec_like": 1,
+    "n_releases": 1,
+    "n_signature_or_checksum": 0,
+    "note": "只依据 API 返回的资产名称与大小；未下载资产，因此没有计算哈希或核对魔数（也不向任何第三方上传）"
+   }
+  },
+  "c3": {
+   "code_evidence": false,
+   "default_switch": "未见开关迹象",
+   "doc_claim": "none",
+   "doc_declares": [],
+   "doc_denies": [],
+   "doc_mentions_disable": [],
+   "domains": [],
+   "domains_by_category": {},
+   "ip_urls": [],
+   "mismatch": null,
+   "n_domains": 0,
+   "n_ip_urls": 0,
+   "n_opt_in": 0,
+   "n_opt_out": 0,
+   "n_sdks": 0,
+   "opt_in": [],
+   "opt_out": [],
+   "payload_fields": {},
+   "sdk_list_version": "p7-v2",
+   "sdks": [],
+   "telemetry_domains": []
+  },
+  "c4": {
+   "account_field_paths": [],
+   "device_id_paths": [],
+   "has_privacy_statement": false,
+   "n_account_field_files": 0,
+   "n_device_id_files": 0,
+   "n_privacy_files": 0,
+   "n_privacy_sections": 0,
+   "note": "只能看客户端/仓库代码；服务端如何处理数据不可见。隐私文件的最近更新时间需要提交历史，浅克隆（depth=1）无法给出。",
+   "privacy_files": [],
+   "privacy_sections": [],
+   "self_host_mentioned": false,
+   "storage": {}
+  },
+  "n_files_scanned": 12,
+  "params": {
+   "b64_min_len": 200,
+   "c2_high_min_rules": 1,
+   "entropy_min": 4.6,
+   "entropy_min_len": 40,
+   "long_line": 2000,
+   "max_file_bytes": 1000000,
+   "max_files": 6000,
+   "max_total_bytes": 80000000,
+   "obfuscator_min_hits": 20,
+   "rules_version": "p7-v2"
+  },
+  "rules_version": "p7-v2",
+  "usage": {
+   "binary_skipped": 0,
+   "bytes": 323,
+   "candidates": 12,
+   "not_text_candidates": 2,
+   "read": 12,
+   "skipped_over_limit": 0
+  }
+ },
+ "signals": [
+  {
+   "caveat": "该端点只给聚合计数，看不到是谁点的星；病毒式传播、上热榜同样会产生突增",
+   "conf": "低",
+   "evidence": "2025-03-18 实测 400/天（14 日中位 6.0，稳健 z=265.7）",
+   "method": "/stargazers/history 周聚合给出的逐日精确计数（API 日界线，近似 UTC，无插值），滚动中位数 + MAD 稳健 z ≥ 3.5 且 ≥ 3 倍中位数",
+   "title": "star 日增量突增"
+  },
+  {
+   "caveat": "热门仓库会吸引大量新注册用户，单凭此项不足以判断",
+   "conf": "低",
+   "evidence": "同页内注册时间（id 推算）相差 ≤1 天且 ≥5 个账号的簇覆盖 100.0% 的已推算事件",
+   "method": "按页对推算注册时间做滑动窗口聚类",
+   "title": "fork 账号批量注册簇"
+  },
+  {
+   "caveat": "教程/模板类仓库 fork 比天然偏高；StarScout 指出部分商家同时售卖 fork",
+   "conf": "低",
+   "evidence": "本仓库 0.0049；GitHub 高星前 100 仓库中位数 0.2",
+   "method": "search/repositories stars:>10000 按 star 排序前 100 个仓库的 fork/star 中位数",
+   "title": "fork/star 比偏离基线"
+  },
+  {
+   "caveat": "相似 README 也可能是合法镜像/个人备份/翻译；可执行文件需另行沙箱/杀毒复核",
+   "conf": "低",
+   "evidence": "名称相似度 1.0；README 5-gram Jaccard 1.0；创建时间晚于目标仓库",
+   "method": "search/repositories 名称/描述检索 → 名称相似度、README 5-gram Jaccard、release 资产与根目录可执行文件检查",
+   "title": "疑似仿冒/投毒候选：repo_id 1002（owner\\_0f7c66/alpha-kit）"
+  },
+  {
+   "caveat": "相似 README 也可能是合法镜像/个人备份/翻译；可执行文件需另行沙箱/杀毒复核",
+   "conf": "中",
+   "evidence": "README 5-gram Jaccard 1.0；含可执行/压缩包 1 个 release 资产、1 个根目录文件；创建时间晚于目标仓库",
+   "method": "search/repositories 名称/描述检索 → 名称相似度、README 5-gram Jaccard、release 资产与根目录可执行文件检查",
+   "title": "疑似仿冒/投毒候选：repo_id 1001（owner\\_7e41a2/alpha-kit-pro）"
+  }
+ ],
+ "star_access": {
+  "message": null,
+  "requested": false,
+  "state": "policy_blocked",
+  "status": 403
+ },
+ "star_accounts": {
+  "n_profiles": 0,
+  "n_requested": 0,
+  "reason": "policy_blocked"
+ },
+ "star_history": {
+  "available": true,
+  "count_endpoint": 1213,
+  "created_day": "2025-01-07",
+  "cum_points": [
+   [
+    "2025-01-05T00:00:00",
+    5
+   ],
+   [
+    "2025-01-06T00:00:00",
+    11
+   ],
+   [
+    "2025-01-07T00:00:00",
+    18
+   ],
+   [
+    "2025-01-08T00:00:00",
+    23
+   ],
+   [
+    "2025-01-09T00:00:00",
+    29
+   ],
+   [
+    "2025-01-10T00:00:00",
+    36
+   ],
+   [
+    "2025-01-11T00:00:00",
+    41
+   ],
+   [
+    "2025-01-12T00:00:00",
+    46
+   ],
+   [
+    "2025-01-13T00:00:00",
+    52
+   ],
+   [
+    "2025-01-14T00:00:00",
+    59
+   ],
+   [
+    "2025-01-15T00:00:00",
+    64
+   ],
+   [
+    "2025-01-16T00:00:00",
+    70
+   ],
+   [
+    "2025-01-17T00:00:00",
+    77
+   ],
+   [
+    "2025-01-18T00:00:00",
+    82
+   ],
+   [
+    "2025-01-19T00:00:00",
+    87
+   ],
+   [
+    "2025-01-20T00:00:00",
+    93
+   ],
+   [
+    "2025-01-21T00:00:00",
+    100
+   ],
+   [
+    "2025-01-22T00:00:00",
+    105
+   ],
+   [
+    "2025-01-23T00:00:00",
+    111
+   ],
+   [
+    "2025-01-24T00:00:00",
+    118
+   ],
+   [
+    "2025-01-25T00:00:00",
+    123
+   ],
+   [
+    "2025-01-26T00:00:00",
+    128
+   ],
+   [
+    "2025-01-27T00:00:00",
+    134
+   ],
+   [
+    "2025-01-28T00:00:00",
+    141
+   ],
+   [
+    "2025-01-29T00:00:00",
+    146
+   ],
+   [
+    "2025-01-30T00:00:00",
+    152
+   ],
+   [
+    "2025-01-31T00:00:00",
+    159
+   ],
+   [
+    "2025-02-01T00:00:00",
+    164
+   ],
+   [
+    "2025-02-02T00:00:00",
+    169
+   ],
+   [
+    "2025-02-03T00:00:00",
+    175
+   ],
+   [
+    "2025-02-04T00:00:00",
+    182
+   ],
+   [
+    "2025-02-05T00:00:00",
+    187
+   ],
+   [
+    "2025-02-06T00:00:00",
+    193
+   ],
+   [
+    "2025-02-07T00:00:00",
+    200
+   ],
+   [
+    "2025-02-08T00:00:00",
+    205
+   ],
+   [
+    "2025-02-09T00:00:00",
+    210
+   ],
+   [
+    "2025-02-10T00:00:00",
+    216
+   ],
+   [
+    "2025-02-11T00:00:00",
+    223
+   ],
+   [
+    "2025-02-12T00:00:00",
+    228
+   ],
+   [
+    "2025-02-13T00:00:00",
+    234
+   ],
+   [
+    "2025-02-14T00:00:00",
+    241
+   ],
+   [
+    "2025-02-15T00:00:00",
+    246
+   ],
+   [
+    "2025-02-16T00:00:00",
+    251
+   ],
+   [
+    "2025-02-17T00:00:00",
+    257
+   ],
+   [
+    "2025-02-18T00:00:00",
+    264
+   ],
+   [
+    "2025-02-19T00:00:00",
+    269
+   ],
+   [
+    "2025-02-20T00:00:00",
+    275
+   ],
+   [
+    "2025-02-21T00:00:00",
+    282
+   ],
+   [
+    "2025-02-22T00:00:00",
+    287
+   ],
+   [
+    "2025-02-23T00:00:00",
+    292
+   ],
+   [
+    "2025-02-24T00:00:00",
+    298
+   ],
+   [
+    "2025-02-25T00:00:00",
+    305
+   ],
+   [
+    "2025-02-26T00:00:00",
+    310
+   ],
+   [
+    "2025-02-27T00:00:00",
+    316
+   ],
+   [
+    "2025-02-28T00:00:00",
+    323
+   ],
+   [
+    "2025-03-01T00:00:00",
+    328
+   ],
+   [
+    "2025-03-02T00:00:00",
+    333
+   ],
+   [
+    "2025-03-03T00:00:00",
+    339
+   ],
+   [
+    "2025-03-04T00:00:00",
+    346
+   ],
+   [
+    "2025-03-05T00:00:00",
+    351
+   ],
+   [
+    "2025-03-06T00:00:00",
+    357
+   ],
+   [
+    "2025-03-07T00:00:00",
+    364
+   ],
+   [
+    "2025-03-08T00:00:00",
+    369
+   ],
+   [
+    "2025-03-09T00:00:00",
+    374
+   ],
+   [
+    "2025-03-10T00:00:00",
+    380
+   ],
+   [
+    "2025-03-11T00:00:00",
+    387
+   ],
+   [
+    "2025-03-12T00:00:00",
+    392
+   ],
+   [
+    "2025-03-13T00:00:00",
+    398
+   ],
+   [
+    "2025-03-14T00:00:00",
+    405
+   ],
+   [
+    "2025-03-15T00:00:00",
+    410
+   ],
+   [
+    "2025-03-16T00:00:00",
+    415
+   ],
+   [
+    "2025-03-17T00:00:00",
+    421
+   ],
+   [
+    "2025-03-18T00:00:00",
+    821
+   ],
+   [
+    "2025-03-19T00:00:00",
+    826
+   ],
+   [
+    "2025-03-20T00:00:00",
+    832
+   ],
+   [
+    "2025-03-21T00:00:00",
+    839
+   ],
+   [
+    "2025-03-22T00:00:00",
+    844
+   ],
+   [
+    "2025-03-23T00:00:00",
+    849
+   ],
+   [
+    "2025-03-24T00:00:00",
+    855
+   ],
+   [
+    "2025-03-25T00:00:00",
+    862
+   ],
+   [
+    "2025-03-26T00:00:00",
+    867
+   ],
+   [
+    "2025-03-27T00:00:00",
+    873
+   ],
+   [
+    "2025-03-28T00:00:00",
+    880
+   ],
+   [
+    "2025-03-29T00:00:00",
+    885
+   ],
+   [
+    "2025-03-30T00:00:00",
+    890
+   ],
+   [
+    "2025-03-31T00:00:00",
+    896
+   ],
+   [
+    "2025-04-01T00:00:00",
+    903
+   ],
+   [
+    "2025-04-02T00:00:00",
+    908
+   ],
+   [
+    "2025-04-03T00:00:00",
+    914
+   ],
+   [
+    "2025-04-04T00:00:00",
+    921
+   ],
+   [
+    "2025-04-05T00:00:00",
+    926
+   ],
+   [
+    "2025-04-06T00:00:00",
+    931
+   ],
+   [
+    "2025-04-07T00:00:00",
+    937
+   ],
+   [
+    "2025-04-08T00:00:00",
+    944
+   ],
+   [
+    "2025-04-09T00:00:00",
+    949
+   ],
+   [
+    "2025-04-10T00:00:00",
+    955
+   ],
+   [
+    "2025-04-11T00:00:00",
+    962
+   ],
+   [
+    "2025-04-12T00:00:00",
+    967
+   ],
+   [
+    "2025-04-13T00:00:00",
+    972
+   ],
+   [
+    "2025-04-14T00:00:00",
+    978
+   ],
+   [
+    "2025-04-15T00:00:00",
+    985
+   ],
+   [
+    "2025-04-16T00:00:00",
+    990
+   ],
+   [
+    "2025-04-17T00:00:00",
+    996
+   ],
+   [
+    "2025-04-18T00:00:00",
+    1003
+   ],
+   [
+    "2025-04-19T00:00:00",
+    1008
+   ],
+   [
+    "2025-04-20T00:00:00",
+    1013
+   ],
+   [
+    "2025-04-21T00:00:00",
+    1019
+   ],
+   [
+    "2025-04-22T00:00:00",
+    1026
+   ],
+   [
+    "2025-04-23T00:00:00",
+    1031
+   ],
+   [
+    "2025-04-24T00:00:00",
+    1037
+   ],
+   [
+    "2025-04-25T00:00:00",
+    1044
+   ],
+   [
+    "2025-04-26T00:00:00",
+    1049
+   ],
+   [
+    "2025-04-27T00:00:00",
+    1054
+   ],
+   [
+    "2025-04-28T00:00:00",
+    1060
+   ],
+   [
+    "2025-04-29T00:00:00",
+    1067
+   ],
+   [
+    "2025-04-30T00:00:00",
+    1072
+   ],
+   [
+    "2025-05-01T00:00:00",
+    1078
+   ],
+   [
+    "2025-05-02T00:00:00",
+    1085
+   ],
+   [
+    "2025-05-03T00:00:00",
+    1090
+   ],
+   [
+    "2025-05-04T00:00:00",
+    1095
+   ],
+   [
+    "2025-05-05T00:00:00",
+    1101
+   ],
+   [
+    "2025-05-06T00:00:00",
+    1108
+   ],
+   [
+    "2025-05-07T00:00:00",
+    1113
+   ],
+   [
+    "2025-05-08T00:00:00",
+    1119
+   ],
+   [
+    "2025-05-09T00:00:00",
+    1126
+   ],
+   [
+    "2025-05-10T00:00:00",
+    1131
+   ],
+   [
+    "2025-05-11T00:00:00",
+    1136
+   ],
+   [
+    "2025-05-12T00:00:00",
+    1142
+   ],
+   [
+    "2025-05-13T00:00:00",
+    1149
+   ],
+   [
+    "2025-05-14T00:00:00",
+    1154
+   ],
+   [
+    "2025-05-15T00:00:00",
+    1160
+   ],
+   [
+    "2025-05-16T00:00:00",
+    1167
+   ],
+   [
+    "2025-05-17T00:00:00",
+    1172
+   ],
+   [
+    "2025-05-18T00:00:00",
+    1177
+   ],
+   [
+    "2025-05-19T00:00:00",
+    1183
+   ],
+   [
+    "2025-05-20T00:00:00",
+    1190
+   ],
+   [
+    "2025-05-21T00:00:00",
+    1195
+   ],
+   [
+    "2025-05-22T00:00:00",
+    1201
+   ],
+   [
+    "2025-05-23T00:00:00",
+    1208
+   ],
+   [
+    "2025-05-24T00:00:00",
+    1213
+   ]
+  ],
+  "daily_estimated": [
+   [
+    "2025-01-05",
+    5
+   ],
+   [
+    "2025-01-06",
+    6
+   ],
+   [
+    "2025-01-07",
+    7
+   ],
+   [
+    "2025-01-08",
+    5
+   ],
+   [
+    "2025-01-09",
+    6
+   ],
+   [
+    "2025-01-10",
+    7
+   ],
+   [
+    "2025-01-11",
+    5
+   ],
+   [
+    "2025-01-12",
+    5
+   ],
+   [
+    "2025-01-13",
+    6
+   ],
+   [
+    "2025-01-14",
+    7
+   ],
+   [
+    "2025-01-15",
+    5
+   ],
+   [
+    "2025-01-16",
+    6
+   ],
+   [
+    "2025-01-17",
+    7
+   ],
+   [
+    "2025-01-18",
+    5
+   ],
+   [
+    "2025-01-19",
+    5
+   ],
+   [
+    "2025-01-20",
+    6
+   ],
+   [
+    "2025-01-21",
+    7
+   ],
+   [
+    "2025-01-22",
+    5
+   ],
+   [
+    "2025-01-23",
+    6
+   ],
+   [
+    "2025-01-24",
+    7
+   ],
+   [
+    "2025-01-25",
+    5
+   ],
+   [
+    "2025-01-26",
+    5
+   ],
+   [
+    "2025-01-27",
+    6
+   ],
+   [
+    "2025-01-28",
+    7
+   ],
+   [
+    "2025-01-29",
+    5
+   ],
+   [
+    "2025-01-30",
+    6
+   ],
+   [
+    "2025-01-31",
+    7
+   ],
+   [
+    "2025-02-01",
+    5
+   ],
+   [
+    "2025-02-02",
+    5
+   ],
+   [
+    "2025-02-03",
+    6
+   ],
+   [
+    "2025-02-04",
+    7
+   ],
+   [
+    "2025-02-05",
+    5
+   ],
+   [
+    "2025-02-06",
+    6
+   ],
+   [
+    "2025-02-07",
+    7
+   ],
+   [
+    "2025-02-08",
+    5
+   ],
+   [
+    "2025-02-09",
+    5
+   ],
+   [
+    "2025-02-10",
+    6
+   ],
+   [
+    "2025-02-11",
+    7
+   ],
+   [
+    "2025-02-12",
+    5
+   ],
+   [
+    "2025-02-13",
+    6
+   ],
+   [
+    "2025-02-14",
+    7
+   ],
+   [
+    "2025-02-15",
+    5
+   ],
+   [
+    "2025-02-16",
+    5
+   ],
+   [
+    "2025-02-17",
+    6
+   ],
+   [
+    "2025-02-18",
+    7
+   ],
+   [
+    "2025-02-19",
+    5
+   ],
+   [
+    "2025-02-20",
+    6
+   ],
+   [
+    "2025-02-21",
+    7
+   ],
+   [
+    "2025-02-22",
+    5
+   ],
+   [
+    "2025-02-23",
+    5
+   ],
+   [
+    "2025-02-24",
+    6
+   ],
+   [
+    "2025-02-25",
+    7
+   ],
+   [
+    "2025-02-26",
+    5
+   ],
+   [
+    "2025-02-27",
+    6
+   ],
+   [
+    "2025-02-28",
+    7
+   ],
+   [
+    "2025-03-01",
+    5
+   ],
+   [
+    "2025-03-02",
+    5
+   ],
+   [
+    "2025-03-03",
+    6
+   ],
+   [
+    "2025-03-04",
+    7
+   ],
+   [
+    "2025-03-05",
+    5
+   ],
+   [
+    "2025-03-06",
+    6
+   ],
+   [
+    "2025-03-07",
+    7
+   ],
+   [
+    "2025-03-08",
+    5
+   ],
+   [
+    "2025-03-09",
+    5
+   ],
+   [
+    "2025-03-10",
+    6
+   ],
+   [
+    "2025-03-11",
+    7
+   ],
+   [
+    "2025-03-12",
+    5
+   ],
+   [
+    "2025-03-13",
+    6
+   ],
+   [
+    "2025-03-14",
+    7
+   ],
+   [
+    "2025-03-15",
+    5
+   ],
+   [
+    "2025-03-16",
+    5
+   ],
+   [
+    "2025-03-17",
+    6
+   ],
+   [
+    "2025-03-18",
+    400
+   ],
+   [
+    "2025-03-19",
+    5
+   ],
+   [
+    "2025-03-20",
+    6
+   ],
+   [
+    "2025-03-21",
+    7
+   ],
+   [
+    "2025-03-22",
+    5
+   ],
+   [
+    "2025-03-23",
+    5
+   ],
+   [
+    "2025-03-24",
+    6
+   ],
+   [
+    "2025-03-25",
+    7
+   ],
+   [
+    "2025-03-26",
+    5
+   ],
+   [
+    "2025-03-27",
+    6
+   ],
+   [
+    "2025-03-28",
+    7
+   ],
+   [
+    "2025-03-29",
+    5
+   ],
+   [
+    "2025-03-30",
+    5
+   ],
+   [
+    "2025-03-31",
+    6
+   ],
+   [
+    "2025-04-01",
+    7
+   ],
+   [
+    "2025-04-02",
+    5
+   ],
+   [
+    "2025-04-03",
+    6
+   ],
+   [
+    "2025-04-04",
+    7
+   ],
+   [
+    "2025-04-05",
+    5
+   ],
+   [
+    "2025-04-06",
+    5
+   ],
+   [
+    "2025-04-07",
+    6
+   ],
+   [
+    "2025-04-08",
+    7
+   ],
+   [
+    "2025-04-09",
+    5
+   ],
+   [
+    "2025-04-10",
+    6
+   ],
+   [
+    "2025-04-11",
+    7
+   ],
+   [
+    "2025-04-12",
+    5
+   ],
+   [
+    "2025-04-13",
+    5
+   ],
+   [
+    "2025-04-14",
+    6
+   ],
+   [
+    "2025-04-15",
+    7
+   ],
+   [
+    "2025-04-16",
+    5
+   ],
+   [
+    "2025-04-17",
+    6
+   ],
+   [
+    "2025-04-18",
+    7
+   ],
+   [
+    "2025-04-19",
+    5
+   ],
+   [
+    "2025-04-20",
+    5
+   ],
+   [
+    "2025-04-21",
+    6
+   ],
+   [
+    "2025-04-22",
+    7
+   ],
+   [
+    "2025-04-23",
+    5
+   ],
+   [
+    "2025-04-24",
+    6
+   ],
+   [
+    "2025-04-25",
+    7
+   ],
+   [
+    "2025-04-26",
+    5
+   ],
+   [
+    "2025-04-27",
+    5
+   ],
+   [
+    "2025-04-28",
+    6
+   ],
+   [
+    "2025-04-29",
+    7
+   ],
+   [
+    "2025-04-30",
+    5
+   ],
+   [
+    "2025-05-01",
+    6
+   ],
+   [
+    "2025-05-02",
+    7
+   ],
+   [
+    "2025-05-03",
+    5
+   ],
+   [
+    "2025-05-04",
+    5
+   ],
+   [
+    "2025-05-05",
+    6
+   ],
+   [
+    "2025-05-06",
+    7
+   ],
+   [
+    "2025-05-07",
+    5
+   ],
+   [
+    "2025-05-08",
+    6
+   ],
+   [
+    "2025-05-09",
+    7
+   ],
+   [
+    "2025-05-10",
+    5
+   ],
+   [
+    "2025-05-11",
+    5
+   ],
+   [
+    "2025-05-12",
+    6
+   ],
+   [
+    "2025-05-13",
+    7
+   ],
+   [
+    "2025-05-14",
+    5
+   ],
+   [
+    "2025-05-15",
+    6
+   ],
+   [
+    "2025-05-16",
+    7
+   ],
+   [
+    "2025-05-17",
+    5
+   ],
+   [
+    "2025-05-18",
+    5
+   ],
+   [
+    "2025-05-19",
+    6
+   ],
+   [
+    "2025-05-20",
+    7
+   ],
+   [
+    "2025-05-21",
+    5
+   ],
+   [
+    "2025-05-22",
+    6
+   ],
+   [
+    "2025-05-23",
+    7
+   ],
+   [
+    "2025-05-24",
+    5
+   ]
+  ],
+  "diff_ratio": 0.0,
+  "diff_vs_count": 0,
+  "exact_daily": true,
+  "first_nonzero_day": "2025-01-05",
+  "last_day": "2025-05-24",
+  "lifetime_avg_per_day": 8.7,
+  "max_week": 434,
+  "median_week": 41.0,
+  "meta_stars": 1213,
+  "observed_days": 140,
+  "oldest_week_start": "2025-01-05",
+  "pages_fetched": 1,
+  "reaches_creation": true,
+  "source": "stargazers/history",
+  "spikes": [
+   {
+    "date": "2025-03-18",
+    "median": 6.0,
+    "value": 400.0,
+    "z": 265.7
+   }
+  ],
+  "sum_history": 1213,
+  "top_days": [
+   {
+    "date": "2025-03-18",
+    "share": 0.3298,
+    "stars": 400
+   },
+   {
+    "date": "2025-01-07",
+    "share": 0.0058,
+    "stars": 7
+   },
+   {
+    "date": "2025-01-10",
+    "share": 0.0058,
+    "stars": 7
+   },
+   {
+    "date": "2025-01-14",
+    "share": 0.0058,
+    "stars": 7
+   },
+   {
+    "date": "2025-01-17",
+    "share": 0.0058,
+    "stars": 7
+   }
+  ],
+  "truncated": false,
+  "weeks": 20
+ },
+ "stars": {
+  "accessible_pages": 0,
+  "accessible_star_events": 0,
+  "burst_pages": [],
+  "cum_points": [],
+  "daily_estimated": [],
+  "first_star": null,
+  "full_list_accessible": false,
+  "last_sampled_star": null,
+  "lifetime_avg_per_day": 1.7,
+  "median_page_rate": null,
+  "observed_days": 0,
+  "page_stats": [],
+  "pages_fetched": [],
+  "rate_jumps": [],
+  "sampled_star_events": 0,
+  "segments": [],
+  "spikes": [],
+  "total_pages": 13,
+  "total_stars": 1213
+ },
+ "target_exec": {
+  "exec_like_assets": 0,
+  "exts": {},
+  "n_releases_seen": 1
+ }
+}

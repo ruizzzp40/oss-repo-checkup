@@ -1,0 +1,17 @@
+# 默认规则 + 只放行被 .gitignore 忽略的运行缓存目录：
+# 这些目录存放第三方公开仓库的 API 响应与克隆（含 git blob 的 sha，会被「sourcegraph-access-token」等规则误报），从不入库；
+# 入库内容与完整历史仍由 gitleaks（历史模式）、detect-secrets 与字面令牌检查覆盖。
+[extend]
+useDefault = true
+
+[allowlist]
+description = "gitignored runtime caches (public third-party data), never committed"
+# 公开遥测接入域名字面量（非密钥）：generic-api-key 规则会把相邻的 "api-js.mixpanel.com" 与 "api2.amplitude.com" 误判为「键=密钥」。只放行这一个精确字面量。
+regexes = [
+  '''^api2\.amplitude\.com$''',
+]
+paths = [
+  '''^cache[^/]*/''',
+  '''^samples[^/]*/''',
+  '''^\.venv/''',
+]

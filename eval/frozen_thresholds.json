@@ -1,0 +1,150 @@
+{
+ "_dataset_files": {
+  "datasets/README.md": "sha256:64f68f4ed68c2b19b8b8ec313ae89dd0df27167e02567204db5e8da7dad17810",
+  "datasets/activity-candidates-v1.json": "sha256:ac60db12ae454e49ac82894ae87fbd18d2841f5563cc495ff14efe57586292f0",
+  "datasets/activity-v1.excluded.json": "sha256:a36dac29a6fc1043befdb6685776a0e5acbb7698629492339918e97e464f4476",
+  "datasets/activity-v1.jsonl": "sha256:97a5f4b05f8025f0495adad93a2e03fe4ccce8e317de30a880d269c31f6e1ce4",
+  "datasets/codesim-v1.jsonl": "sha256:e7a3d5f00259cd7a4d4bf4973794e4a9117ad455fcc5a5bc56866b4999df1fc4",
+  "datasets/competitors-targets-v1.json": "sha256:079eb4d12218ac8f4f3d9e74bb495a3e2fbd7919ef28cacf26af97c580c391d3",
+  "datasets/competitors-v1-p7v2.jsonl": "sha256:d4c958ae7cff95ca3ea45b92e5a5c5b19812eb4b125645cd470ca89089eef05f",
+  "datasets/competitors-v1.jsonl": "sha256:54d9463f655db0113f967d78064ba6f2cf550c9a5cf5f48b033ae1d2772662fa",
+  "datasets/fresh-competitors-p7.jsonl": "sha256:8d84c0255ee42e70a2b484c1a052c64f8a923dcfcc8bfd7bfaf7e14d61305fc0",
+  "datasets/fresh-p7-privacy.jsonl": "sha256:76e7ad353019744ff83ee1a3b27fa89af42ff44b8b5733c062f7c66cec33e60c",
+  "datasets/fresh-p7-secrepo.jsonl": "sha256:58dc35960bf9687b376187f45d25552a109b10f2b51beb046177965f9926ff18",
+  "datasets/fresh-p7-telemetry-absent.jsonl": "sha256:f0d4f245f3f9f816fb73d3cfc71a26cb9b81b7bf3a49919e47a6e6b787aa3d54",
+  "datasets/fresh-stall-p7.jsonl": "sha256:9ee42e48f4f597a828fd6c3dcb7d9656305142909cea65a0e73c53a162d762a2",
+  "datasets/originality-README.md": "sha256:7ffefe4955806a1220f13d512e5119adfedebcd2ec7ee772134408af454b0f89",
+  "datasets/popularity-README.md": "sha256:3a19e0f328c59d67d93ea56d77c1cc36c25f87a814e2d28a63a8bcc529f38875",
+  "datasets/popularity-v1.excluded.json": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "datasets/privacy-synth-v2.jsonl": "sha256:355f2bcde6a0c9f0c0e8d048930fbf0a8d002119ab011ae9ff2ba56bbd987fc0",
+  "datasets/privacy-v1-p7v2.jsonl": "sha256:d6a5c548abebc071e9f0a484adaf327bc546f9d14784eb469fe1fd6a4d95a018",
+  "datasets/privacy-v1.jsonl": "sha256:eaabcf5ee9fb374c7c289414f7f5f56d9405c8f38fcb871efa487dc050e1c319",
+  "datasets/profile-candidates-v1.json": "sha256:b99bf7a49794e0515eb0a2b69f973b4fba17a3dfe459f98a6f66e2b944534782",
+  "datasets/profile-v1.excluded.json": "sha256:88e7bfe6ead8286a1ce2e7a0b7bdc20946dee19759191fef3e7170d06cb6a6f5",
+  "datasets/profile-v1.jsonl": "sha256:a2ec98f305aa80add180e8f7c3be7539f8f91a4ab9a7ea746cca274d63eaac86",
+  "datasets/sandbox-normal-v1.jsonl": "sha256:4084e958425a2d8597886bdf3055a0b0703b4c5d0bae90d4f770188aa7ef7f83",
+  "datasets/sandbox-normal-v2.jsonl": "sha256:ece95a16ef91bbbb52cc397b5521f09ee709972c15d3afdbc3882b7231b922c2",
+  "datasets/sandbox-synth-v1.jsonl": "sha256:32ed4af19bb0c6d500ab03487772b0e452c015b8ffbd8855ea496d8ee207bf8a",
+  "datasets/secpat-synth-v1.jsonl": "sha256:241e7ce136bfa0635914cef2b8e275da0ad381b45f185bf1720c1a923d6977a4",
+  "datasets/secpat-synth-v2.jsonl": "sha256:340cc3beff0002d38aa596e7a15a00784f4cbb881da36493cc557f14fc0ad78f",
+  "datasets/secrepo-v1-p7v2.jsonl": "sha256:887c2cfb3967496fb9539b4cfbd49f7b5ecdf7129465529aeb1a8d2cbdca97f0",
+  "datasets/secrepo-v1.jsonl": "sha256:2d10343fb1ea5b514a1f43991919f1b5421e5bdb63d75a18ddec95fd5213bc7e",
+  "datasets/security-README.md": "sha256:a228c35047bfba38be6fc548da9d4e4569a1dbaafae74006dbc1a86f0f28be7d",
+  "datasets/stall-synth-v2.jsonl": "sha256:51d40b74fb09468271d7dbea1a9d4557fe5044eb6143131ca60dad575be672de",
+  "datasets/telemetry-absent-v1-p7v2.jsonl": "sha256:3ce648d0c1ada5512f14fe56c27223387edec2453715eef6ef2ce3d155c8f6e9",
+  "datasets/telemetry-absent-v1.jsonl": "sha256:6c2b1b37442c37bb38ca66170a4a330183e28a50e8b3225a2d2d52f295676a58",
+  "datasets/telemetry-declared-v1-p7v2.jsonl": "sha256:3bbe9c80a1a27a2439ca6a2c35ef6902cc428a9571673ced5391d811765b29ae",
+  "datasets/telemetry-declared-v1.jsonl": "sha256:d30304f285ce5e92531bdb8a565dc30f33d9ea285fdf287ae69803314dcffce7",
+  "datasets/telsynth-v1.jsonl": "sha256:cc5b3565f578fe9d35ab907ea9348d28cd2ff9e7ee900d824b2b13ace159140a",
+  "datasets/telsynth-v2.jsonl": "sha256:974506039668c0cbfdfe4f18a01d0b0728e4b21ed66eb1d5db507897ac1822fc",
+  "datasets/vuln-consistency-v1.jsonl": "sha256:e9da7a3df9d3ae7323f630bfb20a62e551deab30e841a30828ea93774ade0479",
+  "datasets/vuln-regression-cases.json": "sha256:ff0b23decc872cf9d0ec1e236dc84b8cd23b15fb5d77224d5ab365634d107060",
+  "datasets/vuln-regression-v1.jsonl": "sha256:d5c39049e90d0594f61603a238b7569ebf829d694bbcfb157fa651a344f52139",
+  "datasets/vulns-README.md": "sha256:7c608b8460d7124cb2e62533021ad94be99dc9b82f86ba2e9ffb45509d77d09e"
+ },
+ "activity_health": {
+  "dataset_hash": "sha256:f078cb5e3e2575222ecf9bf3e44f2532b9af2a8c22c98e5477aeace33ad8a60a",
+  "params_hash": "sha256:ec43d5efccf7f5f8",
+  "record": "records/activity_health__activity-v1.json"
+ },
+ "code_pattern_repos": {
+  "dataset_hash": "sha256:83f0f61dd8902e092487fe108085433155d73f4ae2a4200cfe66a1622e553e6d",
+  "params_hash": "sha256:61f44e35db4d2a9d",
+  "record": "records/code_pattern_repos__secrepo-v1-p7v2.json"
+ },
+ "code_pattern_synth": {
+  "dataset_hash": "sha256:49ace94336185f7f587c3baac796429d9ba4816493ff19c81215ad9178d69ed7",
+  "params_hash": "sha256:61f44e35db4d2a9d",
+  "record": "records/code_pattern_synth__secpat-synth-v2.json"
+ },
+ "code_similarity": {
+  "dataset_hash": "sha256:707423e391c3ba7a30144bcad47efab2ab61ac4206f1a3b0ce8d64f88e21f288",
+  "params_hash": "sha256:35f809bac6777904",
+  "record": "records/code_similarity__codesim-v1.json"
+ },
+ "competitor_recall": {
+  "dataset_hash": "sha256:6682fb9550b59e1d29afc5bf6f0d58583a99b91d883aba8642aa0dbdd93db9c3",
+  "params_hash": "sha256:0f0a9ac17d6aab39",
+  "record": "records/competitor_recall__competitors-v1.json"
+ },
+ "competitor_recall_v2": {
+  "dataset_hash": "sha256:9f6c9a4657690e26799478316327adb2fe873a4b297a5c12db86d43b26030a2d",
+  "params_hash": "sha256:3251921e723ac12c",
+  "record": "records/competitor_recall_v2__competitors-v1-p7v2.json"
+ },
+ "fork_class": {
+  "dataset_hash": "sha256:73531f90da758361f4dcf459b5ec94c9f6b54424ee3bd176f3994684c450acc6",
+  "params_hash": "sha256:7df54b74614404e4",
+  "record": "records/fork_class__synthetic-forks-v1.json"
+ },
+ "history_flags": {
+  "dataset_hash": "sha256:3e99e2d24cfc32d1c176088f174d550f3a344e2de59f243ab6109d640094afba",
+  "params_hash": "sha256:35f809bac6777904",
+  "record": "records/history_flags__synthetic-history-v1.json"
+ },
+ "name_alike": {
+  "dataset_hash": "sha256:ca81d52989b94d42499368adda27fd33ba286128c5c876ede5a5e1135d664e0e",
+  "params_hash": "sha256:7df54b74614404e4",
+  "record": "records/name_alike__synthetic-names-v1.json"
+ },
+ "privacy_statement": {
+  "dataset_hash": "sha256:74c07dedf5ba152a8db3169506219f7786ee054039f8d88002ba4b04c5cf517b",
+  "params_hash": "sha256:61f44e35db4d2a9d",
+  "record": "records/privacy_statement__privacy-v1-p7v2.json"
+ },
+ "privacy_synth": {
+  "dataset_hash": "sha256:7e0184e615a3aec368bf2fbd9ddb0942db547a60c27b7e3b70b2be1f7fe451cb",
+  "params_hash": "sha256:61f44e35db4d2a9d",
+  "record": "records/privacy_synth__privacy-synth-v2.json"
+ },
+ "profile_class": {
+  "dataset_hash": "sha256:a2ec98f305aa80add180e8f7c3be7539f8f91a4ab9a7ea746cca274d63eaac86",
+  "params_hash": "sha256:542a129c7e9761e4",
+  "record": "records/profile_class__profile-v1.json"
+ },
+ "sandbox_synth": {
+  "dataset_hash": "sha256:183290c68ae92bc946a893513c85223a20e96722950432b76c5ce5f28305382b",
+  "params_hash": "sha256:c7fc5e1de7bb4704",
+  "record": "records/sandbox_synth__sandbox-synth-v1.json"
+ },
+ "stalled_not_archived": {
+  "dataset_hash": "sha256:f88b3801b16657a0ae501c3e9c7e2268872b0df3e9ffc3ad30a81f0ea2cb842a",
+  "params_hash": "sha256:43aaeafd7a3243a7",
+  "record": "records/stalled_not_archived__stall-synth-v2.json"
+ },
+ "star_authenticity": {
+  "dataset_hash": "sha256:ed213dc131353c5bf406cca2c9869889544a0c5b3b50c39413b45507f7c50442",
+  "params_hash": "sha256:c6d6e629ea0d3326",
+  "record": "records/star_authenticity__popularity-v1.json"
+ },
+ "star_spikes": {
+  "dataset_hash": "sha256:eb25009d6326275e8afdd0c67706db57a06dbe82fb792c227a09910aceac748d",
+  "params_hash": "sha256:ab744b630b242a16",
+  "record": "records/star_spikes__synthetic-spikes-v1.json"
+ },
+ "telemetry_absent": {
+  "dataset_hash": "sha256:e6fb2d8bd5e9833d648a0af467519dac605658e4354220e3aa6c21d6c17e3335",
+  "params_hash": "sha256:61f44e35db4d2a9d",
+  "record": "records/telemetry_absent__telemetry-absent-v1-p7v2.json"
+ },
+ "telemetry_declared": {
+  "dataset_hash": "sha256:ac67c6e1b6144fda36758e082799a459293022f0a1a906cbf56278bd0eb3402f",
+  "params_hash": "sha256:61f44e35db4d2a9d",
+  "record": "records/telemetry_declared__telemetry-declared-v1-p7v2.json"
+ },
+ "telemetry_synth": {
+  "dataset_hash": "sha256:279ad2934b81a975da55dc729239fe6e28c34d6b96ae1b2a45a749b2ccd951fa",
+  "params_hash": "sha256:61f44e35db4d2a9d",
+  "record": "records/telemetry_synth__telsynth-v2.json"
+ },
+ "vuln_consistency": {
+  "dataset_hash": "sha256:ad22a6420c4af82d1c6fc2ca032b968fc460813fd0766b08864e2539d556b7e1",
+  "params_hash": "sha256:c7ec796dbd991496",
+  "record": "records/vuln_consistency__vuln-consistency-v1.json"
+ },
+ "vuln_regression": {
+  "dataset_hash": "sha256:01b62910227c3fd3786ee10f3707b2b47d8fe0e2ed9420d5272297a6e6ba7a2a",
+  "params_hash": "sha256:c7ec796dbd991496",
+  "record": "records/vuln_regression__vuln-regression-v1.json"
+ }
+}

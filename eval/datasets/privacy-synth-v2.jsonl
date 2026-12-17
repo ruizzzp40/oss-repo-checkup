@@ -1,0 +1,8 @@
+{"category": "privacy_file", "data": {"has_privacy_statement": true, "n_privacy_files": 1, "n_privacy_sections": 1}, "id": "p01", "label": true, "note": "", "source": "synthetic"}
+{"category": "readme_privacy_section", "data": {"has_privacy_statement": true, "n_privacy_files": 0, "n_privacy_sections": 1}, "id": "p02", "label": true, "note": "", "source": "synthetic"}
+{"category": "docs_telemetry_privacy", "data": {"has_privacy_statement": true, "n_privacy_files": 0, "n_privacy_sections": 1}, "id": "p03", "label": true, "note": "", "source": "synthetic"}
+{"category": "rfc_data_collection", "data": {"has_privacy_statement": false, "n_privacy_files": 0, "n_privacy_sections": 0}, "id": "p04", "label": false, "note": "", "source": "synthetic"}
+{"category": "design_doc_privacy_middleware", "data": {"has_privacy_statement": false, "n_privacy_files": 0, "n_privacy_sections": 0}, "id": "p05", "label": false, "note": "", "source": "synthetic"}
+{"category": "changelog_privacy", "data": {"has_privacy_statement": false, "n_privacy_files": 0, "n_privacy_sections": 0}, "id": "p06", "label": false, "note": "", "source": "synthetic"}
+{"category": "api_heading", "data": {"has_privacy_statement": false, "n_privacy_files": 0, "n_privacy_sections": 0}, "id": "p07", "label": false, "note": "", "source": "synthetic"}
+{"category": "no_privacy", "data": {"has_privacy_statement": false, "n_privacy_files": 0, "n_privacy_sections": 0}, "id": "p08", "label": false, "note": "", "source": "synthetic"}

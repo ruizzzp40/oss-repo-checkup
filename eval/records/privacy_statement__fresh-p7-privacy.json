@@ -1,0 +1,73 @@
+{
+ "by_category": {
+  "has_privacy_statement": {
+   "flag_rate": 0.5,
+   "flagged": 1,
+   "label": true,
+   "n": 2
+  },
+  "no_privacy_statement": {
+   "flag_rate": 0.0,
+   "flagged": 0,
+   "label": false,
+   "n": 27
+  }
+ },
+ "code_commit": "fa339b0",
+ "confusion": {
+  "fn": 1,
+  "fp": 0,
+  "tn": 27,
+  "tp": 1
+ },
+ "dataset": {
+  "hash": "sha256:1626377a0344bd6be71efd20c53e796c836b85495db4f0ca95ca4f26f3bbdc29",
+  "n": 29,
+  "name": "fresh-p7-privacy",
+  "positives": 2,
+  "sources": [
+   "manual"
+  ]
+ },
+ "description": "C4 隐私声明存在性（PRIVACY 文件或文档隐私段落）vs 人工标注",
+ "detector": "privacy_statement",
+ "failures": [
+  {
+   "category": "has_privacy_statement",
+   "flagged": false,
+   "id": "f026",
+   "label": true,
+   "score": 0.0
+  }
+ ],
+ "generated_at": "2026-12-17",
+ "metrics": {
+  "accuracy": 0.9655,
+  "f1": 0.6667,
+  "fpr": 0.0,
+  "fpr_ci95": [
+   0.0,
+   0.1246
+  ],
+  "precision": 1.0,
+  "recall": 0.5,
+  "recall_ci95": [
+   0.0945,
+   0.9055
+  ]
+ },
+ "n_cases": 29,
+ "params": {
+  "b64_min_len": 200,
+  "c2_high_min_rules": 1,
+  "entropy_min": 4.6,
+  "entropy_min_len": 40,
+  "long_line": 2000,
+  "max_file_bytes": 1000000,
+  "max_files": 6000,
+  "max_total_bytes": 80000000,
+  "obfuscator_min_hits": 20,
+  "rules_version": "p7-v2"
+ },
+ "params_hash": "sha256:61f44e35db4d2a9d"
+}

@@ -1,0 +1,79 @@
+{
+ "by_category": {
+  "active_random": {
+   "flag_rate": 0.04,
+   "flagged": 1,
+   "label": false,
+   "n": 25
+  },
+  "active_readme_mentions_deprecated": {
+   "flag_rate": 0.0667,
+   "flagged": 1,
+   "label": false,
+   "n": 15
+  },
+  "status_topic_not_archived": {
+   "flag_rate": 1.0,
+   "flagged": 25,
+   "label": true,
+   "n": 25
+  }
+ },
+ "code_commit": "ac3203c+dirty",
+ "confusion": {
+  "fn": 0,
+  "fp": 2,
+  "tn": 38,
+  "tp": 25
+ },
+ "dataset": {
+  "hash": "sha256:04ed6ae5eabbe61e9b0dd990b4f6e24c88175777c0d9b1b9e2ba7063af274e48",
+  "n": 65,
+  "name": "fresh-stall-p7",
+  "positives": 25,
+  "sources": [
+   "manual"
+  ]
+ },
+ "description": "D4 v2：未归档项目的维护状态提示（维护者在 README 开头/简介里的弃用或维护模式声明，或最后提交距今 > stale_days）",
+ "detector": "stalled_not_archived",
+ "failures": [
+  {
+   "category": "active_random",
+   "flagged": true,
+   "id": "p7s037",
+   "label": false,
+   "score": 1.0
+  },
+  {
+   "category": "active_readme_mentions_deprecated",
+   "flagged": true,
+   "id": "p7s064",
+   "label": false,
+   "score": 1.0
+  }
+ ],
+ "generated_at": "2026-12-17",
+ "metrics": {
+  "accuracy": 0.9692,
+  "f1": 0.9615,
+  "fpr": 0.05,
+  "fpr_ci95": [
+   0.0138,
+   0.165
+  ],
+  "precision": 0.9259,
+  "recall": 1.0,
+  "recall_ci95": [
+   0.8668,
+   1.0
+  ]
+ },
+ "n_cases": 65,
+ "params": {
+  "notice_head_chars": 3000,
+  "notice_version": "p7-v3",
+  "stale_days": 365
+ },
+ "params_hash": "sha256:43aaeafd7a3243a7"
+}

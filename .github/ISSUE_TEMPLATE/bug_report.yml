@@ -1,0 +1,42 @@
+name: Bug 报告 / Bug report
+description: 报告 oss-repo-checkup 的错误或误判（安全漏洞请走 SECURITY.md）/ Report a bug or false signal (security issues → SECURITY.md)
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **安全漏洞请勿在此提交**，请按 [SECURITY.md](https://github.com/ruizzzp40/oss-repo-checkup/blob/main/SECURITY.md) 使用 GitHub 私有漏洞报告。
+        请勿粘贴令牌、个人信息或未公开漏洞细节。/ **Do not report security vulnerabilities here.** Never paste tokens, personal data or undisclosed vulnerability details.
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么 / What happened
+      description: 实际行为与预期行为 / Actual vs. expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 使用的命令（可用 OWNER/REPO 占位或合成仓库）、参数与退出码 / Command (placeholders or a synthetic repo are fine), flags and exit code
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本或提交 / Version or commit
+      placeholder: "main @ abc1234"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 环境 / Environment
+      placeholder: "Ubuntu 24.04, Python 3.12, bubblewrap 0.9 (only for --sandbox)"
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关输出 / Relevant output
+      description: 请先删除令牌、本地路径与个人信息 / Remove tokens, local paths and personal data first
+      render: text

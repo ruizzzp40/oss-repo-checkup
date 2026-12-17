@@ -1,0 +1,38 @@
+[
+ {
+  "starred_at": "2025-01-08T00:00:00Z",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/100",
+   "email": "pii-star0@example.invalid",
+   "html_url": "https://example.invalid/pii-star0",
+   "id": 100,
+   "login": "pii-star0",
+   "node_id": "N100",
+   "type": "User"
+  }
+ },
+ {
+  "starred_at": "2025-01-09T00:00:00Z",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/101",
+   "email": "pii-star1@example.invalid",
+   "html_url": "https://example.invalid/pii-star1",
+   "id": 101,
+   "login": "pii-star1",
+   "node_id": "N101",
+   "type": "User"
+  }
+ },
+ {
+  "starred_at": "2025-01-10T00:00:00Z",
+  "user": {
+   "avatar_url": "https://avatars.example.invalid/u/102",
+   "email": "pii-star2@example.invalid",
+   "html_url": "https://example.invalid/pii-star2",
+   "id": 102,
+   "login": "pii-star2",
+   "node_id": "N102",
+   "type": "User"
+  }
+ }
+]
