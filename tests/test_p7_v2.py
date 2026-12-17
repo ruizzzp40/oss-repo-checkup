@@ -94,7 +94,7 @@ def test_c3_structured_imports_and_evidence():
     plain = SEC.scan_files({"src/i.py": "NAMES = ['rollbar', 'amplitude']\n", "pyproject.toml": "[project]\nkeywords=['mixpanel']\n"})["c3"]
     assert plain["n_sdks"] == 0 and not plain["code_evidence"]
     dsn = SEC.scan_files({"src/s.js": "const dsn = '" + U + "abc@o1.ingest.sentry.io/2'\n"})["c3"]
-    assert dsn["code_evidence"] and "o1.ingest.sentry.io" in dsn["telemetry_domains"]
+    assert dsn["code_evidence"] and any(d == "o1.ingest.sentry.io" for d in dsn["telemetry_domains"])
     vend = SEC.scan_files({"src/s.js": "// " + U + "docs.sentry.io/x\nlet u = '" + U + "sentry.io/pricing'\n"})["c3"]
     assert not vend["code_evidence"] and vend["domains_by_category"].get("telemetry_vendor") == 2
     dev = SEC.scan_files({"package.json": json.dumps({"devDependencies": {"@sentry/node": "1"}})})["c3"]

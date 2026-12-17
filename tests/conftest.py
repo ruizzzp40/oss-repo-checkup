@@ -93,7 +93,8 @@ class FakeNet:
                         out = h(url, params or {}, headers or {}) if callable(h) else h
                         status, body = out[0], out[1]
                         hd = dict(out[2]) if len(out) > 2 else {}
-                        if url.startswith("https://api.github.com"):
+                        parsed = urlparse(url)
+                        if parsed.scheme == "https" and parsed.hostname == "api.github.com":
                             k, rh, lim = net.rate_headers(url)
                             if status != 304:
                                 net.n[k] += 1
