@@ -11,7 +11,7 @@ requires-python = ">=3.12"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
 authors = [{ name = "kuma (GitHub @ruizzzp40)" }]
-# 直接依赖精确锁定；传递依赖见 requirements.lock
+# 直接依赖精确锁定；传递依赖见 requirements-lock.txt
 dependencies = [
     "requests==2.34.2",
     "numpy==2.5.5",

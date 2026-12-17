@@ -10,6 +10,8 @@ from conftest import NOW_TS, OWNER, PII_MARKERS, REPO, install_repo, make_histor
 from oss_repo_checkup import cli as cli_mod
 from oss_repo_checkup import gitclone as G
 
+GIT_EMPTY_TREE_OID = "4b825dc642cb6eb9a060e54bf8d69288fbee4904"  # git 的空树对象（SHA-1）
+
 SPEC = ([(d, "a", False) for d in (2, 9, 20, 33, 47, 60, 90, 120, 150, 200, 260, 300)] + [(d, "b", False) for d in (5, 40, 100)]
         + [(1, "bot", True), (3, "bot", True)])
 
@@ -90,8 +92,14 @@ def test_filtered_clone_gets_only_commits_and_log_is_readable(tmp_path):
     dest = str(tmp_path / "c.git")
     res = G._clone(f"file://{src}", dest, protocol="file", filter="tree:0")
     assert res.status == "ok", res.reason
-    objs = G.git_read(dest, ["cat-file", "--batch-all-objects", "--batch-check"]).decode().splitlines()
-    assert objs and all(" commit " in ln for ln in objs) and len(objs) == len(SPEC)
+    objs = [ln.split() for ln in G.git_read(dest, ["cat-file", "--batch-all-objects", "--batch-check"]).decode().splitlines() if ln.strip()]
+    kinds = {kind: [o[0] for o in objs if len(o) >= 2 and o[1] == kind] for kind in ("commit", "tree", "blob")}
+    assert len(kinds["commit"]) == len(SPEC)  # 沿用原校验：必须有且仅有 SPEC 数量的 commit 对象
+    assert not kinds["blob"]  # 过滤克隆不得带入任何 blob
+    assert all(len(o) >= 2 and o[1] in ("commit", "tree") for o in objs)  # 不允许其他非预期对象类型
+    # git 2.47 不带 tree；git 2.56+ 会额外带入 git 空树对象，除此之外不允许任何 tree
+    assert all(oid == GIT_EMPTY_TREE_OID for oid in kinds["tree"]), kinds["tree"]
+    assert sum(len(v) for v in kinds.values()) == len(objs)  # 每个对象都必须归入上述三类之一
     assert G.commit_count(dest) == len(SPEC)
     from oss_repo_checkup import activity as A
     recs = A.parse_log(G.git_log_raw(dest), "s")
