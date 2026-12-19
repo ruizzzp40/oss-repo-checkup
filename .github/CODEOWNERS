@@ -1,3 +1,8 @@
 # 代码所有者：所有变更（尤其是 CI 工作流）都需要维护者评审。
 * @ruizzzp40
-/.github/workflows/ @ruizzzp40
+/.github/ @ruizzzp40
+/REVIEW.md @ruizzzp40
+/scripts/ci.sh @ruizzzp40
+/tests/ @ruizzzp40
+/eval/ @ruizzzp40
+/pyproject.toml @ruizzzp40
