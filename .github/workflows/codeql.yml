@@ -1,0 +1,49 @@
+# CodeQL 高级配置：替代默认配置，使 Dependabot 触发的 PR 也能运行 CodeQL 并产出必过的 Analyze 检查。
+# 所有 Action 固定到完整 commit SHA。
+name: CodeQL
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "23 3 * * 1"   # 每周一 03:23 UTC（北京时间 11:23）
+permissions: {}
+concurrency:
+  # PR 上新推送会取消旧的分析；main 与定时分析不取消，避免漏掉 main 的扫描结果。
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  analyze:
+    name: Analyze (${{ matrix.language }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      security-events: write   # 上传代码扫描结果
+      contents: read           # 检出代码
+      actions: read            # 读取本仓库的工作流（分析 actions 语言时需要）
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - language: actions
+            build-mode: none
+          - language: javascript-typescript
+            build-mode: none
+          - language: python
+            build-mode: none
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.build-mode }}
+          # 不指定 queries：使用默认查询集（default），与原默认配置 query_suite=default 一致
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          category: "/language:${{ matrix.language }}"
